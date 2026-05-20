@@ -1,0 +1,510 @@
+{
+  "fileId": "5woceo622l3-mahh13pp-6uir0844uq",
+  "globalscale": 4,
+  "properties": {
+    "Common": ""
+  },
+  "subDynamicResources": {},
+  "version": "1.6.4",
+  "manifest": {
+    "Meshes": [
+      {
+        "Name": "Cube.001.~@FFFUB",
+        "MeshName": "Cube.001",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "Cube.003.~@FFFUB",
+        "MeshName": "Cube.003",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "Cube.004.~@FFFUB",
+        "MeshName": "Cube.004",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "Cube.005.~@FFFUB",
+        "MeshName": "Cube.005",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "Cube.006.~@FFFUB",
+        "MeshName": "Cube.006",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "Cube.007.~@FFFUB",
+        "MeshName": "Cube.007",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "Cube.008.~@FFFUB",
+        "MeshName": "Cube.008",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "Cube.009.~@FFFUB",
+        "MeshName": "Cube.009",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "Cube.010.~@FFFUB",
+        "MeshName": "Cube.010",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "Cube.011.~@FFFUB",
+        "MeshName": "Cube.011",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "Cube.013.~@FFFUB",
+        "MeshName": "Cube.013",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "Cube.014.~@FFFUB",
+        "MeshName": "Cube.014",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "Cube.015.~@FFFUB",
+        "MeshName": "Cube.015",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "Cube.016.~@FFFUB",
+        "MeshName": "Cube.016",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "Cube.017.~@FFFUB",
+        "MeshName": "Cube.017",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      }
+    ],
+    "BoneInfos": [],
+    "Anims": [],
+    "ManifestJSON": {
+      "FBXName": "Desert Rocks Pack",
+      "ImportSucceeded": true,
+      "MaterialCount": 8,
+      "MaterialDetail": [
+        {
+          "Index": 0,
+          "MaterialName": "small_rock"
+        },
+        {
+          "Index": 1,
+          "MaterialName": "Midle_rock_1"
+        },
+        {
+          "Index": 2,
+          "MaterialName": "Midle_rock_2"
+        },
+        {
+          "Index": 3,
+          "MaterialName": "Midle_rock_3"
+        },
+        {
+          "Index": 4,
+          "MaterialName": "Small_rock_2"
+        },
+        {
+          "Index": 5,
+          "MaterialName": "Big_rock_1"
+        },
+        {
+          "Index": 6,
+          "MaterialName": "Big_rock_2"
+        },
+        {
+          "Index": 7,
+          "MaterialName": "Big_rock_3"
+        }
+      ],
+      "MeshCount": 15,
+      "MeshDetail": [
+        {
+          "MeshName": "Cube.001",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              -17.5424,
+              3.1117,
+              36.0082
+            ],
+            "Rotation": [
+              -90,
+              0,
+              0
+            ],
+            "Scale": [
+              100,
+              100,
+              100
+            ]
+          }
+        },
+        {
+          "MeshName": "Cube.003",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              -47.1973,
+              3.1117,
+              36.0082
+            ],
+            "Rotation": [
+              -90,
+              0,
+              0
+            ],
+            "Scale": [
+              100,
+              100,
+              100
+            ]
+          }
+        },
+        {
+          "MeshName": "Cube.004",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              -77.92,
+              4.00977,
+              35.1981
+            ],
+            "Rotation": [
+              -90,
+              0,
+              0
+            ],
+            "Scale": [
+              100,
+              100,
+              100
+            ]
+          }
+        },
+        {
+          "MeshName": "Cube.007",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              -111.107,
+              3.1499,
+              35.1368
+            ],
+            "Rotation": [
+              -90,
+              0,
+              0
+            ],
+            "Scale": [
+              100,
+              100,
+              100
+            ]
+          }
+        },
+        {
+          "MeshName": "Cube.005",
+          "MaterialIndex": [
+            1
+          ],
+          "Transform": {
+            "Position": [
+              -20.1073,
+              3.1499,
+              -2.71796
+            ],
+            "Rotation": [
+              -90,
+              0,
+              0
+            ],
+            "Scale": [
+              100,
+              100,
+              100
+            ]
+          }
+        },
+        {
+          "MeshName": "Cube.006",
+          "MaterialIndex": [
+            1
+          ],
+          "Transform": {
+            "Position": [
+              -69.057,
+              1.47459,
+              -6.0551
+            ],
+            "Rotation": [
+              -90,
+              -59.0649,
+              0.00000463096
+            ],
+            "Scale": [
+              72.2398,
+              72.2398,
+              21.8581
+            ]
+          }
+        },
+        {
+          "MeshName": "Cube.008",
+          "MaterialIndex": [
+            2
+          ],
+          "Transform": {
+            "Position": [
+              -136.552,
+              12.0208,
+              6.01938
+            ],
+            "Rotation": [
+              -90,
+              179.353,
+              -3.77336e-8
+            ],
+            "Scale": [
+              47.7192,
+              100,
+              280.927
+            ]
+          }
+        },
+        {
+          "MeshName": "Cube.010",
+          "MaterialIndex": [
+            2
+          ],
+          "Transform": {
+            "Position": [
+              -185.043,
+              13.3432,
+              -1.52103
+            ],
+            "Rotation": [
+              -90,
+              4.5756,
+              3.44701e-7
+            ],
+            "Scale": [
+              59.3602,
+              155.475,
+              282.685
+            ]
+          }
+        },
+        {
+          "MeshName": "Cube.014",
+          "MaterialIndex": [
+            3
+          ],
+          "Transform": {
+            "Position": [
+              -245.196,
+              10.4816,
+              -10.0429
+            ],
+            "Rotation": [
+              -89.9998,
+              -91.5423,
+              -0.000125169
+            ],
+            "Scale": [
+              75.3188,
+              75.3188,
+              163.751
+            ]
+          }
+        },
+        {
+          "MeshName": "Cube.017",
+          "MaterialIndex": [
+            3
+          ],
+          "Transform": {
+            "Position": [
+              -162.686,
+              5.51833,
+              35.1626
+            ],
+            "Rotation": [
+              -120.083,
+              -72.862,
+              27.7064
+            ],
+            "Scale": [
+              100,
+              100,
+              49.6448
+            ]
+          }
+        },
+        {
+          "MeshName": "Cube.011",
+          "MaterialIndex": [
+            4
+          ],
+          "Transform": {
+            "Position": [
+              -249.442,
+              3.66492,
+              38.2535
+            ],
+            "Rotation": [
+              -90,
+              0,
+              0
+            ],
+            "Scale": [
+              100,
+              100,
+              100
+            ]
+          }
+        },
+        {
+          "MeshName": "Cube.016",
+          "MaterialIndex": [
+            4
+          ],
+          "Transform": {
+            "Position": [
+              -209.093,
+              7.39639,
+              35.7307
+            ],
+            "Rotation": [
+              -90,
+              0,
+              0
+            ],
+            "Scale": [
+              100,
+              100,
+              100
+            ]
+          }
+        },
+        {
+          "MeshName": "Cube.013",
+          "MaterialIndex": [
+            5
+          ],
+          "Transform": {
+            "Position": [
+              -36.1281,
+              -0.349575,
+              -72.4422
+            ],
+            "Rotation": [
+              -90,
+              0,
+              0
+            ],
+            "Scale": [
+              100,
+              100,
+              100
+            ]
+          }
+        },
+        {
+          "MeshName": "Cube.009",
+          "MaterialIndex": [
+            6
+          ],
+          "Transform": {
+            "Position": [
+              -147.771,
+              14.894,
+              -70.952
+            ],
+            "Rotation": [
+              -90,
+              0,
+              0
+            ],
+            "Scale": [
+              540.42,
+              540.42,
+              540.42
+            ]
+          }
+        },
+        {
+          "MeshName": "Cube.015",
+          "MaterialIndex": [
+            7
+          ],
+          "Transform": {
+            "Position": [
+              -219.487,
+              14.0279,
+              -63.0865
+            ],
+            "Rotation": [
+              -116.325,
+              -70.4259,
+              24.1383
+            ],
+            "Scale": [
+              270.945,
+              270.945,
+              134.51
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "subColliderLOD": {
+    "5woceo622l3-mahh13pp-6uir0844uq-Cube.001.~@FFFUB": 0,
+    "5woceo622l3-mahh13pp-6uir0844uq-Cube.003.~@FFFUB": 0,
+    "5woceo622l3-mahh13pp-6uir0844uq-Cube.004.~@FFFUB": 0,
+    "5woceo622l3-mahh13pp-6uir0844uq-Cube.005.~@FFFUB": 0,
+    "5woceo622l3-mahh13pp-6uir0844uq-Cube.006.~@FFFUB": 0,
+    "5woceo622l3-mahh13pp-6uir0844uq-Cube.007.~@FFFUB": 0,
+    "5woceo622l3-mahh13pp-6uir0844uq-Cube.008.~@FFFUB": 0,
+    "5woceo622l3-mahh13pp-6uir0844uq-Cube.009.~@FFFUB": 0,
+    "5woceo622l3-mahh13pp-6uir0844uq-Cube.010.~@FFFUB": 0,
+    "5woceo622l3-mahh13pp-6uir0844uq-Cube.011.~@FFFUB": 0,
+    "5woceo622l3-mahh13pp-6uir0844uq-Cube.013.~@FFFUB": 3,
+    "5woceo622l3-mahh13pp-6uir0844uq-Cube.014.~@FFFUB": 0,
+    "5woceo622l3-mahh13pp-6uir0844uq-Cube.015.~@FFFUB": 0,
+    "5woceo622l3-mahh13pp-6uir0844uq-Cube.016.~@FFFUB": 0,
+    "5woceo622l3-mahh13pp-6uir0844uq-Cube.017.~@FFFUB": 0
+  },
+  "enabletangent": false
+}

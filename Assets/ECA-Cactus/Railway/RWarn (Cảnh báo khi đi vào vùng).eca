@@ -1,0 +1,299 @@
+{
+  "blocks": {
+    "languageVersion": 0,
+    "blocks": [
+      {
+        "type": "e",
+        "id": "s150_dup_block",
+        "x": 160,
+        "y": -286,
+        "extraState": {
+          "X": 150,
+          "L": [
+            1
+          ],
+          "O": [
+            "o"
+          ],
+          "T": "OnPlayerEnter",
+          "OT": "CustomizeTrigger"
+        },
+        "fields": {
+          "P1": {
+            "name": "Player",
+            "type": "Player"
+          }
+        },
+        "next": {
+          "block": {
+            "type": "a",
+            "id": "s742_dup_block",
+            "extraState": {
+              "X": 742,
+              "L": [
+                1,
+                2,
+                3,
+                -1,
+                4,
+                5
+              ],
+              "O": [
+                "o",
+                "",
+                "",
+                "",
+                ""
+              ],
+              "T": "CreateSoundEntityV3",
+              "OT": null
+            },
+            "fields": {
+              "P1": {
+                "name": "Created Entity",
+                "type": "SoundEntity"
+              }
+            },
+            "inputs": {
+              "P2": {
+                "shadow": {
+                  "type": "tys",
+                  "id": "]et0KXQv8t-F!x!,z!N4",
+                  "extraState": "Player"
+                },
+                "block": {
+                  "type": "lcg",
+                  "id": "%J7`8T%KQJWq4j!yP=xd",
+                  "extraState": "s150_dup_blockP1",
+                  "fields": {
+                    "VR": "Player"
+                  }
+                }
+              },
+              "P3": {
+                "shadow": {
+                  "type": "psd",
+                  "id": ".!feGVd6-2R==1t=hfi8",
+                  "fields": {
+                    "V": "56a863128e53efe1b3a39667696f9c0c"
+                  }
+                }
+              },
+              "P4": {
+                "shadow": {
+                  "type": "ipe",
+                  "id": "i2CskRu=HAdOee!*$)IL",
+                  "extraState": "AnimationOverrideLoopType",
+                  "fields": {
+                    "I": "Once"
+                  }
+                }
+              },
+              "P5": {
+                "shadow": {
+                  "type": "ipb",
+                  "id": "A#@v9f3gHykB{*9LZwn,",
+                  "fields": {
+                    "V": "T"
+                  }
+                }
+              }
+            },
+            "next": {
+              "block": {
+                "type": "a",
+                "id": "rCPV:BVUFD0(c|]Ua]{6",
+                "extraState": {
+                  "X": 34,
+                  "L": [
+                    1,
+                    2,
+                    3
+                  ],
+                  "O": [
+                    "o",
+                    "",
+                    ""
+                  ],
+                  "T": "CreateCustomHudV2",
+                  "OT": null
+                },
+                "fields": {
+                  "P1": {
+                    "name": "ui",
+                    "type": "CustomHud"
+                  }
+                },
+                "inputs": {
+                  "P2": {
+                    "shadow": {
+                      "type": "tys",
+                      "id": "R:=Uh5eLC6X2XKS1.uhG",
+                      "extraState": "Player"
+                    },
+                    "block": {
+                      "type": "lcg",
+                      "id": "Qar;;}~,D(Uf3W9#7tZ*",
+                      "extraState": "s150_dup_blockP1",
+                      "fields": {
+                        "VR": "Player"
+                      }
+                    }
+                  },
+                  "P3": {
+                    "shadow": {
+                      "type": "pkh",
+                      "id": "`*Op@h!{Efu1DEWJJY;z",
+                      "fields": {
+                        "HD": "xggoackr2bp-maruhyla-c3c4z5tx77k"
+                      }
+                    }
+                  }
+                },
+                "next": {
+                  "block": {
+                    "type": "a",
+                    "id": ".?153v^3`-A*mrZkGDsZ",
+                    "extraState": {
+                      "X": 30,
+                      "L": [
+                        1
+                      ],
+                      "O": [
+                        ""
+                      ],
+                      "T": "WaitForSeconds",
+                      "OT": null
+                    },
+                    "inputs": {
+                      "P1": {
+                        "shadow": {
+                          "type": "ipi",
+                          "id": "}#crO7w-r8`QLBQ|[14N",
+                          "fields": {
+                            "V": 2000
+                          }
+                        }
+                      }
+                    },
+                    "next": {
+                      "block": {
+                        "type": "ife1",
+                        "id": "qe!ZUfQ3(![r!78u2@*t",
+                        "extraState": {
+                          "X": 1,
+                          "CIDS": []
+                        },
+                        "inputs": {
+                          "C": {
+                            "shadow": {
+                              "type": "tys",
+                              "id": "@v-s./n_h(LEl.BaKhqd",
+                              "extraState": "bool"
+                            },
+                            "block": {
+                              "type": "v",
+                              "id": "dIM(/A;9z?Hkd[2E!m`:",
+                              "extraState": {
+                                "X": 352,
+                                "L": [
+                                  1,
+                                  2
+                                ],
+                                "O": [
+                                  "",
+                                  ""
+                                ],
+                                "T": "HasTag",
+                                "OT": null
+                              },
+                              "inputs": {
+                                "P1": {
+                                  "shadow": {
+                                    "type": "tys",
+                                    "id": "|_Q88FVziXt;:{(l[ZW8",
+                                    "extraState": "entity"
+                                  },
+                                  "block": {
+                                    "type": "lcg",
+                                    "id": ",_!w0D3SE|r@GSqM1Xt]",
+                                    "extraState": "s150_dup_blockP1",
+                                    "fields": {
+                                      "VR": "Player"
+                                    }
+                                  }
+                                },
+                                "P2": {
+                                  "shadow": {
+                                    "type": "iptag",
+                                    "id": ",*H%sg@Dhq}Z|:_jRkb_",
+                                    "fields": {
+                                      "P2": "entityTag69946060"
+                                    }
+                                  }
+                                }
+                              }
+                            }
+                          },
+                          "D": {
+                            "block": {
+                              "type": "a",
+                              "id": "e{jY8XH;4=%U*6sI(nWs",
+                              "extraState": {
+                                "X": 35,
+                                "L": [
+                                  1
+                                ],
+                                "O": [
+                                  ""
+                                ],
+                                "T": "RemoveCustomHud",
+                                "OT": null
+                              },
+                              "inputs": {
+                                "P1": {
+                                  "shadow": {
+                                    "type": "tys",
+                                    "id": "j/v]3e$.$J4qyvK5w[@.",
+                                    "extraState": "CustomHud"
+                                  },
+                                  "block": {
+                                    "type": "lcg",
+                                    "id": "f?6%)#v{X_#,`q@8:xzu",
+                                    "extraState": "rCPV:BVUFD0(c|]Ua]{6P1",
+                                    "fields": {
+                                      "VR": "ui"
+                                    }
+                                  }
+                                }
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  "variables": [
+    {
+      "id": "vBuj6dipF",
+      "name": "DECIDE",
+      "type": "Bool",
+      "value": true
+    }
+  ],
+  "graphData": {
+    "ownerType": "Entity",
+    "componentTypes": "CustomizeTrigger",
+    "isStatic": false,
+    "platform": 2
+  }
+}
+//"{FE:{"v":"1.14.3838421","c":{"FF":5001},"s":100}

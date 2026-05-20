@@ -1,0 +1,130 @@
+{
+  "blocks": {
+    "languageVersion": 0,
+    "blocks": [
+      {
+        "type": "e",
+        "id": "o,#uIAnyO1]PHA~FkX7(",
+        "x": 201,
+        "y": 133,
+        "extraState": {
+          "X": 138,
+          "L": [],
+          "T": "OnAwake",
+          "OT": "Entity"
+        },
+        "next": {
+          "block": {
+            "type": "lpi",
+            "id": "B^vhW)fgOI/J_vmg:AU{",
+            "fields": {
+              "X": {
+                "name": "i",
+                "type": "int"
+              }
+            },
+            "inputs": {
+              "FR": {
+                "shadow": {
+                  "type": "ipi",
+                  "id": "gp(=@dgVSk{:-B}F%-kp",
+                  "fields": {
+                    "V": 0
+                  }
+                }
+              },
+              "TO": {
+                "shadow": {
+                  "type": "ipi",
+                  "id": "_G?;d:tHBl7~Nl;-FjJR",
+                  "fields": {
+                    "V": 999999999
+                  }
+                }
+              },
+              "ST": {
+                "shadow": {
+                  "type": "ipi",
+                  "id": "2QQa%H0wKc$dUs/Oh$gK",
+                  "fields": {
+                    "V": 8
+                  }
+                }
+              },
+              "D": {
+                "block": {
+                  "type": "prs",
+                  "id": "L!9B1JY?=v(~w6}Q-U=v",
+                  "fields": {
+                    "P": "Angle:HudWidget",
+                    "O": "UK"
+                  },
+                  "inputs": {
+                    "H": {
+                      "shadow": {
+                        "type": "tys",
+                        "id": "tL{qo!1P~@vk)-(Q7sT+",
+                        "extraState": "Component"
+                      },
+                      "block": {
+                        "type": "ent",
+                        "id": "$q}O_2keQ{4s3%KBPZXC"
+                      }
+                    },
+                    "V": {
+                      "shadow": {
+                        "type": "tys",
+                        "id": "DcR$cR9+@u_z!b$^J8nx",
+                        "extraState": "Float"
+                      },
+                      "block": {
+                        "type": "lcg",
+                        "id": "L9QiL%PtqjMw1t?3h3JU",
+                        "extraState": "B^vhW)fgOI/J_vmg:AU{X",
+                        "fields": {
+                          "VR": "i"
+                        }
+                      }
+                    }
+                  },
+                  "next": {
+                    "block": {
+                      "type": "a",
+                      "id": ",WEn^nEoogl`rN%n:p0g",
+                      "extraState": {
+                        "X": 30,
+                        "L": [
+                          1
+                        ],
+                        "T": "WaitForSeconds",
+                        "OT": null
+                      },
+                      "inputs": {
+                        "P1": {
+                          "shadow": {
+                            "type": "ipi",
+                            "id": "6v7fuRR9_+j!F*bV*KRe",
+                            "fields": {
+                              "V": 0
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  "graphData": {
+    "ownerType": "Entity",
+    "componentTypes": "HudImageWidget",
+    "isStatic": false,
+    "platform": 2
+  }
+}
+//"{FE:{"v":"1.12.3559061","c":{"FF":4701},"s":100}

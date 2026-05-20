@@ -1,0 +1,217 @@
+{
+  "blocks": {
+    "languageVersion": 0,
+    "blocks": [
+      {
+        "type": "e",
+        "id": ");/c)0D.Xrxwg3bB6T[[",
+        "x": 277,
+        "y": 108,
+        "extraState": {
+          "X": 150,
+          "L": [
+            1
+          ],
+          "T": "OnPlayerEnter",
+          "OT": "CustomizeTrigger"
+        },
+        "fields": {
+          "P1": {
+            "name": "Player",
+            "type": "Player"
+          }
+        },
+        "next": {
+          "block": {
+            "type": "a",
+            "id": "xp=D6W0fH=uHL]YB+pZg",
+            "extraState": {
+              "X": 742,
+              "L": [
+                1,
+                2,
+                3,
+                -1,
+                4,
+                5
+              ],
+              "T": "CreateSoundEntityV3",
+              "OT": null
+            },
+            "fields": {
+              "P1": {
+                "name": "Created Entity",
+                "type": "SoundEntity"
+              }
+            },
+            "inputs": {
+              "P2": {
+                "shadow": {
+                  "type": "tys",
+                  "id": "Ic)fNiPTb@5#,Knz[#((",
+                  "extraState": "Player"
+                },
+                "block": {
+                  "type": "lcg",
+                  "id": "a||;$[i:,SORk*0s-Jr%",
+                  "extraState": ");/c)0D.Xrxwg3bB6T[[P1",
+                  "fields": {
+                    "VR": "Player"
+                  }
+                }
+              },
+              "P3": {
+                "shadow": {
+                  "type": "psd",
+                  "id": "s@tAn0%9gt87%,]imSZK",
+                  "fields": {
+                    "V": "06o7nziv8v8s-mair8okh-hxssxzlrcs"
+                  }
+                }
+              },
+              "P4": {
+                "shadow": {
+                  "type": "ipe",
+                  "id": "%}bB`Chp+9)P)OXS*jrq",
+                  "extraState": "AnimationOverrideLoopType",
+                  "fields": {
+                    "I": "Once"
+                  }
+                }
+              },
+              "P5": {
+                "shadow": {
+                  "type": "ipb",
+                  "id": ":3Qfv^hZf2]YoG7w.Lmi",
+                  "fields": {
+                    "V": "T"
+                  }
+                }
+              }
+            },
+            "next": {
+              "block": {
+                "type": "a",
+                "id": "J_K/Z5}^M=Z;;I9`.,k8",
+                "extraState": {
+                  "X": 354,
+                  "L": [
+                    1
+                  ],
+                  "T": "RemoveEntity",
+                  "OT": null
+                },
+                "inputs": {
+                  "P1": {
+                    "shadow": {
+                      "type": "tys",
+                      "id": "*pNvH)-/mpR`q%8v|B#3",
+                      "extraState": "entity"
+                    },
+                    "block": {
+                      "type": "pke",
+                      "id": "spke_dup_block",
+                      "fields": {
+                        "HD": "hffztsqqso7-lw7lmhnn-2mwx0ree7c5",
+                        "E": "j1oumjuT"
+                      }
+                    }
+                  }
+                },
+                "next": {
+                  "block": {
+                    "type": "a",
+                    "id": "|?gzcpXV!R=V,@dRlL-`",
+                    "extraState": {
+                      "X": 351,
+                      "L": [
+                        1,
+                        2
+                      ],
+                      "T": "RemoveTag",
+                      "OT": null
+                    },
+                    "inputs": {
+                      "P1": {
+                        "shadow": {
+                          "type": "tys",
+                          "id": "WMkZtuXF~l#|uMBl97:X",
+                          "extraState": "entity"
+                        },
+                        "block": {
+                          "type": "lcg",
+                          "id": "@dZyl9yX2/^(4V^xyTql",
+                          "extraState": ");/c)0D.Xrxwg3bB6T[[P1",
+                          "fields": {
+                            "VR": "Player"
+                          }
+                        }
+                      },
+                      "P2": {
+                        "shadow": {
+                          "type": "iptag",
+                          "id": "~iA1S0Z,wLzSwXN!vdhN",
+                          "fields": {
+                            "P2": "entityTag93650662"
+                          }
+                        }
+                      }
+                    },
+                    "next": {
+                      "block": {
+                        "type": "a",
+                        "id": ":UO|uoC+D,w}cV*Qj{*T",
+                        "extraState": {
+                          "X": 350,
+                          "L": [
+                            1,
+                            2
+                          ],
+                          "T": "AddTag",
+                          "OT": null
+                        },
+                        "inputs": {
+                          "P1": {
+                            "shadow": {
+                              "type": "tys",
+                              "id": "/H3LAFwk{X5mZe(e:-oP",
+                              "extraState": "entity"
+                            },
+                            "block": {
+                              "type": "lcg",
+                              "id": "#KYO47nUdvg+KJT=cee_",
+                              "extraState": ");/c)0D.Xrxwg3bB6T[[P1",
+                              "fields": {
+                                "VR": "Player"
+                              }
+                            }
+                          },
+                          "P2": {
+                            "shadow": {
+                              "type": "iptag",
+                              "id": "c-ml!+OCaf).#Y-[Ns_I",
+                              "fields": {
+                                "P2": "entityTag48488764"
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  "graphData": {
+    "ownerType": "Entity",
+    "componentTypes": "CustomizeTrigger",
+    "isStatic": false,
+    "platform": 2
+  }
+}
+//"{FE:{"v":"1.12.3559061","c":{"FF":4701},"s":100}

@@ -1,0 +1,112 @@
+{
+  "blocks": {
+    "languageVersion": 0,
+    "blocks": [
+      {
+        "type": "e",
+        "id": "s150_dup_block",
+        "x": 119,
+        "y": 37,
+        "extraState": {
+          "X": 150,
+          "L": [
+            1
+          ],
+          "T": "OnPlayerEnter",
+          "OT": "CustomizeTrigger"
+        },
+        "fields": {
+          "P1": {
+            "name": "Player",
+            "type": "Player"
+          }
+        },
+        "next": {
+          "block": {
+            "type": "a",
+            "id": "s742_dup_block",
+            "extraState": {
+              "X": 742,
+              "L": [
+                1,
+                2,
+                3,
+                -1,
+                4,
+                5
+              ],
+              "T": "CreateSoundEntityV3",
+              "OT": null
+            },
+            "fields": {
+              "P1": {
+                "name": "Created Entity",
+                "type": "SoundEntity"
+              }
+            },
+            "inputs": {
+              "P2": {
+                "shadow": {
+                  "type": "tys",
+                  "id": "]et0KXQv8t-F!x!,z!N4",
+                  "extraState": "Player"
+                },
+                "block": {
+                  "type": "lcg",
+                  "id": "l32|_?Ah$O2zdH|{p8GZ",
+                  "extraState": "s150_dup_blockP1",
+                  "fields": {
+                    "VR": "Player"
+                  }
+                }
+              },
+              "P3": {
+                "shadow": {
+                  "type": "psd",
+                  "id": ".!feGVd6-2R==1t=hfi8",
+                  "fields": {
+                    "V": "zeyyt1dw5e-man0pupg-9x043vnycbg"
+                  }
+                }
+              },
+              "P4": {
+                "shadow": {
+                  "type": "ipe",
+                  "id": "i2CskRu=HAdOee!*$)IL",
+                  "extraState": "AnimationOverrideLoopType",
+                  "fields": {
+                    "I": "Once"
+                  }
+                }
+              },
+              "P5": {
+                "shadow": {
+                  "type": "ipb",
+                  "id": "A#@v9f3gHykB{*9LZwn,",
+                  "fields": {
+                    "V": "T"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  "variables": [
+    {
+      "id": "vjBVs6EfO",
+      "name": "Sound",
+      "type": "any",
+      "value": null
+    }
+  ],
+  "graphData": {
+    "ownerType": "Entity",
+    "componentTypes": "Entity",
+    "isStatic": false,
+    "platform": 2
+  }
+}
+//"{FE:{"v":"1.12.3559061","c":{"FF":4701},"s":100}

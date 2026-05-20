@@ -1,0 +1,414 @@
+{
+  "blocks": {
+    "languageVersion": 0,
+    "blocks": [
+      {
+        "type": "e",
+        "id": ";!~!*phG(|EE(H*!,D+[",
+        "x": 657,
+        "y": -120,
+        "extraState": {
+          "X": 1,
+          "L": [],
+          "T": "OnMatchStart",
+          "OT": null
+        },
+        "next": {
+          "block": {
+            "type": "a",
+            "id": "zq(PzK72.{U`V!yxVr[_",
+            "extraState": {
+              "X": 887,
+              "L": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7
+              ],
+              "T": "CreateAlongPathMotion",
+              "OT": null
+            },
+            "fields": {
+              "P6": {
+                "name": "Created Entity",
+                "type": "AlongPathMotion"
+              }
+            },
+            "inputs": {
+              "P1": {
+                "shadow": {
+                  "type": "tys",
+                  "id": "fOATjITcH($d+Z36rL#A",
+                  "extraState": "Entity"
+                },
+                "block": {
+                  "type": "pke",
+                  "id": "cMRIViQR-K1qA4uxRANE",
+                  "fields": {
+                    "HD": "hffztsqqso7-lw7lmhnn-2mwx0ree7c5",
+                    "E": "9eVsrsfB"
+                  }
+                }
+              },
+              "P2": {
+                "shadow": {
+                  "type": "tys",
+                  "id": "nMk?AEV4Faw[!zw-;T;}",
+                  "extraState": "CustomCurvePath"
+                },
+                "block": {
+                  "type": "pke",
+                  "id": "T9LZ2%!~D3MQBogJK.1e",
+                  "fields": {
+                    "HD": "hffztsqqso7-lw7lmhnn-2mwx0ree7c5",
+                    "E": "xj2XCRzQ"
+                  }
+                }
+              },
+              "P3": {
+                "shadow": {
+                  "type": "ipe",
+                  "id": "J[XFS+R}JHC)Lf0S)OVk",
+                  "extraState": "TweenStyle",
+                  "fields": {
+                    "I": "Loop"
+                  }
+                }
+              },
+              "P4": {
+                "shadow": {
+                  "type": "ipf",
+                  "id": "3WzskuCTm*}.dO9oMcI4",
+                  "fields": {
+                    "V": 4
+                  }
+                }
+              },
+              "P5": {
+                "shadow": {
+                  "type": "ipb",
+                  "id": "%mf-XeO%$:*_vJ(.YN(]",
+                  "fields": {
+                    "V": "F"
+                  }
+                }
+              },
+              "P7": {
+                "shadow": {
+                  "type": "ipb",
+                  "id": "%e:mFxqo~:%WoU$m9u33",
+                  "fields": {
+                    "V": "T"
+                  }
+                }
+              }
+            },
+            "next": {
+              "block": {
+                "type": "a",
+                "id": "jPtgxH=ND`nu#k57gqFD",
+                "extraState": {
+                  "X": 887,
+                  "L": [
+                    1,
+                    2,
+                    3,
+                    4,
+                    5,
+                    6,
+                    7
+                  ],
+                  "T": "CreateAlongPathMotion",
+                  "OT": null
+                },
+                "fields": {
+                  "P6": {
+                    "name": "Created Entity",
+                    "type": "AlongPathMotion"
+                  }
+                },
+                "inputs": {
+                  "P1": {
+                    "shadow": {
+                      "type": "tys",
+                      "id": "fOATjITcH($d+Z36rL#A",
+                      "extraState": "Entity"
+                    },
+                    "block": {
+                      "type": "pke",
+                      "id": "h!yg(t!?g_PNb---tCKN",
+                      "fields": {
+                        "HD": "hffztsqqso7-lw7lmhnn-2mwx0ree7c5",
+                        "E": "RSykZMqV"
+                      }
+                    }
+                  },
+                  "P2": {
+                    "shadow": {
+                      "type": "tys",
+                      "id": "nMk?AEV4Faw[!zw-;T;}",
+                      "extraState": "CustomCurvePath"
+                    },
+                    "block": {
+                      "type": "pke",
+                      "id": "-,/M:m|x3-kIbAPNQ*c|",
+                      "fields": {
+                        "HD": "hffztsqqso7-lw7lmhnn-2mwx0ree7c5",
+                        "E": "xj2XCRzQ"
+                      }
+                    }
+                  },
+                  "P3": {
+                    "shadow": {
+                      "type": "ipe",
+                      "id": "DQE^qA}(sBWi@z,kEo^e",
+                      "extraState": "TweenStyle",
+                      "fields": {
+                        "I": "Loop"
+                      }
+                    }
+                  },
+                  "P4": {
+                    "shadow": {
+                      "type": "ipf",
+                      "id": "xnnVf@3X|$NKm~kH.l5_",
+                      "fields": {
+                        "V": 4
+                      }
+                    }
+                  },
+                  "P5": {
+                    "shadow": {
+                      "type": "ipb",
+                      "id": "=t=azPSGo,WVyxT,IM5g",
+                      "fields": {
+                        "V": "F"
+                      }
+                    }
+                  },
+                  "P7": {
+                    "shadow": {
+                      "type": "ipb",
+                      "id": "ovzF8PuIe2Bb8rHx?kF^",
+                      "fields": {
+                        "V": "T"
+                      }
+                    }
+                  }
+                },
+                "next": {
+                  "block": {
+                    "type": "a",
+                    "id": "ENwGsyNH,GbwUugQqm^o",
+                    "extraState": {
+                      "X": 887,
+                      "L": [
+                        1,
+                        2,
+                        3,
+                        4,
+                        5,
+                        6,
+                        7
+                      ],
+                      "T": "CreateAlongPathMotion",
+                      "OT": null
+                    },
+                    "fields": {
+                      "P6": {
+                        "name": "Created Entity",
+                        "type": "AlongPathMotion"
+                      }
+                    },
+                    "inputs": {
+                      "P1": {
+                        "shadow": {
+                          "type": "tys",
+                          "id": "fOATjITcH($d+Z36rL#A",
+                          "extraState": "Entity"
+                        },
+                        "block": {
+                          "type": "pke",
+                          "id": "HqP#-8V:Xp^q1L_/b0*h",
+                          "fields": {
+                            "HD": "hffztsqqso7-lw7lmhnn-2mwx0ree7c5",
+                            "E": "2oX8xXmh"
+                          }
+                        }
+                      },
+                      "P2": {
+                        "shadow": {
+                          "type": "tys",
+                          "id": "nMk?AEV4Faw[!zw-;T;}",
+                          "extraState": "CustomCurvePath"
+                        },
+                        "block": {
+                          "type": "pke",
+                          "id": "+Bd!+^07Cy.1@*m4.#ja",
+                          "fields": {
+                            "HD": "hffztsqqso7-lw7lmhnn-2mwx0ree7c5",
+                            "E": "WwEcdb8n"
+                          }
+                        }
+                      },
+                      "P3": {
+                        "shadow": {
+                          "type": "ipe",
+                          "id": "Lf#:1Q0Va`Z;R7{~FtiL",
+                          "extraState": "TweenStyle",
+                          "fields": {
+                            "I": "Loop"
+                          }
+                        }
+                      },
+                      "P4": {
+                        "shadow": {
+                          "type": "ipf",
+                          "id": "b~aj^}_Zz/RS%4Gv4RhG",
+                          "fields": {
+                            "V": 5
+                          }
+                        }
+                      },
+                      "P5": {
+                        "shadow": {
+                          "type": "ipb",
+                          "id": "7f6BH@_e~mJOmx*4qqdt",
+                          "fields": {
+                            "V": "F"
+                          }
+                        }
+                      },
+                      "P7": {
+                        "shadow": {
+                          "type": "ipb",
+                          "id": "Fw9)zN.y)6Si;{PQF.HK",
+                          "fields": {
+                            "V": "T"
+                          }
+                        }
+                      }
+                    },
+                    "next": {
+                      "block": {
+                        "type": "a",
+                        "id": "frx{bgA`69pgw=5O=b3-",
+                        "extraState": {
+                          "X": 887,
+                          "L": [
+                            1,
+                            2,
+                            3,
+                            4,
+                            5,
+                            6,
+                            7
+                          ],
+                          "T": "CreateAlongPathMotion",
+                          "OT": null
+                        },
+                        "fields": {
+                          "P6": {
+                            "name": "Created Entity",
+                            "type": "AlongPathMotion"
+                          }
+                        },
+                        "inputs": {
+                          "P1": {
+                            "shadow": {
+                              "type": "tys",
+                              "id": "fOATjITcH($d+Z36rL#A",
+                              "extraState": "Entity"
+                            },
+                            "block": {
+                              "type": "pke",
+                              "id": "Mi4W1oGHI3(1u6nz$kv/",
+                              "fields": {
+                                "HD": "hffztsqqso7-lw7lmhnn-2mwx0ree7c5",
+                                "E": "HnUJc5Va"
+                              }
+                            }
+                          },
+                          "P2": {
+                            "shadow": {
+                              "type": "tys",
+                              "id": "nMk?AEV4Faw[!zw-;T;}",
+                              "extraState": "CustomCurvePath"
+                            },
+                            "block": {
+                              "type": "pke",
+                              "id": "UmomHu=[sMI7uRE_?iSa",
+                              "fields": {
+                                "HD": "hffztsqqso7-lw7lmhnn-2mwx0ree7c5",
+                                "E": "WwEcdb8n"
+                              }
+                            }
+                          },
+                          "P3": {
+                            "shadow": {
+                              "type": "ipe",
+                              "id": "~nyT1y,|c%8bu[S)6kyg",
+                              "extraState": "TweenStyle",
+                              "fields": {
+                                "I": "Loop"
+                              }
+                            }
+                          },
+                          "P4": {
+                            "shadow": {
+                              "type": "ipf",
+                              "id": "-G}a-=Q^rLTxaBAIR,j2",
+                              "fields": {
+                                "V": 5
+                              }
+                            }
+                          },
+                          "P5": {
+                            "shadow": {
+                              "type": "ipb",
+                              "id": "{8-=+9{~)nvMX(@!{_ow",
+                              "fields": {
+                                "V": "F"
+                              }
+                            }
+                          },
+                          "P7": {
+                            "shadow": {
+                              "type": "ipb",
+                              "id": "=5f5@G?Ct*Irpcx,MF$n",
+                              "fields": {
+                                "V": "T"
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  "variables": [
+    {
+      "id": "vS5Oti4qM",
+      "name": "pl",
+      "type": "Player",
+      "value": null
+    }
+  ],
+  "graphData": {
+    "ownerType": "Entity",
+    "componentTypes": "Entity",
+    "isStatic": false,
+    "platform": 2
+  }
+}
+//"{FE:{"v":"1.12.3559061","c":{"FF":4701},"s":100}

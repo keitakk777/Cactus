@@ -1,0 +1,17 @@
+{
+  "_tag": {
+    "type": "ff.morph",
+    "resourceId": "Morph"
+  },
+  "_entityId": "jny8N7pW",
+  "children": [],
+  "prefabVariant": null,
+  "activeValue": null,
+  "unlockedValue": null,
+  "editorLockValue": false,
+  "editorVisibleValue": true,
+  "modId": 27,
+  "modOpen": true,
+  "_entityName": "Morph模组"
+}
+//"{FE:{"v":"1.12.3559061","c":{"FF":4701},"s":100}

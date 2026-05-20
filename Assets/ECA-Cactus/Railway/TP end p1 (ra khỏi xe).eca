@@ -1,0 +1,176 @@
+{
+  "blocks": {
+    "languageVersion": 0,
+    "blocks": [
+      {
+        "type": "e",
+        "id": "s150_dup_block",
+        "x": 134,
+        "y": 19,
+        "extraState": {
+          "X": 150,
+          "L": [
+            1
+          ],
+          "O": [
+            "o"
+          ],
+          "T": "OnPlayerEnter",
+          "OT": "CustomizeTrigger"
+        },
+        "fields": {
+          "P1": {
+            "name": "Player",
+            "type": "Player"
+          }
+        },
+        "next": {
+          "block": {
+            "type": "a",
+            "id": "?EOYM[!O]oqv#c;%WM3c",
+            "extraState": {
+              "X": 579,
+              "L": [
+                1,
+                2,
+                3
+              ],
+              "O": [
+                "",
+                "",
+                ""
+              ],
+              "T": "TeleportPlayerPositionAndForward",
+              "OT": null
+            },
+            "inputs": {
+              "P1": {
+                "shadow": {
+                  "type": "tys",
+                  "id": "L1Ex`!@Prz@|o?hN0K=h",
+                  "extraState": "PlayerOrVehicle"
+                },
+                "block": {
+                  "type": "lcg",
+                  "id": "MiXF+.@qF$[WRLZcA/C=",
+                  "extraState": "s150_dup_blockP1",
+                  "fields": {
+                    "VR": "Player"
+                  }
+                }
+              },
+              "P2": {
+                "shadow": {
+                  "type": "ipv",
+                  "id": "Y[ZJ;%)z5U4F3x3[yw02",
+                  "fields": {
+                    "V1": 186.996658,
+                    "V2": 4.032147,
+                    "V3": 64.10006
+                  }
+                }
+              },
+              "P3": {
+                "shadow": {
+                  "type": "ipv",
+                  "id": "F@h7B]SVOtqD/$Wck~(I",
+                  "fields": {
+                    "V1": 0,
+                    "V2": 0,
+                    "V3": 0
+                  }
+                }
+              }
+            },
+            "next": {
+              "block": {
+                "type": "a",
+                "id": "f=;+@8iK@?Ugha=.i6KB",
+                "extraState": {
+                  "X": 354,
+                  "L": [
+                    1
+                  ],
+                  "O": [
+                    ""
+                  ],
+                  "T": "RemoveEntity",
+                  "OT": null
+                },
+                "inputs": {
+                  "P1": {
+                    "shadow": {
+                      "type": "tys",
+                      "id": "5Y*I#3DkFkk_+rQnboVY",
+                      "extraState": "entity"
+                    },
+                    "block": {
+                      "type": "pke",
+                      "id": "spke_dup_block",
+                      "fields": {
+                        "HD": "hffztsqqso7-lw7lmhnn-2mwx0ree7c5",
+                        "E": "ZD76AQrs"
+                      }
+                    }
+                  }
+                },
+                "next": {
+                  "block": {
+                    "type": "a",
+                    "id": "PvFl?M)Ns$Jf[])q23Zw",
+                    "extraState": {
+                      "X": 413,
+                      "L": [
+                        1,
+                        2
+                      ],
+                      "O": [
+                        "",
+                        ""
+                      ],
+                      "T": "SetActive",
+                      "OT": null
+                    },
+                    "inputs": {
+                      "P1": {
+                        "shadow": {
+                          "type": "tys",
+                          "id": "x0m7!]cY)5Yf.-J+DI##",
+                          "extraState": "Entity"
+                        },
+                        "block": {
+                          "type": "pke",
+                          "id": "_y~V[IJ-dn%rGHvTIW:D",
+                          "fields": {
+                            "HD": "hffztsqqso7-lw7lmhnn-2mwx0ree7c5",
+                            "E": "IsL7e8tO"
+                          }
+                        }
+                      },
+                      "P2": {
+                        "shadow": {
+                          "type": "ipb",
+                          "id": "~ou7AHr7Wf!u^=Hj.5Ua",
+                          "fields": {
+                            "V": "T"
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  "graphData": {
+    "ownerType": "Entity",
+    "componentTypes": "CustomizeTrigger",
+    "isStatic": false,
+    "platform": 2
+  }
+}
+//"{FE:{"v":"1.13.3737256","c":{"FF":4901},"s":100}

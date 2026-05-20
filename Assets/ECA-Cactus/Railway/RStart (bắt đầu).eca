@@ -1,0 +1,522 @@
+{
+  "blocks": {
+    "languageVersion": 0,
+    "blocks": [
+      {
+        "type": "e",
+        "id": "OQ7yf}$A}bKu?Y]jJHpA",
+        "x": 691,
+        "y": -138,
+        "extraState": {
+          "X": 150,
+          "L": [
+            1
+          ],
+          "O": [
+            "o"
+          ],
+          "T": "OnPlayerEnter",
+          "OT": "CustomizeTrigger"
+        },
+        "fields": {
+          "P1": {
+            "name": "Player",
+            "type": "Player"
+          }
+        },
+        "next": {
+          "block": {
+            "type": "a",
+            "id": "lwK,*J^]pck8DX_uCCtC",
+            "extraState": {
+              "X": 579,
+              "L": [
+                1,
+                2,
+                3
+              ],
+              "O": [
+                "",
+                "",
+                ""
+              ],
+              "T": "TeleportPlayerPositionAndForward",
+              "OT": null
+            },
+            "inputs": {
+              "P1": {
+                "shadow": {
+                  "type": "tys",
+                  "id": "*:p^gLzd;r|Xw?(}tARm",
+                  "extraState": "PlayerOrVehicle"
+                },
+                "block": {
+                  "type": "lcg",
+                  "id": "Asv`W*o`w-Oz;V$x{nc1",
+                  "extraState": "OQ7yf}$A}bKu?Y]jJHpAP1",
+                  "fields": {
+                    "VR": "Player"
+                  }
+                }
+              },
+              "P2": {
+                "shadow": {
+                  "type": "ipv",
+                  "id": "HBIf@9Ca4xavCY[C9*P.",
+                  "fields": {
+                    "V1": 120.275841,
+                    "V2": 0.815,
+                    "V3": 33.798
+                  }
+                }
+              },
+              "P3": {
+                "shadow": {
+                  "type": "ipv",
+                  "id": "akzvs?bMDa;@l!*ENO$-",
+                  "fields": {
+                    "V1": 0,
+                    "V2": 0,
+                    "V3": 0
+                  }
+                }
+              }
+            },
+            "next": {
+              "block": {
+                "type": "a",
+                "id": "!f=Y;kliV6V9(+e*{XLT",
+                "extraState": {
+                  "X": 413,
+                  "L": [
+                    1,
+                    2
+                  ],
+                  "O": [
+                    "",
+                    ""
+                  ],
+                  "T": "SetActive",
+                  "OT": null
+                },
+                "inputs": {
+                  "P1": {
+                    "shadow": {
+                      "type": "tys",
+                      "id": "ddJm;vMcQC`@gL0yBy@3",
+                      "extraState": "Entity"
+                    },
+                    "block": {
+                      "type": "pke",
+                      "id": "FybIPsN,)A%Ev1Mv-BL4",
+                      "fields": {
+                        "HD": "hffztsqqso7-lw7lmhnn-2mwx0ree7c5",
+                        "E": "0mfuaJ1Z"
+                      }
+                    }
+                  },
+                  "P2": {
+                    "shadow": {
+                      "type": "ipb",
+                      "id": "zx3agIx7uCKceqy.9F5k",
+                      "fields": {
+                        "V": "T"
+                      }
+                    }
+                  }
+                },
+                "next": {
+                  "block": {
+                    "type": "a",
+                    "id": "n%#+(z`E3{SvwNX/D||=",
+                    "extraState": {
+                      "X": 413,
+                      "L": [
+                        1,
+                        2
+                      ],
+                      "O": [
+                        "",
+                        ""
+                      ],
+                      "T": "SetActive",
+                      "OT": null
+                    },
+                    "inputs": {
+                      "P1": {
+                        "shadow": {
+                          "type": "tys",
+                          "id": "ddJm;vMcQC`@gL0yBy@3",
+                          "extraState": "Entity"
+                        },
+                        "block": {
+                          "type": "pke",
+                          "id": "j~.!W=;lyb%mWU+P+e1g",
+                          "fields": {
+                            "HD": "hffztsqqso7-lw7lmhnn-2mwx0ree7c5",
+                            "E": "zNgWrvDU"
+                          }
+                        }
+                      },
+                      "P2": {
+                        "shadow": {
+                          "type": "ipb",
+                          "id": "9u-7|4Z74W3IE/Rrd6=v",
+                          "fields": {
+                            "V": "F"
+                          }
+                        }
+                      }
+                    },
+                    "next": {
+                      "block": {
+                        "type": "ipcm",
+                        "id": "]HA4#eDv[}/bfk)gMK.F",
+                        "inputs": {
+                          "V": {
+                            "shadow": {
+                              "type": "ipta",
+                              "id": "OH#!=f4dBTzeO{I/8Sjt",
+                              "fields": {
+                                "V": "khi người chơi được tele vào đây (dòng 1)\nthì tường sẽ tắt để người chơi đi qua\nnếu người chơi đã vượt qua thì tường sẽ được\nbật lại để tránh người chơi về lại chỗ này"
+                              }
+                            }
+                          }
+                        },
+                        "next": {
+                          "block": {
+                            "type": "a",
+                            "id": "{4nM8Z[S#XVVw`I7`=vG",
+                            "extraState": {
+                              "X": 30,
+                              "L": [
+                                1
+                              ],
+                              "O": [
+                                ""
+                              ],
+                              "T": "WaitForSeconds",
+                              "OT": null
+                            },
+                            "inputs": {
+                              "P1": {
+                                "shadow": {
+                                  "type": "ipi",
+                                  "id": "*tx/U07_0GO,h3hm8ipg",
+                                  "fields": {
+                                    "V": 2000
+                                  }
+                                }
+                              }
+                            },
+                            "next": {
+                              "block": {
+                                "type": "ipcm",
+                                "id": "LCvAo]M#`DXXStVv5fC!",
+                                "inputs": {
+                                  "V": {
+                                    "shadow": {
+                                      "type": "ipta",
+                                      "id": "K5c]AR+[BD@Nte|eMId)",
+                                      "fields": {
+                                        "V": "đợi 2s để người chơi ổn định mới cho đi vì có thể \nbị lag mạng,.. \nnếu tele xong đi luôn thì có thể dẫn đến\n người chơi chưa kịp vào xe tàu"
+                                      }
+                                    }
+                                  }
+                                },
+                                "next": {
+                                  "block": {
+                                    "type": "a",
+                                    "id": "C=BTsUiEv^.no#6bwY|g",
+                                    "extraState": {
+                                      "X": 887,
+                                      "L": [
+                                        1,
+                                        2,
+                                        3,
+                                        4,
+                                        5,
+                                        6,
+                                        7
+                                      ],
+                                      "O": [
+                                        "",
+                                        "",
+                                        "",
+                                        "",
+                                        "",
+                                        "o",
+                                        ""
+                                      ],
+                                      "T": "CreateAlongPathMotion",
+                                      "OT": null
+                                    },
+                                    "fields": {
+                                      "P6": {
+                                        "name": "Created Entity",
+                                        "type": "AlongPathMotion"
+                                      }
+                                    },
+                                    "inputs": {
+                                      "P1": {
+                                        "shadow": {
+                                          "type": "tys",
+                                          "id": "SpL{_%dY|AnMOQF@w,e!",
+                                          "extraState": "Entity"
+                                        },
+                                        "block": {
+                                          "type": "pke",
+                                          "id": "lT0~h%j*ouoig_`qKW]W",
+                                          "fields": {
+                                            "HD": "hffztsqqso7-lw7lmhnn-2mwx0ree7c5",
+                                            "E": "AD6O6K2m"
+                                          }
+                                        }
+                                      },
+                                      "P2": {
+                                        "shadow": {
+                                          "type": "tys",
+                                          "id": "9bC!8Att}N$wdkk!O_.i",
+                                          "extraState": "CustomCurvePath"
+                                        },
+                                        "block": {
+                                          "type": "pke",
+                                          "id": "spke_dup_block",
+                                          "fields": {
+                                            "HD": "hffztsqqso7-lw7lmhnn-2mwx0ree7c5",
+                                            "E": "1hOhJJJt"
+                                          }
+                                        }
+                                      },
+                                      "P3": {
+                                        "shadow": {
+                                          "type": "ipe",
+                                          "id": "R90W,Zl1`0ZfWi-p`|+O",
+                                          "extraState": "TweenStyle",
+                                          "fields": {
+                                            "I": "Once"
+                                          }
+                                        }
+                                      },
+                                      "P4": {
+                                        "shadow": {
+                                          "type": "ipf",
+                                          "id": "m]sWh.v,Wowd=/A|$Du7",
+                                          "fields": {
+                                            "V": 3.1
+                                          }
+                                        }
+                                      },
+                                      "P5": {
+                                        "shadow": {
+                                          "type": "ipb",
+                                          "id": "XH02(,WUFoE0:,YKE6Ou",
+                                          "fields": {
+                                            "V": "F"
+                                          }
+                                        }
+                                      },
+                                      "P7": {
+                                        "shadow": {
+                                          "type": "ipb",
+                                          "id": "JQS3#_$hLoKt^k?}HBo]",
+                                          "fields": {
+                                            "V": "T"
+                                          }
+                                        }
+                                      }
+                                    },
+                                    "next": {
+                                      "block": {
+                                        "type": "a",
+                                        "id": "Id/D=6(9[ltiY]aV1J{2",
+                                        "extraState": {
+                                          "X": 30,
+                                          "L": [
+                                            1
+                                          ],
+                                          "O": [
+                                            ""
+                                          ],
+                                          "T": "WaitForSeconds",
+                                          "OT": null
+                                        },
+                                        "inputs": {
+                                          "P1": {
+                                            "shadow": {
+                                              "type": "ipi",
+                                              "id": "X`M/eDq5;y.^gwLWL(Sl",
+                                              "fields": {
+                                                "V": 5000
+                                              }
+                                            }
+                                          }
+                                        },
+                                        "next": {
+                                          "block": {
+                                            "type": "a",
+                                            "id": "W}?;}S;..;/n~^HC}aC=",
+                                            "extraState": {
+                                              "X": 413,
+                                              "L": [
+                                                1,
+                                                2
+                                              ],
+                                              "O": [
+                                                "",
+                                                ""
+                                              ],
+                                              "T": "SetActive",
+                                              "OT": null
+                                            },
+                                            "inputs": {
+                                              "P1": {
+                                                "shadow": {
+                                                  "type": "tys",
+                                                  "id": "ddJm;vMcQC`@gL0yBy@3",
+                                                  "extraState": "Entity"
+                                                },
+                                                "block": {
+                                                  "type": "pke",
+                                                  "id": "y~u:I|$Vqk_d6j^OvJwM",
+                                                  "fields": {
+                                                    "HD": "hffztsqqso7-lw7lmhnn-2mwx0ree7c5",
+                                                    "E": "zNgWrvDU"
+                                                  }
+                                                }
+                                              },
+                                              "P2": {
+                                                "shadow": {
+                                                  "type": "ipb",
+                                                  "id": "gE;wCd]TqjF9(oPXhYaF",
+                                                  "fields": {
+                                                    "V": "T"
+                                                  }
+                                                }
+                                              }
+                                            },
+                                            "next": {
+                                              "block": {
+                                                "type": "a",
+                                                "id": "hAmg!9+%e!m9XtAJa$wI",
+                                                "extraState": {
+                                                  "X": 413,
+                                                  "L": [
+                                                    1,
+                                                    2
+                                                  ],
+                                                  "O": [
+                                                    "",
+                                                    ""
+                                                  ],
+                                                  "T": "SetActive",
+                                                  "OT": null
+                                                },
+                                                "inputs": {
+                                                  "P1": {
+                                                    "shadow": {
+                                                      "type": "tys",
+                                                      "id": "ddJm;vMcQC`@gL0yBy@3",
+                                                      "extraState": "Entity"
+                                                    },
+                                                    "block": {
+                                                      "type": "pke",
+                                                      "id": ")YD5!uT|I|?,qAU_T#s*",
+                                                      "fields": {
+                                                        "HD": "hffztsqqso7-lw7lmhnn-2mwx0ree7c5",
+                                                        "E": "0mfuaJ1Z"
+                                                      }
+                                                    }
+                                                  },
+                                                  "P2": {
+                                                    "shadow": {
+                                                      "type": "ipb",
+                                                      "id": "qE-^smXr-r0Gg^Ug:]yd",
+                                                      "fields": {
+                                                        "V": "T"
+                                                      }
+                                                    }
+                                                  }
+                                                }
+                                              }
+                                            }
+                                          }
+                                        }
+                                      }
+                                    }
+                                  }
+                                }
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "ipcm",
+        "id": ")cX:1sSIm-$Nw[Es!;j`",
+        "x": 482,
+        "y": -113,
+        "inputs": {
+          "V": {
+            "shadow": {
+              "type": "ipta",
+              "id": "KON{A/2kn!s:Mu$!zxj8",
+              "fields": {
+                "V": "lệnh tele vào xe lửa"
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "ipcm",
+        "id": "sipcm_dup_block",
+        "x": 370,
+        "y": -75,
+        "inputs": {
+          "V": {
+            "shadow": {
+              "type": "ipta",
+              "id": "+Yp{BsJq`;:p9Mzu%dQ/",
+              "fields": {
+                "V": "khi người chơi được tele vào đây (dòng 1)\nvà bắt đầu di chuyển thì sẽ có tiếng tàu kêu"
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "ipcm",
+        "id": "sXfCrB;.O*TAR?nBL/n3",
+        "x": 521,
+        "y": 230,
+        "inputs": {
+          "V": {
+            "shadow": {
+              "type": "ipta",
+              "id": "c+1O9?U%0t98-W1mrG9K",
+              "fields": {
+                "V": "lệnh kéo xe:"
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  "graphData": {
+    "ownerType": "Entity",
+    "componentTypes": "Entity",
+    "isStatic": false,
+    "platform": 2
+  }
+}
+//"{FE:{"v":"1.14.3838421","c":{"FF":5001},"s":100}

@@ -1,0 +1,1772 @@
+{
+  "blocks": {
+    "languageVersion": 0,
+    "blocks": [
+      {
+        "type": "e",
+        "id": "2l.Tz2Nxy0-6=x**KEcA",
+        "x": -816,
+        "y": 100,
+        "extraState": {
+          "X": 138,
+          "L": [],
+          "T": "OnAwake",
+          "OT": "Entity"
+        },
+        "next": {
+          "block": {
+            "type": "prs",
+            "id": "3W^dn:}lIDsq~qs8PYb[",
+            "fields": {
+              "P": "RevivePositionVec3:Player",
+              "O": "UK"
+            },
+            "inputs": {
+              "H": {
+                "shadow": {
+                  "type": "tys",
+                  "id": "4Uy=Vw]-hla+]*cezS),",
+                  "extraState": "Component"
+                },
+                "block": {
+                  "type": "ent",
+                  "id": "Ax9ww([+-E!f=_5Os(]?"
+                }
+              },
+              "V": {
+                "shadow": {
+                  "type": "tys",
+                  "id": "HsT0_(A_9brpJ]nzMxSt",
+                  "extraState": "Vector3"
+                },
+                "block": {
+                  "type": "prg",
+                  "id": "sprg_dup_block",
+                  "extraState": {
+                    "X": 1,
+                    "T": "Vector3"
+                  },
+                  "fields": {
+                    "P": "DirectPositionVec3:Player"
+                  },
+                  "inputs": {
+                    "H": {
+                      "shadow": {
+                        "type": "tys",
+                        "id": "utd;_K`)_CS}{gAu$S[5",
+                        "extraState": "Component"
+                      },
+                      "block": {
+                        "type": "ent",
+                        "id": "d42.L-OCP_hXV6;n#h)o"
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            "next": {
+              "block": {
+                "type": "a",
+                "id": "#EEmy?0dJ~!;bnzS}7td",
+                "extraState": {
+                  "X": 579,
+                  "L": [
+                    1,
+                    2,
+                    3
+                  ],
+                  "T": "TeleportPlayerPositionAndForward",
+                  "OT": null
+                },
+                "inputs": {
+                  "P1": {
+                    "shadow": {
+                      "type": "tys",
+                      "id": "{dN),Xw!6|-(DN}K3qC%",
+                      "extraState": "PlayerOrVehicle"
+                    },
+                    "block": {
+                      "type": "ent",
+                      "id": "Ex97XTC0S6d=J4rOVLrP"
+                    }
+                  },
+                  "P2": {
+                    "shadow": {
+                      "type": "ipv",
+                      "id": "(@L;^pho{1FaQM7f(;?E",
+                      "fields": {
+                        "V1": 0,
+                        "V2": 0,
+                        "V3": 0
+                      }
+                    },
+                    "block": {
+                      "type": "v",
+                      "id": "$n,J[1fK@rpWfd^5(+3:",
+                      "extraState": {
+                        "X": 56,
+                        "L": [
+                          1,
+                          2,
+                          3
+                        ],
+                        "T": "NewVector",
+                        "OT": null
+                      },
+                      "inputs": {
+                        "P1": {
+                          "shadow": {
+                            "type": "ipf",
+                            "id": "5$YFiRF`SH_c4^5Z8:F2",
+                            "fields": {
+                              "V": 148.964996
+                            }
+                          }
+                        },
+                        "P2": {
+                          "shadow": {
+                            "type": "ipf",
+                            "id": "=tkBU-F[k.9w};mPW7N}",
+                            "fields": {
+                              "V": 500.1
+                            }
+                          }
+                        },
+                        "P3": {
+                          "shadow": {
+                            "type": "ipf",
+                            "id": "LT8#:zHiw%z3iID*2YdZ",
+                            "fields": {
+                              "V": 656.838989
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "P3": {
+                    "shadow": {
+                      "type": "ipv",
+                      "id": "z0cIJe^LU8j,:V12_p8I",
+                      "fields": {
+                        "V1": 0,
+                        "V2": 0,
+                        "V3": 0
+                      }
+                    }
+                  }
+                },
+                "next": {
+                  "block": {
+                    "type": "a",
+                    "id": "t6eSSICv?Z)vAw!5r~?Q",
+                    "extraState": {
+                      "X": 528,
+                      "L": [
+                        1,
+                        2,
+                        3
+                      ],
+                      "T": "SetPlayerHubSwitch",
+                      "OT": null
+                    },
+                    "inputs": {
+                      "P1": {
+                        "shadow": {
+                          "type": "tys",
+                          "id": "b5TrV41N)(7VepxDB(Xq",
+                          "extraState": "Player"
+                        },
+                        "block": {
+                          "type": "ent",
+                          "id": "]d(3v|$RZG}b3i##7cYR"
+                        }
+                      },
+                      "P2": {
+                        "shadow": {
+                          "type": "ipe",
+                          "id": "q?gS#q]f]sY$7NPkKcHN",
+                          "extraState": "PlayerHudSwitchType",
+                          "fields": {
+                            "I": "MovementHUD"
+                          }
+                        }
+                      },
+                      "P3": {
+                        "shadow": {
+                          "type": "ipe",
+                          "id": "@]FQS?Hl7uyg@.bixn7^",
+                          "extraState": "CommonHudSwitchValue",
+                          "fields": {
+                            "I": "Close"
+                          }
+                        }
+                      }
+                    },
+                    "next": {
+                      "block": {
+                        "type": "a",
+                        "id": "blj6ciA7!+J=ax)Uq!Ai",
+                        "extraState": {
+                          "X": 528,
+                          "L": [
+                            1,
+                            2,
+                            3
+                          ],
+                          "T": "SetPlayerHubSwitch",
+                          "OT": null
+                        },
+                        "inputs": {
+                          "P1": {
+                            "shadow": {
+                              "type": "tys",
+                              "id": "b5TrV41N)(7VepxDB(Xq",
+                              "extraState": "Player"
+                            },
+                            "block": {
+                              "type": "ent",
+                              "id": "3uzPjJF|ff)Cs^_s#4O)"
+                            }
+                          },
+                          "P2": {
+                            "shadow": {
+                              "type": "ipe",
+                              "id": "HF[-4o_rD8`sN?~lax$E",
+                              "extraState": "PlayerHudSwitchType",
+                              "fields": {
+                                "I": "SprintHUD"
+                              }
+                            }
+                          },
+                          "P3": {
+                            "shadow": {
+                              "type": "ipe",
+                              "id": "l:0Od`I,w95Z{9Yp!~H*",
+                              "extraState": "CommonHudSwitchValue",
+                              "fields": {
+                                "I": "Close"
+                              }
+                            }
+                          }
+                        },
+                        "next": {
+                          "block": {
+                            "type": "a",
+                            "id": "*^#OD9pFy*Jk2t;E]TZ4",
+                            "extraState": {
+                              "X": 528,
+                              "L": [
+                                1,
+                                2,
+                                3
+                              ],
+                              "T": "SetPlayerHubSwitch",
+                              "OT": null
+                            },
+                            "inputs": {
+                              "P1": {
+                                "shadow": {
+                                  "type": "tys",
+                                  "id": "b5TrV41N)(7VepxDB(Xq",
+                                  "extraState": "Player"
+                                },
+                                "block": {
+                                  "type": "ent",
+                                  "id": "98DARk1Q+Wq0]tlkhlDb"
+                                }
+                              },
+                              "P2": {
+                                "shadow": {
+                                  "type": "ipe",
+                                  "id": ")O6shjU2Mf/M7~r#Ru7{",
+                                  "extraState": "PlayerHudSwitchType",
+                                  "fields": {
+                                    "I": "AttackHUD"
+                                  }
+                                }
+                              },
+                              "P3": {
+                                "shadow": {
+                                  "type": "ipe",
+                                  "id": "Kkr#GdFup7P-CPitJw*d",
+                                  "extraState": "CommonHudSwitchValue",
+                                  "fields": {
+                                    "I": "Close"
+                                  }
+                                }
+                              }
+                            },
+                            "next": {
+                              "block": {
+                                "type": "a",
+                                "id": ")DWau7Yp85w=yBO1`$Y|",
+                                "extraState": {
+                                  "X": 528,
+                                  "L": [
+                                    1,
+                                    2,
+                                    3
+                                  ],
+                                  "T": "SetPlayerHubSwitch",
+                                  "OT": null
+                                },
+                                "inputs": {
+                                  "P1": {
+                                    "shadow": {
+                                      "type": "tys",
+                                      "id": "b5TrV41N)(7VepxDB(Xq",
+                                      "extraState": "Player"
+                                    },
+                                    "block": {
+                                      "type": "ent",
+                                      "id": "OG`i=a3cd}W3l`|::~Fz"
+                                    }
+                                  },
+                                  "P2": {
+                                    "shadow": {
+                                      "type": "ipe",
+                                      "id": "l~v_ogDb-ZkVq?Y_Cesr",
+                                      "extraState": "PlayerHudSwitchType",
+                                      "fields": {
+                                        "I": "JumpHUD"
+                                      }
+                                    }
+                                  },
+                                  "P3": {
+                                    "shadow": {
+                                      "type": "ipe",
+                                      "id": "#QgFGLCQ4UmC5x$nOl6v",
+                                      "extraState": "CommonHudSwitchValue",
+                                      "fields": {
+                                        "I": "Close"
+                                      }
+                                    }
+                                  }
+                                },
+                                "next": {
+                                  "block": {
+                                    "type": "a",
+                                    "id": "u%:MyGOF|,],8WJF:L8%",
+                                    "extraState": {
+                                      "X": 528,
+                                      "L": [
+                                        1,
+                                        2,
+                                        3
+                                      ],
+                                      "T": "SetPlayerHubSwitch",
+                                      "OT": null
+                                    },
+                                    "inputs": {
+                                      "P1": {
+                                        "shadow": {
+                                          "type": "tys",
+                                          "id": "b5TrV41N)(7VepxDB(Xq",
+                                          "extraState": "Player"
+                                        },
+                                        "block": {
+                                          "type": "ent",
+                                          "id": "$o/Mn=:jHy(+1[BUin2)"
+                                        }
+                                      },
+                                      "P2": {
+                                        "shadow": {
+                                          "type": "ipe",
+                                          "id": "`s)aw-OWz[D6uA~;^8e`",
+                                          "extraState": "PlayerHudSwitchType",
+                                          "fields": {
+                                            "I": "KillingTipsHUD"
+                                          }
+                                        }
+                                      },
+                                      "P3": {
+                                        "shadow": {
+                                          "type": "ipe",
+                                          "id": "H=u@y}v(nZ,c@fXJG-cl",
+                                          "extraState": "CommonHudSwitchValue",
+                                          "fields": {
+                                            "I": "Close"
+                                          }
+                                        }
+                                      }
+                                    },
+                                    "next": {
+                                      "block": {
+                                        "type": "a",
+                                        "id": "3#xv=^Hvok.!lD|s*pPR",
+                                        "extraState": {
+                                          "X": 528,
+                                          "L": [
+                                            1,
+                                            2,
+                                            3
+                                          ],
+                                          "T": "SetPlayerHubSwitch",
+                                          "OT": null
+                                        },
+                                        "inputs": {
+                                          "P1": {
+                                            "shadow": {
+                                              "type": "tys",
+                                              "id": "b5TrV41N)(7VepxDB(Xq",
+                                              "extraState": "Player"
+                                            },
+                                            "block": {
+                                              "type": "ent",
+                                              "id": "UGT0V^t*Mgr)CER+`{2g"
+                                            }
+                                          },
+                                          "P2": {
+                                            "shadow": {
+                                              "type": "ipe",
+                                              "id": "cZRDKwtI)TCx8iiaQERl",
+                                              "extraState": "PlayerHudSwitchType",
+                                              "fields": {
+                                                "I": "WeaponHUD"
+                                              }
+                                            }
+                                          },
+                                          "P3": {
+                                            "shadow": {
+                                              "type": "ipe",
+                                              "id": "=6NCz`yiwc9U+?!#XaHu",
+                                              "extraState": "CommonHudSwitchValue",
+                                              "fields": {
+                                                "I": "Close"
+                                              }
+                                            }
+                                          }
+                                        },
+                                        "next": {
+                                          "block": {
+                                            "type": "a",
+                                            "id": "pa;6);84IMY^7_eg:dbZ",
+                                            "extraState": {
+                                              "X": 528,
+                                              "L": [
+                                                1,
+                                                2,
+                                                3
+                                              ],
+                                              "T": "SetPlayerHubSwitch",
+                                              "OT": null
+                                            },
+                                            "inputs": {
+                                              "P1": {
+                                                "shadow": {
+                                                  "type": "tys",
+                                                  "id": "b5TrV41N)(7VepxDB(Xq",
+                                                  "extraState": "Player"
+                                                },
+                                                "block": {
+                                                  "type": "ent",
+                                                  "id": "b[[{7WF]g#cWKP,F48X^"
+                                                }
+                                              },
+                                              "P2": {
+                                                "shadow": {
+                                                  "type": "ipe",
+                                                  "id": "$I}=74NA.w5kKvDC(8.a",
+                                                  "extraState": "PlayerHudSwitchType",
+                                                  "fields": {
+                                                    "I": "MinMapHUD"
+                                                  }
+                                                }
+                                              },
+                                              "P3": {
+                                                "shadow": {
+                                                  "type": "ipe",
+                                                  "id": "=9^X9Y6}4g=oj_J2O3xZ",
+                                                  "extraState": "CommonHudSwitchValue",
+                                                  "fields": {
+                                                    "I": "Close"
+                                                  }
+                                                }
+                                              }
+                                            },
+                                            "next": {
+                                              "block": {
+                                                "type": "a",
+                                                "id": "|ymsyJPFyK}EP.fhjabv",
+                                                "extraState": {
+                                                  "X": 528,
+                                                  "L": [
+                                                    1,
+                                                    2,
+                                                    3
+                                                  ],
+                                                  "T": "SetPlayerHubSwitch",
+                                                  "OT": null
+                                                },
+                                                "inputs": {
+                                                  "P1": {
+                                                    "shadow": {
+                                                      "type": "tys",
+                                                      "id": "b5TrV41N)(7VepxDB(Xq",
+                                                      "extraState": "Player"
+                                                    },
+                                                    "block": {
+                                                      "type": "ent",
+                                                      "id": "FkgBCJn*%WC6G$2f=^+s"
+                                                    }
+                                                  },
+                                                  "P2": {
+                                                    "shadow": {
+                                                      "type": "ipe",
+                                                      "id": "iE.R)k`v1gssOgW-m49H",
+                                                      "extraState": "PlayerHudSwitchType",
+                                                      "fields": {
+                                                        "I": "BagHUD"
+                                                      }
+                                                    }
+                                                  },
+                                                  "P3": {
+                                                    "shadow": {
+                                                      "type": "ipe",
+                                                      "id": "_f_[G13aH`+bT8;^0%a6",
+                                                      "extraState": "CommonHudSwitchValue",
+                                                      "fields": {
+                                                        "I": "Close"
+                                                      }
+                                                    }
+                                                  }
+                                                },
+                                                "next": {
+                                                  "block": {
+                                                    "type": "a",
+                                                    "id": "):rt4xrO=#XCJm~(H;(:",
+                                                    "extraState": {
+                                                      "X": 528,
+                                                      "L": [
+                                                        1,
+                                                        2,
+                                                        3
+                                                      ],
+                                                      "T": "SetPlayerHubSwitch",
+                                                      "OT": null
+                                                    },
+                                                    "inputs": {
+                                                      "P1": {
+                                                        "shadow": {
+                                                          "type": "tys",
+                                                          "id": "b5TrV41N)(7VepxDB(Xq",
+                                                          "extraState": "Player"
+                                                        },
+                                                        "block": {
+                                                          "type": "ent",
+                                                          "id": "gj7pwQ/2[y`g7n-/zy.o"
+                                                        }
+                                                      },
+                                                      "P2": {
+                                                        "shadow": {
+                                                          "type": "ipe",
+                                                          "id": "BV+P:Av[!}-}`+Qv7lcd",
+                                                          "extraState": "PlayerHudSwitchType",
+                                                          "fields": {
+                                                            "I": "MedicalPropsHUD"
+                                                          }
+                                                        }
+                                                      },
+                                                      "P3": {
+                                                        "shadow": {
+                                                          "type": "ipe",
+                                                          "id": ")tJWl6MB+5Ejdt_:hTk;",
+                                                          "extraState": "CommonHudSwitchValue",
+                                                          "fields": {
+                                                            "I": "Close"
+                                                          }
+                                                        }
+                                                      }
+                                                    },
+                                                    "next": {
+                                                      "block": {
+                                                        "type": "a",
+                                                        "id": "/9;7JD_YrrfLS?^Q^.4b",
+                                                        "extraState": {
+                                                          "X": 528,
+                                                          "L": [
+                                                            1,
+                                                            2,
+                                                            3
+                                                          ],
+                                                          "T": "SetPlayerHubSwitch",
+                                                          "OT": null
+                                                        },
+                                                        "inputs": {
+                                                          "P1": {
+                                                            "shadow": {
+                                                              "type": "tys",
+                                                              "id": "b5TrV41N)(7VepxDB(Xq",
+                                                              "extraState": "Player"
+                                                            },
+                                                            "block": {
+                                                              "type": "ent",
+                                                              "id": "dY7itar.z+i{J6-|I=C9"
+                                                            }
+                                                          },
+                                                          "P2": {
+                                                            "shadow": {
+                                                              "type": "ipe",
+                                                              "id": "o/)Pk+Y$=-e[WW*=]9si",
+                                                              "extraState": "PlayerHudSwitchType",
+                                                              "fields": {
+                                                                "I": "CrouchHUD"
+                                                              }
+                                                            }
+                                                          },
+                                                          "P3": {
+                                                            "shadow": {
+                                                              "type": "ipe",
+                                                              "id": "_#yYyu#QuEZiYW+V./p3",
+                                                              "extraState": "CommonHudSwitchValue",
+                                                              "fields": {
+                                                                "I": "Close"
+                                                              }
+                                                            }
+                                                          }
+                                                        },
+                                                        "next": {
+                                                          "block": {
+                                                            "type": "a",
+                                                            "id": "7TE!Co,`YqKM_-2)rG8R",
+                                                            "extraState": {
+                                                              "X": 528,
+                                                              "L": [
+                                                                1,
+                                                                2,
+                                                                3
+                                                              ],
+                                                              "T": "SetPlayerHubSwitch",
+                                                              "OT": null
+                                                            },
+                                                            "inputs": {
+                                                              "P1": {
+                                                                "shadow": {
+                                                                  "type": "tys",
+                                                                  "id": "b5TrV41N)(7VepxDB(Xq",
+                                                                  "extraState": "Player"
+                                                                },
+                                                                "block": {
+                                                                  "type": "ent",
+                                                                  "id": "K/nseCdq/Q*,SI3+@}g%"
+                                                                }
+                                                              },
+                                                              "P2": {
+                                                                "shadow": {
+                                                                  "type": "ipe",
+                                                                  "id": "GG2a;*?BoYSyb;/vI|$8",
+                                                                  "extraState": "PlayerHudSwitchType",
+                                                                  "fields": {
+                                                                    "I": "CreepHUD"
+                                                                  }
+                                                                }
+                                                              },
+                                                              "P3": {
+                                                                "shadow": {
+                                                                  "type": "ipe",
+                                                                  "id": "mekvLK[vd[g-mAlJ{.o?",
+                                                                  "extraState": "CommonHudSwitchValue",
+                                                                  "fields": {
+                                                                    "I": "Close"
+                                                                  }
+                                                                }
+                                                              }
+                                                            },
+                                                            "next": {
+                                                              "block": {
+                                                                "type": "a",
+                                                                "id": "o*N*n}xYk,oQJ05dOA*e",
+                                                                "extraState": {
+                                                                  "X": 528,
+                                                                  "L": [
+                                                                    1,
+                                                                    2,
+                                                                    3
+                                                                  ],
+                                                                  "T": "SetPlayerHubSwitch",
+                                                                  "OT": null
+                                                                },
+                                                                "inputs": {
+                                                                  "P1": {
+                                                                    "shadow": {
+                                                                      "type": "tys",
+                                                                      "id": "b5TrV41N)(7VepxDB(Xq",
+                                                                      "extraState": "Player"
+                                                                    },
+                                                                    "block": {
+                                                                      "type": "ent",
+                                                                      "id": "9[x:s{K7zOI]a+{L[#P("
+                                                                    }
+                                                                  },
+                                                                  "P2": {
+                                                                    "shadow": {
+                                                                      "type": "ipe",
+                                                                      "id": "a)sz^skAxav04}SLta$b",
+                                                                      "extraState": "PlayerHudSwitchType",
+                                                                      "fields": {
+                                                                        "I": "TeammatesInfoHUD"
+                                                                      }
+                                                                    }
+                                                                  },
+                                                                  "P3": {
+                                                                    "shadow": {
+                                                                      "type": "ipe",
+                                                                      "id": "Q{l(M[?.;td-eVc3B,,F",
+                                                                      "extraState": "CommonHudSwitchValue",
+                                                                      "fields": {
+                                                                        "I": "Close"
+                                                                      }
+                                                                    }
+                                                                  }
+                                                                },
+                                                                "next": {
+                                                                  "block": {
+                                                                    "type": "a",
+                                                                    "id": "c3x:r8E(=/MRw}8[pT/|",
+                                                                    "extraState": {
+                                                                      "X": 528,
+                                                                      "L": [
+                                                                        1,
+                                                                        2,
+                                                                        3
+                                                                      ],
+                                                                      "T": "SetPlayerHubSwitch",
+                                                                      "OT": null
+                                                                    },
+                                                                    "inputs": {
+                                                                      "P1": {
+                                                                        "shadow": {
+                                                                          "type": "tys",
+                                                                          "id": "b5TrV41N)(7VepxDB(Xq",
+                                                                          "extraState": "Player"
+                                                                        },
+                                                                        "block": {
+                                                                          "type": "ent",
+                                                                          "id": "Ftb@#VeYucvn8d}krl@8"
+                                                                        }
+                                                                      },
+                                                                      "P2": {
+                                                                        "shadow": {
+                                                                          "type": "ipe",
+                                                                          "id": "AGwX_QWjDVuM?v$UYk$y",
+                                                                          "extraState": "PlayerHudSwitchType",
+                                                                          "fields": {
+                                                                            "I": "AttackGrenadeHUD"
+                                                                          }
+                                                                        }
+                                                                      },
+                                                                      "P3": {
+                                                                        "shadow": {
+                                                                          "type": "ipe",
+                                                                          "id": "AXO)z~mgF[aR@b7QC@Th",
+                                                                          "extraState": "CommonHudSwitchValue",
+                                                                          "fields": {
+                                                                            "I": "Close"
+                                                                          }
+                                                                        }
+                                                                      }
+                                                                    },
+                                                                    "next": {
+                                                                      "block": {
+                                                                        "type": "a",
+                                                                        "id": "~TuN_lmzIjQ6q/^nC!Ye",
+                                                                        "extraState": {
+                                                                          "X": 528,
+                                                                          "L": [
+                                                                            1,
+                                                                            2,
+                                                                            3
+                                                                          ],
+                                                                          "T": "SetPlayerHubSwitch",
+                                                                          "OT": null
+                                                                        },
+                                                                        "inputs": {
+                                                                          "P1": {
+                                                                            "shadow": {
+                                                                              "type": "tys",
+                                                                              "id": "b5TrV41N)(7VepxDB(Xq",
+                                                                              "extraState": "Player"
+                                                                            },
+                                                                            "block": {
+                                                                              "type": "ent",
+                                                                              "id": "L$-9T;~c{T?!GCYs~@`S"
+                                                                            }
+                                                                          },
+                                                                          "P2": {
+                                                                            "shadow": {
+                                                                              "type": "ipe",
+                                                                              "id": "+XA%^|dr.nEXM6QH5A4f",
+                                                                              "extraState": "PlayerHudSwitchType",
+                                                                              "fields": {
+                                                                                "I": "DefenceGrenadeHUD"
+                                                                              }
+                                                                            }
+                                                                          },
+                                                                          "P3": {
+                                                                            "shadow": {
+                                                                              "type": "ipe",
+                                                                              "id": "Z8QcX{HA[fJz`{!4p6Ma",
+                                                                              "extraState": "CommonHudSwitchValue",
+                                                                              "fields": {
+                                                                                "I": "Close"
+                                                                              }
+                                                                            }
+                                                                          }
+                                                                        },
+                                                                        "next": {
+                                                                          "block": {
+                                                                            "type": "a",
+                                                                            "id": "b*PSn;.O/z!zd+#/:}Hk",
+                                                                            "extraState": {
+                                                                              "X": 528,
+                                                                              "L": [
+                                                                                1,
+                                                                                2,
+                                                                                3
+                                                                              ],
+                                                                              "T": "SetPlayerHubSwitch",
+                                                                              "OT": null
+                                                                            },
+                                                                            "inputs": {
+                                                                              "P1": {
+                                                                                "shadow": {
+                                                                                  "type": "tys",
+                                                                                  "id": "b5TrV41N)(7VepxDB(Xq",
+                                                                                  "extraState": "Player"
+                                                                                },
+                                                                                "block": {
+                                                                                  "type": "ent",
+                                                                                  "id": "^oP|M!qQ*k8,qzv*mv2q"
+                                                                                }
+                                                                              },
+                                                                              "P2": {
+                                                                                "shadow": {
+                                                                                  "type": "ipe",
+                                                                                  "id": "8;@XK.Y5FI5[6b`/WRzD",
+                                                                                  "extraState": "PlayerHudSwitchType",
+                                                                                  "fields": {
+                                                                                    "I": "EmotionHUD"
+                                                                                  }
+                                                                                }
+                                                                              },
+                                                                              "P3": {
+                                                                                "shadow": {
+                                                                                  "type": "ipe",
+                                                                                  "id": "0yGyqtd@82gcoMszO99B",
+                                                                                  "extraState": "CommonHudSwitchValue",
+                                                                                  "fields": {
+                                                                                    "I": "Close"
+                                                                                  }
+                                                                                }
+                                                                              }
+                                                                            },
+                                                                            "next": {
+                                                                              "block": {
+                                                                                "type": "a",
+                                                                                "id": "QK~1s%/mA!iz[e?$/r-{",
+                                                                                "extraState": {
+                                                                                  "X": 528,
+                                                                                  "L": [
+                                                                                    1,
+                                                                                    2,
+                                                                                    3
+                                                                                  ],
+                                                                                  "T": "SetPlayerHubSwitch",
+                                                                                  "OT": null
+                                                                                },
+                                                                                "inputs": {
+                                                                                  "P1": {
+                                                                                    "shadow": {
+                                                                                      "type": "tys",
+                                                                                      "id": "b5TrV41N)(7VepxDB(Xq",
+                                                                                      "extraState": "Player"
+                                                                                    },
+                                                                                    "block": {
+                                                                                      "type": "ent",
+                                                                                      "id": "P@mWV7]czzKlIG(,@JB6"
+                                                                                    }
+                                                                                  },
+                                                                                  "P2": {
+                                                                                    "shadow": {
+                                                                                      "type": "ipe",
+                                                                                      "id": "prx}vkcueR#-b;oWC8C4",
+                                                                                      "extraState": "PlayerHudSwitchType",
+                                                                                      "fields": {
+                                                                                        "I": "QuickChatBtnHUD"
+                                                                                      }
+                                                                                    }
+                                                                                  },
+                                                                                  "P3": {
+                                                                                    "shadow": {
+                                                                                      "type": "ipe",
+                                                                                      "id": "S3cV(BXg{8cX~bHu1YdM",
+                                                                                      "extraState": "CommonHudSwitchValue",
+                                                                                      "fields": {
+                                                                                        "I": "Close"
+                                                                                      }
+                                                                                    }
+                                                                                  }
+                                                                                },
+                                                                                "next": {
+                                                                                  "block": {
+                                                                                    "type": "a",
+                                                                                    "id": "@emO6O2LEOLB7*)O4v-h",
+                                                                                    "extraState": {
+                                                                                      "X": 528,
+                                                                                      "L": [
+                                                                                        1,
+                                                                                        2,
+                                                                                        3
+                                                                                      ],
+                                                                                      "T": "SetPlayerHubSwitch",
+                                                                                      "OT": null
+                                                                                    },
+                                                                                    "inputs": {
+                                                                                      "P1": {
+                                                                                        "shadow": {
+                                                                                          "type": "tys",
+                                                                                          "id": "b5TrV41N)(7VepxDB(Xq",
+                                                                                          "extraState": "Player"
+                                                                                        },
+                                                                                        "block": {
+                                                                                          "type": "ent",
+                                                                                          "id": "M*jo![2Dnz-5oRfJ,h/H"
+                                                                                        }
+                                                                                      },
+                                                                                      "P2": {
+                                                                                        "shadow": {
+                                                                                          "type": "ipe",
+                                                                                          "id": "rT)tGIFS)GCwaKG4y}yt",
+                                                                                          "extraState": "PlayerHudSwitchType",
+                                                                                          "fields": {
+                                                                                            "I": "QuickChatShowHUD"
+                                                                                          }
+                                                                                        }
+                                                                                      },
+                                                                                      "P3": {
+                                                                                        "shadow": {
+                                                                                          "type": "ipe",
+                                                                                          "id": "D]3ETd+i!!m0f$Z^9:]M",
+                                                                                          "extraState": "CommonHudSwitchValue",
+                                                                                          "fields": {
+                                                                                            "I": "Close"
+                                                                                          }
+                                                                                        }
+                                                                                      }
+                                                                                    },
+                                                                                    "next": {
+                                                                                      "block": {
+                                                                                        "type": "a",
+                                                                                        "id": "9Jf)oH?a$Vr:_*W7}YA_",
+                                                                                        "extraState": {
+                                                                                          "X": 528,
+                                                                                          "L": [
+                                                                                            1,
+                                                                                            2,
+                                                                                            3
+                                                                                          ],
+                                                                                          "T": "SetPlayerHubSwitch",
+                                                                                          "OT": null
+                                                                                        },
+                                                                                        "inputs": {
+                                                                                          "P1": {
+                                                                                            "shadow": {
+                                                                                              "type": "tys",
+                                                                                              "id": "b5TrV41N)(7VepxDB(Xq",
+                                                                                              "extraState": "Player"
+                                                                                            },
+                                                                                            "block": {
+                                                                                              "type": "ent",
+                                                                                              "id": "%ljIG;C3Irp}wAndJk!C"
+                                                                                            }
+                                                                                          },
+                                                                                          "P2": {
+                                                                                            "shadow": {
+                                                                                              "type": "ipe",
+                                                                                              "id": "Y0AGLUd(O,1wp!$#l~UG",
+                                                                                              "extraState": "PlayerHudSwitchType",
+                                                                                              "fields": {
+                                                                                                "I": "HPItemHUD"
+                                                                                              }
+                                                                                            }
+                                                                                          },
+                                                                                          "P3": {
+                                                                                            "shadow": {
+                                                                                              "type": "ipe",
+                                                                                              "id": "+!MLVb%{g?9L.ekZywqq",
+                                                                                              "extraState": "CommonHudSwitchValue",
+                                                                                              "fields": {
+                                                                                                "I": "Close"
+                                                                                              }
+                                                                                            }
+                                                                                          }
+                                                                                        },
+                                                                                        "next": {
+                                                                                          "block": {
+                                                                                            "type": "a",
+                                                                                            "id": "TRs`DCbNmBSEJz9hO@)z",
+                                                                                            "extraState": {
+                                                                                              "X": 528,
+                                                                                              "L": [
+                                                                                                1,
+                                                                                                2,
+                                                                                                3
+                                                                                              ],
+                                                                                              "T": "SetPlayerHubSwitch",
+                                                                                              "OT": null
+                                                                                            },
+                                                                                            "inputs": {
+                                                                                              "P1": {
+                                                                                                "shadow": {
+                                                                                                  "type": "tys",
+                                                                                                  "id": "b5TrV41N)(7VepxDB(Xq",
+                                                                                                  "extraState": "Player"
+                                                                                                },
+                                                                                                "block": {
+                                                                                                  "type": "ent",
+                                                                                                  "id": "Wx$^;.O[U_7`)5Cjfde="
+                                                                                                }
+                                                                                              },
+                                                                                              "P2": {
+                                                                                                "shadow": {
+                                                                                                  "type": "ipe",
+                                                                                                  "id": "a8}f~/59_hZGB+9jy?!X",
+                                                                                                  "extraState": "PlayerHudSwitchType",
+                                                                                                  "fields": {
+                                                                                                    "I": "EPItemHUD"
+                                                                                                  }
+                                                                                                }
+                                                                                              },
+                                                                                              "P3": {
+                                                                                                "shadow": {
+                                                                                                  "type": "ipe",
+                                                                                                  "id": "f%_;hH+B2p?gsTv.XSog",
+                                                                                                  "extraState": "CommonHudSwitchValue",
+                                                                                                  "fields": {
+                                                                                                    "I": "Close"
+                                                                                                  }
+                                                                                                }
+                                                                                              }
+                                                                                            },
+                                                                                            "next": {
+                                                                                              "block": {
+                                                                                                "type": "a",
+                                                                                                "id": ",9;b%AiM)koH;5bL7xo+",
+                                                                                                "extraState": {
+                                                                                                  "X": 528,
+                                                                                                  "L": [
+                                                                                                    1,
+                                                                                                    2,
+                                                                                                    3
+                                                                                                  ],
+                                                                                                  "T": "SetPlayerHubSwitch",
+                                                                                                  "OT": null
+                                                                                                },
+                                                                                                "inputs": {
+                                                                                                  "P1": {
+                                                                                                    "shadow": {
+                                                                                                      "type": "tys",
+                                                                                                      "id": "b5TrV41N)(7VepxDB(Xq",
+                                                                                                      "extraState": "Player"
+                                                                                                    },
+                                                                                                    "block": {
+                                                                                                      "type": "ent",
+                                                                                                      "id": ",qEzAL,8DsvOa.]Y:3nr"
+                                                                                                    }
+                                                                                                  },
+                                                                                                  "P2": {
+                                                                                                    "shadow": {
+                                                                                                      "type": "ipe",
+                                                                                                      "id": "UZ/J/SV11DmMJ^qaC*9p",
+                                                                                                      "extraState": "PlayerHudSwitchType",
+                                                                                                      "fields": {
+                                                                                                        "I": "ReloadBtnHUD"
+                                                                                                      }
+                                                                                                    }
+                                                                                                  },
+                                                                                                  "P3": {
+                                                                                                    "shadow": {
+                                                                                                      "type": "ipe",
+                                                                                                      "id": "~(;9*VyS=1?Y}PRcD#cS",
+                                                                                                      "extraState": "CommonHudSwitchValue",
+                                                                                                      "fields": {
+                                                                                                        "I": "Close"
+                                                                                                      }
+                                                                                                    }
+                                                                                                  }
+                                                                                                },
+                                                                                                "next": {
+                                                                                                  "block": {
+                                                                                                    "type": "a",
+                                                                                                    "id": "F^;uA7w+qJkfo5FwR|n`",
+                                                                                                    "extraState": {
+                                                                                                      "X": 528,
+                                                                                                      "L": [
+                                                                                                        1,
+                                                                                                        2,
+                                                                                                        3
+                                                                                                      ],
+                                                                                                      "T": "SetPlayerHubSwitch",
+                                                                                                      "OT": null
+                                                                                                    },
+                                                                                                    "inputs": {
+                                                                                                      "P1": {
+                                                                                                        "shadow": {
+                                                                                                          "type": "tys",
+                                                                                                          "id": "b5TrV41N)(7VepxDB(Xq",
+                                                                                                          "extraState": "Player"
+                                                                                                        },
+                                                                                                        "block": {
+                                                                                                          "type": "ent",
+                                                                                                          "id": "JyFsbL`/U}8`PVvcBnO`"
+                                                                                                        }
+                                                                                                      },
+                                                                                                      "P2": {
+                                                                                                        "shadow": {
+                                                                                                          "type": "ipe",
+                                                                                                          "id": "Tzc@uYK.U2+Qpdl8bj@h",
+                                                                                                          "extraState": "PlayerHudSwitchType",
+                                                                                                          "fields": {
+                                                                                                            "I": "SweapWeaponQuickBtnHUD"
+                                                                                                          }
+                                                                                                        }
+                                                                                                      },
+                                                                                                      "P3": {
+                                                                                                        "shadow": {
+                                                                                                          "type": "ipe",
+                                                                                                          "id": "|luY$iT+OhoYq$k`Q{Np",
+                                                                                                          "extraState": "CommonHudSwitchValue",
+                                                                                                          "fields": {
+                                                                                                            "I": "Close"
+                                                                                                          }
+                                                                                                        }
+                                                                                                      }
+                                                                                                    },
+                                                                                                    "next": {
+                                                                                                      "block": {
+                                                                                                        "type": "a",
+                                                                                                        "id": "z9c|-[hpAmDCj~paHM;N",
+                                                                                                        "extraState": {
+                                                                                                          "X": 528,
+                                                                                                          "L": [
+                                                                                                            1,
+                                                                                                            2,
+                                                                                                            3
+                                                                                                          ],
+                                                                                                          "T": "SetPlayerHubSwitch",
+                                                                                                          "OT": null
+                                                                                                        },
+                                                                                                        "inputs": {
+                                                                                                          "P1": {
+                                                                                                            "shadow": {
+                                                                                                              "type": "tys",
+                                                                                                              "id": "b5TrV41N)(7VepxDB(Xq",
+                                                                                                              "extraState": "Player"
+                                                                                                            },
+                                                                                                            "block": {
+                                                                                                              "type": "ent",
+                                                                                                              "id": "*il{Rpd-U0_~tq?*n%J!"
+                                                                                                            }
+                                                                                                          },
+                                                                                                          "P2": {
+                                                                                                            "shadow": {
+                                                                                                              "type": "ipe",
+                                                                                                              "id": "U4~A%}+VA%hhbxAa)YY_",
+                                                                                                              "extraState": "PlayerHudSwitchType",
+                                                                                                              "fields": {
+                                                                                                                "I": "SpeakerBtnHUD"
+                                                                                                              }
+                                                                                                            }
+                                                                                                          },
+                                                                                                          "P3": {
+                                                                                                            "shadow": {
+                                                                                                              "type": "ipe",
+                                                                                                              "id": "Fcl(x.H}!|:hNOd~:dMl",
+                                                                                                              "extraState": "CommonHudSwitchValue",
+                                                                                                              "fields": {
+                                                                                                                "I": "Close"
+                                                                                                              }
+                                                                                                            }
+                                                                                                          }
+                                                                                                        },
+                                                                                                        "next": {
+                                                                                                          "block": {
+                                                                                                            "type": "a",
+                                                                                                            "id": "CsS1~?ahyN.5gT.@l[@h",
+                                                                                                            "extraState": {
+                                                                                                              "X": 528,
+                                                                                                              "L": [
+                                                                                                                1,
+                                                                                                                2,
+                                                                                                                3
+                                                                                                              ],
+                                                                                                              "T": "SetPlayerHubSwitch",
+                                                                                                              "OT": null
+                                                                                                            },
+                                                                                                            "inputs": {
+                                                                                                              "P1": {
+                                                                                                                "shadow": {
+                                                                                                                  "type": "tys",
+                                                                                                                  "id": "b5TrV41N)(7VepxDB(Xq",
+                                                                                                                  "extraState": "Player"
+                                                                                                                },
+                                                                                                                "block": {
+                                                                                                                  "type": "ent",
+                                                                                                                  "id": "vd467?]NvT*=AHQ2x33q"
+                                                                                                                }
+                                                                                                              },
+                                                                                                              "P2": {
+                                                                                                                "shadow": {
+                                                                                                                  "type": "ipe",
+                                                                                                                  "id": "-gLY0SUjwyD10b=MiN02",
+                                                                                                                  "extraState": "PlayerHudSwitchType",
+                                                                                                                  "fields": {
+                                                                                                                    "I": "MicroPhoneBtnHUD"
+                                                                                                                  }
+                                                                                                                }
+                                                                                                              },
+                                                                                                              "P3": {
+                                                                                                                "shadow": {
+                                                                                                                  "type": "ipe",
+                                                                                                                  "id": "eAF|eyh$Wl8+ob!`@TCI",
+                                                                                                                  "extraState": "CommonHudSwitchValue",
+                                                                                                                  "fields": {
+                                                                                                                    "I": "Close"
+                                                                                                                  }
+                                                                                                                }
+                                                                                                              }
+                                                                                                            },
+                                                                                                            "next": {
+                                                                                                              "block": {
+                                                                                                                "type": "a",
+                                                                                                                "id": ".?N)t:j?a6l92{xD]BCH",
+                                                                                                                "extraState": {
+                                                                                                                  "X": 528,
+                                                                                                                  "L": [
+                                                                                                                    1,
+                                                                                                                    2,
+                                                                                                                    3
+                                                                                                                  ],
+                                                                                                                  "T": "SetPlayerHubSwitch",
+                                                                                                                  "OT": null
+                                                                                                                },
+                                                                                                                "inputs": {
+                                                                                                                  "P1": {
+                                                                                                                    "shadow": {
+                                                                                                                      "type": "tys",
+                                                                                                                      "id": "b5TrV41N)(7VepxDB(Xq",
+                                                                                                                      "extraState": "Player"
+                                                                                                                    },
+                                                                                                                    "block": {
+                                                                                                                      "type": "ent",
+                                                                                                                      "id": "]KyEflFx)btJpSA+z+a+"
+                                                                                                                    }
+                                                                                                                  },
+                                                                                                                  "P2": {
+                                                                                                                    "shadow": {
+                                                                                                                      "type": "ipe",
+                                                                                                                      "id": "?)G;`FJjz_QIn5eD/;DG",
+                                                                                                                      "extraState": "PlayerHudSwitchType",
+                                                                                                                      "fields": {
+                                                                                                                        "I": "MarkBtnHUD"
+                                                                                                                      }
+                                                                                                                    }
+                                                                                                                  },
+                                                                                                                  "P3": {
+                                                                                                                    "shadow": {
+                                                                                                                      "type": "ipe",
+                                                                                                                      "id": "UR7.2d8uWB_?(w:!cAD6",
+                                                                                                                      "extraState": "CommonHudSwitchValue",
+                                                                                                                      "fields": {
+                                                                                                                        "I": "Close"
+                                                                                                                      }
+                                                                                                                    }
+                                                                                                                  }
+                                                                                                                },
+                                                                                                                "next": {
+                                                                                                                  "block": {
+                                                                                                                    "type": "a",
+                                                                                                                    "id": "BY5tRWPR4Icho7|ch/$;",
+                                                                                                                    "extraState": {
+                                                                                                                      "X": 528,
+                                                                                                                      "L": [
+                                                                                                                        1,
+                                                                                                                        2,
+                                                                                                                        3
+                                                                                                                      ],
+                                                                                                                      "T": "SetPlayerHubSwitch",
+                                                                                                                      "OT": null
+                                                                                                                    },
+                                                                                                                    "inputs": {
+                                                                                                                      "P1": {
+                                                                                                                        "shadow": {
+                                                                                                                          "type": "tys",
+                                                                                                                          "id": "b5TrV41N)(7VepxDB(Xq",
+                                                                                                                          "extraState": "Player"
+                                                                                                                        },
+                                                                                                                        "block": {
+                                                                                                                          "type": "ent",
+                                                                                                                          "id": "~_kM($AE}.4/.=4!P:Bu"
+                                                                                                                        }
+                                                                                                                      },
+                                                                                                                      "P2": {
+                                                                                                                        "shadow": {
+                                                                                                                          "type": "ipe",
+                                                                                                                          "id": "xRRa]4~o$zj%#p/LuY8J",
+                                                                                                                          "extraState": "PlayerHudSwitchType",
+                                                                                                                          "fields": {
+                                                                                                                            "I": "SettingsBtnHUD"
+                                                                                                                          }
+                                                                                                                        }
+                                                                                                                      },
+                                                                                                                      "P3": {
+                                                                                                                        "shadow": {
+                                                                                                                          "type": "ipe",
+                                                                                                                          "id": "`9;)n)pu|?X7x7M-2w8+",
+                                                                                                                          "extraState": "CommonHudSwitchValue",
+                                                                                                                          "fields": {
+                                                                                                                            "I": "Close"
+                                                                                                                          }
+                                                                                                                        }
+                                                                                                                      }
+                                                                                                                    },
+                                                                                                                    "next": {
+                                                                                                                      "block": {
+                                                                                                                        "type": "a",
+                                                                                                                        "id": "-S;R;CR.0vw!zx,PoR-q",
+                                                                                                                        "extraState": {
+                                                                                                                          "X": 528,
+                                                                                                                          "L": [
+                                                                                                                            1,
+                                                                                                                            2,
+                                                                                                                            3
+                                                                                                                          ],
+                                                                                                                          "T": "SetPlayerHubSwitch",
+                                                                                                                          "OT": null
+                                                                                                                        },
+                                                                                                                        "inputs": {
+                                                                                                                          "P1": {
+                                                                                                                            "shadow": {
+                                                                                                                              "type": "tys",
+                                                                                                                              "id": "b5TrV41N)(7VepxDB(Xq",
+                                                                                                                              "extraState": "Player"
+                                                                                                                            },
+                                                                                                                            "block": {
+                                                                                                                              "type": "ent",
+                                                                                                                              "id": "=o%*kSX(DgX6H,Vv7Fj?"
+                                                                                                                            }
+                                                                                                                          },
+                                                                                                                          "P2": {
+                                                                                                                            "shadow": {
+                                                                                                                              "type": "ipe",
+                                                                                                                              "id": "4M;^C.jLb4DgqH6{/Pu+",
+                                                                                                                              "extraState": "PlayerHudSwitchType",
+                                                                                                                              "fields": {
+                                                                                                                                "I": "SignalIcoHUD"
+                                                                                                                              }
+                                                                                                                            }
+                                                                                                                          },
+                                                                                                                          "P3": {
+                                                                                                                            "shadow": {
+                                                                                                                              "type": "ipe",
+                                                                                                                              "id": "(b+q,92+8IBhY+Hmb*8r",
+                                                                                                                              "extraState": "CommonHudSwitchValue",
+                                                                                                                              "fields": {
+                                                                                                                                "I": "Close"
+                                                                                                                              }
+                                                                                                                            }
+                                                                                                                          }
+                                                                                                                        },
+                                                                                                                        "next": {
+                                                                                                                          "block": {
+                                                                                                                            "type": "a",
+                                                                                                                            "id": "+4v/~+uK;|bjh3TV*x37",
+                                                                                                                            "extraState": {
+                                                                                                                              "X": 528,
+                                                                                                                              "L": [
+                                                                                                                                1,
+                                                                                                                                2,
+                                                                                                                                3
+                                                                                                                              ],
+                                                                                                                              "T": "SetPlayerHubSwitch",
+                                                                                                                              "OT": null
+                                                                                                                            },
+                                                                                                                            "inputs": {
+                                                                                                                              "P1": {
+                                                                                                                                "shadow": {
+                                                                                                                                  "type": "tys",
+                                                                                                                                  "id": "b5TrV41N)(7VepxDB(Xq",
+                                                                                                                                  "extraState": "Player"
+                                                                                                                                },
+                                                                                                                                "block": {
+                                                                                                                                  "type": "ent",
+                                                                                                                                  "id": "XB/{EzDkWVlLYT^tOMv`"
+                                                                                                                                }
+                                                                                                                              },
+                                                                                                                              "P2": {
+                                                                                                                                "shadow": {
+                                                                                                                                  "type": "ipe",
+                                                                                                                                  "id": "f$y$+Pz3]w4[A;vvduK7",
+                                                                                                                                  "extraState": "PlayerHudSwitchType",
+                                                                                                                                  "fields": {
+                                                                                                                                    "I": "ActiveSkillBtnHUD"
+                                                                                                                                  }
+                                                                                                                                }
+                                                                                                                              },
+                                                                                                                              "P3": {
+                                                                                                                                "shadow": {
+                                                                                                                                  "type": "ipe",
+                                                                                                                                  "id": "O5x`^Ww#^Lc3NJ.sIW0E",
+                                                                                                                                  "extraState": "CommonHudSwitchValue",
+                                                                                                                                  "fields": {
+                                                                                                                                    "I": "Close"
+                                                                                                                                  }
+                                                                                                                                }
+                                                                                                                              }
+                                                                                                                            },
+                                                                                                                            "next": {
+                                                                                                                              "block": {
+                                                                                                                                "type": "a",
+                                                                                                                                "id": "oQ.|a|NUrDsrh5aN[A]^",
+                                                                                                                                "extraState": {
+                                                                                                                                  "X": 528,
+                                                                                                                                  "L": [
+                                                                                                                                    1,
+                                                                                                                                    2,
+                                                                                                                                    3
+                                                                                                                                  ],
+                                                                                                                                  "T": "SetPlayerHubSwitch",
+                                                                                                                                  "OT": null
+                                                                                                                                },
+                                                                                                                                "inputs": {
+                                                                                                                                  "P1": {
+                                                                                                                                    "shadow": {
+                                                                                                                                      "type": "tys",
+                                                                                                                                      "id": "b5TrV41N)(7VepxDB(Xq",
+                                                                                                                                      "extraState": "Player"
+                                                                                                                                    },
+                                                                                                                                    "block": {
+                                                                                                                                      "type": "ent",
+                                                                                                                                      "id": "#v|byJ-P,~=to$1pM2TF"
+                                                                                                                                    }
+                                                                                                                                  },
+                                                                                                                                  "P2": {
+                                                                                                                                    "shadow": {
+                                                                                                                                      "type": "ipe",
+                                                                                                                                      "id": "gm7s]]yJ*ml}1b+*~+/=",
+                                                                                                                                      "extraState": "PlayerHudSwitchType",
+                                                                                                                                      "fields": {
+                                                                                                                                        "I": "CrosshairsHUD"
+                                                                                                                                      }
+                                                                                                                                    }
+                                                                                                                                  },
+                                                                                                                                  "P3": {
+                                                                                                                                    "shadow": {
+                                                                                                                                      "type": "ipe",
+                                                                                                                                      "id": "IB*;}InyEvsa!]g%I%w^",
+                                                                                                                                      "extraState": "CommonHudSwitchValue",
+                                                                                                                                      "fields": {
+                                                                                                                                        "I": "Close"
+                                                                                                                                      }
+                                                                                                                                    }
+                                                                                                                                  }
+                                                                                                                                },
+                                                                                                                                "next": {
+                                                                                                                                  "block": {
+                                                                                                                                    "type": "a",
+                                                                                                                                    "id": "*3D~N#K]/o-FZS+xAp.u",
+                                                                                                                                    "extraState": {
+                                                                                                                                      "X": 528,
+                                                                                                                                      "L": [
+                                                                                                                                        1,
+                                                                                                                                        2,
+                                                                                                                                        3
+                                                                                                                                      ],
+                                                                                                                                      "T": "SetPlayerHubSwitch",
+                                                                                                                                      "OT": null
+                                                                                                                                    },
+                                                                                                                                    "inputs": {
+                                                                                                                                      "P1": {
+                                                                                                                                        "shadow": {
+                                                                                                                                          "type": "tys",
+                                                                                                                                          "id": "b5TrV41N)(7VepxDB(Xq",
+                                                                                                                                          "extraState": "Player"
+                                                                                                                                        },
+                                                                                                                                        "block": {
+                                                                                                                                          "type": "ent",
+                                                                                                                                          "id": "o{,7H*a|KWd?sf3~^Wu~"
+                                                                                                                                        }
+                                                                                                                                      },
+                                                                                                                                      "P2": {
+                                                                                                                                        "shadow": {
+                                                                                                                                          "type": "ipe",
+                                                                                                                                          "id": "5Yy;2X#MD=I*Ocuvra;p",
+                                                                                                                                          "extraState": "PlayerHudSwitchType",
+                                                                                                                                          "fields": {
+                                                                                                                                            "I": "PassiveSkillHUD"
+                                                                                                                                          }
+                                                                                                                                        }
+                                                                                                                                      },
+                                                                                                                                      "P3": {
+                                                                                                                                        "shadow": {
+                                                                                                                                          "type": "ipe",
+                                                                                                                                          "id": "`7m)nmCg-=Jm|QZT1.Ko",
+                                                                                                                                          "extraState": "CommonHudSwitchValue",
+                                                                                                                                          "fields": {
+                                                                                                                                            "I": "Close"
+                                                                                                                                          }
+                                                                                                                                        }
+                                                                                                                                      }
+                                                                                                                                    },
+                                                                                                                                    "next": {
+                                                                                                                                      "block": {
+                                                                                                                                        "type": "a",
+                                                                                                                                        "id": "UZ?x;.Hq;|R/zo^4E|nh",
+                                                                                                                                        "extraState": {
+                                                                                                                                          "X": 34,
+                                                                                                                                          "L": [
+                                                                                                                                            1,
+                                                                                                                                            2,
+                                                                                                                                            3
+                                                                                                                                          ],
+                                                                                                                                          "T": "CreateCustomHud",
+                                                                                                                                          "OT": null
+                                                                                                                                        },
+                                                                                                                                        "fields": {
+                                                                                                                                          "P1": {
+                                                                                                                                            "name": "Loading game",
+                                                                                                                                            "type": "CustomHud"
+                                                                                                                                          }
+                                                                                                                                        },
+                                                                                                                                        "inputs": {
+                                                                                                                                          "P2": {
+                                                                                                                                            "shadow": {
+                                                                                                                                              "type": "tys",
+                                                                                                                                              "id": ".q;B.nz$A`?38R).bU~;",
+                                                                                                                                              "extraState": "Player"
+                                                                                                                                            },
+                                                                                                                                            "block": {
+                                                                                                                                              "type": "ent",
+                                                                                                                                              "id": "n3LeQooZTE*)`vFJP)=A"
+                                                                                                                                            }
+                                                                                                                                          },
+                                                                                                                                          "P3": {
+                                                                                                                                            "shadow": {
+                                                                                                                                              "type": "pkh",
+                                                                                                                                              "id": "WkV%[Dn@TXS+qXKc_D{o",
+                                                                                                                                              "fields": {
+                                                                                                                                                "HD": "ughmrzrkk7d-m3d4dyqj-jgfol10x7na"
+                                                                                                                                              }
+                                                                                                                                            }
+                                                                                                                                          }
+                                                                                                                                        },
+                                                                                                                                        "next": {
+                                                                                                                                          "block": {
+                                                                                                                                            "type": "a",
+                                                                                                                                            "id": "R;Bl56)h+LVbQ9mKd:|/",
+                                                                                                                                            "extraState": {
+                                                                                                                                              "X": 30,
+                                                                                                                                              "L": [
+                                                                                                                                                1
+                                                                                                                                              ],
+                                                                                                                                              "T": "WaitForSeconds",
+                                                                                                                                              "OT": null
+                                                                                                                                            },
+                                                                                                                                            "inputs": {
+                                                                                                                                              "P1": {
+                                                                                                                                                "shadow": {
+                                                                                                                                                  "type": "ipi",
+                                                                                                                                                  "id": "tPv@8pubd8f@bK#6!fp@",
+                                                                                                                                                  "fields": {
+                                                                                                                                                    "V": 0
+                                                                                                                                                  }
+                                                                                                                                                },
+                                                                                                                                                "block": {
+                                                                                                                                                  "type": "v",
+                                                                                                                                                  "id": ",+=7RM|f:Y(Yl.Um/cDO",
+                                                                                                                                                  "extraState": {
+                                                                                                                                                    "X": 68,
+                                                                                                                                                    "L": [
+                                                                                                                                                      1,
+                                                                                                                                                      2
+                                                                                                                                                    ],
+                                                                                                                                                    "T": "RandomInt",
+                                                                                                                                                    "OT": null
+                                                                                                                                                  },
+                                                                                                                                                  "inputs": {
+                                                                                                                                                    "P1": {
+                                                                                                                                                      "shadow": {
+                                                                                                                                                        "type": "ipi",
+                                                                                                                                                        "id": "[FM+Kavhon@9*s]mrUbn",
+                                                                                                                                                        "fields": {
+                                                                                                                                                          "V": 5000
+                                                                                                                                                        }
+                                                                                                                                                      }
+                                                                                                                                                    },
+                                                                                                                                                    "P2": {
+                                                                                                                                                      "shadow": {
+                                                                                                                                                        "type": "ipi",
+                                                                                                                                                        "id": ";/]3ll-eK18e82(`d0=[",
+                                                                                                                                                        "fields": {
+                                                                                                                                                          "V": 10000
+                                                                                                                                                        }
+                                                                                                                                                      }
+                                                                                                                                                    }
+                                                                                                                                                  }
+                                                                                                                                                }
+                                                                                                                                              }
+                                                                                                                                            },
+                                                                                                                                            "next": {
+                                                                                                                                              "block": {
+                                                                                                                                                "type": "a",
+                                                                                                                                                "id": "mGUhm0L1wVIddzh/owJP",
+                                                                                                                                                "extraState": {
+                                                                                                                                                  "X": 34,
+                                                                                                                                                  "L": [
+                                                                                                                                                    1,
+                                                                                                                                                    2,
+                                                                                                                                                    3
+                                                                                                                                                  ],
+                                                                                                                                                  "T": "CreateCustomHud",
+                                                                                                                                                  "OT": null
+                                                                                                                                                },
+                                                                                                                                                "fields": {
+                                                                                                                                                  "P1": {
+                                                                                                                                                    "name": "Start game",
+                                                                                                                                                    "type": "CustomHud"
+                                                                                                                                                  }
+                                                                                                                                                },
+                                                                                                                                                "inputs": {
+                                                                                                                                                  "P2": {
+                                                                                                                                                    "shadow": {
+                                                                                                                                                      "type": "tys",
+                                                                                                                                                      "id": ".q;B.nz$A`?38R).bU~;",
+                                                                                                                                                      "extraState": "Player"
+                                                                                                                                                    },
+                                                                                                                                                    "block": {
+                                                                                                                                                      "type": "ent",
+                                                                                                                                                      "id": "~NtDssr9xm^abUd5wsGM"
+                                                                                                                                                    }
+                                                                                                                                                  },
+                                                                                                                                                  "P3": {
+                                                                                                                                                    "shadow": {
+                                                                                                                                                      "type": "pkh",
+                                                                                                                                                      "id": "uMIc|/GXj$UkU}RnDPC$",
+                                                                                                                                                      "fields": {
+                                                                                                                                                        "HD": "c43xz504gi-m3dxdcuc-v5filwuppmr"
+                                                                                                                                                      }
+                                                                                                                                                    }
+                                                                                                                                                  }
+                                                                                                                                                },
+                                                                                                                                                "next": {
+                                                                                                                                                  "block": {
+                                                                                                                                                    "type": "a",
+                                                                                                                                                    "id": "$zI3%oP8g.li{GK12{a1",
+                                                                                                                                                    "extraState": {
+                                                                                                                                                      "X": 354,
+                                                                                                                                                      "L": [
+                                                                                                                                                        1
+                                                                                                                                                      ],
+                                                                                                                                                      "T": "RemoveEntity",
+                                                                                                                                                      "OT": null
+                                                                                                                                                    },
+                                                                                                                                                    "inputs": {
+                                                                                                                                                      "P1": {
+                                                                                                                                                        "shadow": {
+                                                                                                                                                          "type": "tys",
+                                                                                                                                                          "id": "CqoC%eG+qxU*rgAj]s!]",
+                                                                                                                                                          "extraState": "entity"
+                                                                                                                                                        },
+                                                                                                                                                        "block": {
+                                                                                                                                                          "type": "lcg",
+                                                                                                                                                          "id": "`tbG4vcot?HL==k7pUm2",
+                                                                                                                                                          "extraState": "UZ?x;.Hq;|R/zo^4E|nhP1",
+                                                                                                                                                          "fields": {
+                                                                                                                                                            "VR": "Loading game"
+                                                                                                                                                          }
+                                                                                                                                                        }
+                                                                                                                                                      }
+                                                                                                                                                    }
+                                                                                                                                                  }
+                                                                                                                                                }
+                                                                                                                                              }
+                                                                                                                                            }
+                                                                                                                                          }
+                                                                                                                                        }
+                                                                                                                                      }
+                                                                                                                                    }
+                                                                                                                                  }
+                                                                                                                                }
+                                                                                                                              }
+                                                                                                                            }
+                                                                                                                          }
+                                                                                                                        }
+                                                                                                                      }
+                                                                                                                    }
+                                                                                                                  }
+                                                                                                                }
+                                                                                                              }
+                                                                                                            }
+                                                                                                          }
+                                                                                                        }
+                                                                                                      }
+                                                                                                    }
+                                                                                                  }
+                                                                                                }
+                                                                                              }
+                                                                                            }
+                                                                                          }
+                                                                                        }
+                                                                                      }
+                                                                                    }
+                                                                                  }
+                                                                                }
+                                                                              }
+                                                                            }
+                                                                          }
+                                                                        }
+                                                                      }
+                                                                    }
+                                                                  }
+                                                                }
+                                                              }
+                                                            }
+                                                          }
+                                                        }
+                                                      }
+                                                    }
+                                                  }
+                                                }
+                                              }
+                                            }
+                                          }
+                                        }
+                                      }
+                                    }
+                                  }
+                                }
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  "graphData": {
+    "ownerType": "Entity",
+    "componentTypes": "Entity&Player",
+    "isStatic": false,
+    "platform": 2
+  }
+}
+//"{FE:{"v":"1.10.3253170","c":{"FF":4501},"s":100}

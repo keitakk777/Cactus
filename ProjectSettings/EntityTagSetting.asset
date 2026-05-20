@@ -1,0 +1,58 @@
+{
+  "_tag": {
+    "type": "EntityTagSetting"
+  },
+  "_entityId": "2f2nLk2W",
+  "TagSetting": [
+    {
+      "id": "entityTag40566411",
+      "label": "CP1"
+    },
+    {
+      "id": "entityTag81951386",
+      "label": "CP2"
+    },
+    {
+      "id": "entityTag93650662",
+      "label": "CP3"
+    },
+    {
+      "id": "entityTag48488764",
+      "label": "CP4"
+    },
+    {
+      "id": "entityTag99191792",
+      "label": "CP5"
+    },
+    {
+      "id": "entityTag12907520",
+      "label": "CP6"
+    },
+    {
+      "id": "entityTag46685759",
+      "label": "CP7"
+    },
+    {
+      "id": "entityTag83487329",
+      "label": "RC 2"
+    },
+    {
+      "id": "entityTag74962118",
+      "label": "RC 3"
+    },
+    {
+      "id": "entityTag69946060",
+      "label": "R UI Reset (Xóa HUD)"
+    },
+    {
+      "id": "entityTag46948992",
+      "label": "Rail Sound (Tiếng tàu)"
+    },
+    {
+      "id": "entityTag88735837",
+      "label": "Rail Dead (Chết)"
+    }
+  ],
+  "children": []
+}
+//"{FE:{"v":"1.14.3838421","c":{"FF":5001},"s":100}

@@ -1,0 +1,204 @@
+{
+  "blocks": {
+    "languageVersion": 0,
+    "blocks": [
+      {
+        "type": "e",
+        "id": "!P6#D-2u5usYKd0Qf%$x",
+        "x": -214,
+        "y": -65,
+        "extraState": {
+          "X": 138,
+          "L": [],
+          "T": "OnAwake",
+          "OT": "Entity"
+        },
+        "next": {
+          "block": {
+            "type": "a",
+            "id": "-IZRekhy.*-@A}j%tCt)",
+            "extraState": {
+              "X": 621,
+              "L": [
+                8,
+                1,
+                2,
+                3,
+                -1,
+                4,
+                5,
+                6,
+                7,
+                9
+              ],
+              "T": "CreateTweenV2",
+              "OT": null
+            },
+            "fields": {
+              "P8": {
+                "name": "Thực thể được tạo",
+                "type": "Tween"
+              }
+            },
+            "inputs": {
+              "P1": {
+                "shadow": {
+                  "type": "tys",
+                  "id": "pB):T1Ja`Z|xO*m;/,{l",
+                  "extraState": "Entity"
+                },
+                "block": {
+                  "type": "ent",
+                  "id": "^so%1Cgpj?rWG!OPO0Zm"
+                }
+              },
+              "P2": {
+                "shadow": {
+                  "type": "p",
+                  "id": "``/Wfg`_@BIfMuISw;z?",
+                  "extraState": 3,
+                  "fields": {
+                    "P": ""
+                  }
+                }
+              },
+              "P3": {
+                "shadow": {
+                  "type": "tys",
+                  "id": "7|@,h9R$RykJDP.]2u27",
+                  "extraState": ""
+                }
+              },
+              "P4": {
+                "shadow": {
+                  "type": "tys",
+                  "id": "00^=]swNy}4EuSo1ypHc",
+                  "extraState": ""
+                }
+              },
+              "P5": {
+                "shadow": {
+                  "type": "ipe",
+                  "id": "rbs1cGp*g07OsgLjJ=lQ",
+                  "extraState": "TweenStyle",
+                  "fields": {
+                    "I": "Loop"
+                  }
+                }
+              },
+              "P6": {
+                "shadow": {
+                  "type": "ipbz",
+                  "id": "LR=0-y{vycOpv5x11V+-",
+                  "fields": {
+                    "BZ": "0,1,0.1,0.9,0.9,0.1,1,0",
+                    "BezierText": "LinearIncrease"
+                  }
+                }
+              },
+              "P7": {
+                "shadow": {
+                  "type": "ipf",
+                  "id": "wIlshJcVEf7tWXYsmMOE",
+                  "fields": {
+                    "V": 0
+                  }
+                }
+              },
+              "P9": {
+                "shadow": {
+                  "type": "ipb",
+                  "id": "_~r*/y@T82ZZpQHwA4r@",
+                  "fields": {
+                    "V": "T"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "prs",
+        "id": "7%|NMliKD=Ro{cMU,0qB",
+        "x": -319,
+        "y": -169,
+        "fields": {
+          "P": "",
+          "O": "UK"
+        },
+        "inputs": {
+          "H": {
+            "shadow": {
+              "type": "tys",
+              "id": "WHdReRv6?s-GydL3]O;l",
+              "extraState": "Component"
+            },
+            "block": {
+              "type": "v",
+              "id": "!hta^`?LV89!@UIwPAf2",
+              "extraState": {
+                "X": 102,
+                "L": [
+                  1,
+                  2,
+                  3
+                ],
+                "T": "GetWidgetFromCustomHud",
+                "OT": null
+              },
+              "inputs": {
+                "P1": {
+                  "shadow": {
+                    "type": "tys",
+                    "id": "@nvVEK?!}DO4|6fOVnAD",
+                    "extraState": "Player"
+                  },
+                  "block": {
+                    "type": "lcg",
+                    "id": "I_0Znml($KbZ?nz?gH}M",
+                    "extraState": "-IZRekhy.*-@A}j%tCt)P8",
+                    "fields": {
+                      "VR": "Thực thể được tạo"
+                    }
+                  }
+                },
+                "P2": {
+                  "shadow": {
+                    "type": "tys",
+                    "id": ":1a[`bmfSXqkSdwQj23a",
+                    "extraState": "CustomHud"
+                  }
+                },
+                "P3": {
+                  "shadow": {
+                    "type": "pwi",
+                    "id": "iyX=KF6JI+*5,^3KJy){",
+                    "fields": {
+                      "HD": "hoaf9wkqe4q-mare1ut8-hxxurmy6p3g",
+                      "E": "pKSy8AeY"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "V": {
+            "shadow": {
+              "type": "tys",
+              "id": "xKU!3W~kbAvbs;f}%unM",
+              "extraState": ""
+            }
+          }
+        }
+      }
+    ]
+  },
+  "graphData": {
+    "ownerType": "Entity",
+    "componentTypes": "Entity",
+    "isStatic": false,
+    "platform": 2
+  }
+}
+//"{FE:{"v":"1.12.3559061","c":{"FF":4701},"s":100}

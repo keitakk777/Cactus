@@ -1,0 +1,66 @@
+{
+  "blocks": {
+    "languageVersion": 0,
+    "blocks": [
+      {
+        "type": "e",
+        "id": "s150_dup_block",
+        "x": 230,
+        "y": -198,
+        "extraState": {
+          "X": 150,
+          "L": [
+            1
+          ],
+          "T": "OnPlayerEnter",
+          "OT": "CustomizeTrigger"
+        },
+        "fields": {
+          "P1": {
+            "name": "Player",
+            "type": "Player"
+          }
+        },
+        "next": {
+          "block": {
+            "type": "a",
+            "id": "KFiDdL^HKm@KF1fh2h(h",
+            "extraState": {
+              "X": 756,
+              "L": [
+                1,
+                2
+              ],
+              "T": "CreateCustomHudClient",
+              "OT": null
+            },
+            "fields": {
+              "P1": {
+                "name": "Created Entity",
+                "type": "CustomHud"
+              }
+            },
+            "inputs": {
+              "P2": {
+                "shadow": {
+                  "type": "pkh",
+                  "id": "HOost_gm+kb+r]L`!d$*",
+                  "fields": {
+                    "HD": "fsgl95wx15h-man2c32f-h25odsg175r"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  "graphData": {
+    "ownerType": "Entity",
+    "componentTypes": "Entity",
+    "isStatic": false,
+    "platform": 1
+  }
+}
+//"{FE:{"v":"1.12.3559061","c":{"FF":4701},"s":100}

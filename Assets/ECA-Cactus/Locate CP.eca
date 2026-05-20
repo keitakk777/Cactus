@@ -1,0 +1,669 @@
+{
+  "blocks": {
+    "languageVersion": 0,
+    "blocks": [
+      {
+        "type": "e",
+        "id": ";.h!?!`evtx6[}e)mV5N",
+        "x": 246,
+        "y": 181,
+        "extraState": {
+          "X": 150,
+          "L": [
+            1
+          ],
+          "T": "OnPlayerEnter",
+          "OT": "CustomizeTrigger"
+        },
+        "fields": {
+          "P1": {
+            "name": "Player",
+            "type": "Player"
+          }
+        },
+        "next": {
+          "block": {
+            "type": "a",
+            "id": "x$Jtv|-.oGq+7Z1P%d`N",
+            "extraState": {
+              "X": 742,
+              "L": [
+                1,
+                2,
+                3,
+                -1,
+                4,
+                5
+              ],
+              "T": "CreateSoundEntityV3",
+              "OT": null
+            },
+            "fields": {
+              "P1": {
+                "name": "Created Entity",
+                "type": "SoundEntity"
+              }
+            },
+            "inputs": {
+              "P2": {
+                "shadow": {
+                  "type": "tys",
+                  "id": "#G7mS%M2?n2FX3mw.1Ut",
+                  "extraState": "Player"
+                },
+                "block": {
+                  "type": "lcg",
+                  "id": "j86%Vss=^xfeO(%Ju|w=",
+                  "extraState": ";.h!?!`evtx6[}e)mV5NP1",
+                  "fields": {
+                    "VR": "Player"
+                  }
+                }
+              },
+              "P3": {
+                "shadow": {
+                  "type": "psd",
+                  "id": "RxrW#yes1)Y}{VtV6*/D",
+                  "fields": {
+                    "V": "aicqh161vif-maiqppgw-17j4zkt4rpt"
+                  }
+                }
+              },
+              "P4": {
+                "shadow": {
+                  "type": "ipe",
+                  "id": "@wWWVo4e`dxAd[$`,f!?",
+                  "extraState": "AnimationOverrideLoopType",
+                  "fields": {
+                    "I": "Once"
+                  }
+                }
+              },
+              "P5": {
+                "shadow": {
+                  "type": "ipb",
+                  "id": "`Cz)Ph!}^G.Jy0Vvwld;",
+                  "fields": {
+                    "V": "T"
+                  }
+                }
+              }
+            },
+            "next": {
+              "block": {
+                "type": "ife1",
+                "id": "@9At[Q$*d{?p0dFUJXlO",
+                "extraState": {
+                  "X": 1,
+                  "CIDS": []
+                },
+                "inputs": {
+                  "C": {
+                    "shadow": {
+                      "type": "tys",
+                      "id": "gh[#Pf]hjY[h9:k$N{sH",
+                      "extraState": "bool"
+                    },
+                    "block": {
+                      "type": "v",
+                      "id": ";-R/8m:wvI;HG(rZSn}w",
+                      "extraState": {
+                        "X": 352,
+                        "L": [
+                          1,
+                          2
+                        ],
+                        "T": "HasTag",
+                        "OT": null
+                      },
+                      "inputs": {
+                        "P1": {
+                          "shadow": {
+                            "type": "tys",
+                            "id": "@wRmf9#dEuW(4Y5ibxad",
+                            "extraState": "entity"
+                          },
+                          "block": {
+                            "type": "lcg",
+                            "id": "huMAQNp?1P7{Q%IN.VjB",
+                            "extraState": ";.h!?!`evtx6[}e)mV5NP1",
+                            "fields": {
+                              "VR": "Player"
+                            }
+                          }
+                        },
+                        "P2": {
+                          "shadow": {
+                            "type": "iptag",
+                            "id": "CoiA4R1RmrT|%8V`_PL?",
+                            "fields": {
+                              "P2": "entityTag40566411"
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "D": {
+                    "block": {
+                      "type": "a",
+                      "id": ";I0fqUfU,oC#?khC@.Qc",
+                      "extraState": {
+                        "X": 579,
+                        "L": [
+                          1,
+                          2,
+                          3
+                        ],
+                        "T": "TeleportPlayerPositionAndForward",
+                        "OT": null
+                      },
+                      "inputs": {
+                        "P1": {
+                          "shadow": {
+                            "type": "tys",
+                            "id": "SVO|qmA;P,-;*w/qN9id",
+                            "extraState": "PlayerOrVehicle"
+                          },
+                          "block": {
+                            "type": "lcg",
+                            "id": "AA#S[GIW[fmEI25K5WP:",
+                            "extraState": ";.h!?!`evtx6[}e)mV5NP1",
+                            "fields": {
+                              "VR": "Player"
+                            }
+                          }
+                        },
+                        "P2": {
+                          "shadow": {
+                            "type": "ipv",
+                            "id": "D8c5D8uLio~nqyxz.(.o",
+                            "fields": {
+                              "V1": 89.098106,
+                              "V2": 0,
+                              "V3": 143.736465
+                            }
+                          }
+                        },
+                        "P3": {
+                          "shadow": {
+                            "type": "ipv",
+                            "id": ")Y)WDLw7%q+qzns~l4_e",
+                            "fields": {
+                              "V1": 0,
+                              "V2": 0,
+                              "V3": 0
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                },
+                "next": {
+                  "block": {
+                    "type": "ife1",
+                    "id": "H`1nM@(U?xZ,t%b6X8kl",
+                    "extraState": {
+                      "X": 1,
+                      "CIDS": []
+                    },
+                    "inputs": {
+                      "C": {
+                        "shadow": {
+                          "type": "tys",
+                          "id": "gh[#Pf]hjY[h9:k$N{sH",
+                          "extraState": "bool"
+                        },
+                        "block": {
+                          "type": "v",
+                          "id": "CrE1X_!|uCJ5`k0~ZO(C",
+                          "extraState": {
+                            "X": 352,
+                            "L": [
+                              1,
+                              2
+                            ],
+                            "T": "HasTag",
+                            "OT": null
+                          },
+                          "inputs": {
+                            "P1": {
+                              "shadow": {
+                                "type": "tys",
+                                "id": "@wRmf9#dEuW(4Y5ibxad",
+                                "extraState": "entity"
+                              },
+                              "block": {
+                                "type": "lcg",
+                                "id": "tLJX/5U;uniiZo{s5.KO",
+                                "extraState": ";.h!?!`evtx6[}e)mV5NP1",
+                                "fields": {
+                                  "VR": "Player"
+                                }
+                              }
+                            },
+                            "P2": {
+                              "shadow": {
+                                "type": "iptag",
+                                "id": "TXYYHzLFmU*xX7a;/DDs",
+                                "fields": {
+                                  "P2": "entityTag81951386"
+                                }
+                              }
+                            }
+                          }
+                        }
+                      },
+                      "D": {
+                        "block": {
+                          "type": "a",
+                          "id": "+RXQkvneHEqUn{u[gjCw",
+                          "extraState": {
+                            "X": 579,
+                            "L": [
+                              1,
+                              2,
+                              3
+                            ],
+                            "T": "TeleportPlayerPositionAndForward",
+                            "OT": null
+                          },
+                          "inputs": {
+                            "P1": {
+                              "shadow": {
+                                "type": "tys",
+                                "id": "SVO|qmA;P,-;*w/qN9id",
+                                "extraState": "PlayerOrVehicle"
+                              },
+                              "block": {
+                                "type": "lcg",
+                                "id": "LgZMBU8m:UdhxI=-vCll",
+                                "extraState": ";.h!?!`evtx6[}e)mV5NP1",
+                                "fields": {
+                                  "VR": "Player"
+                                }
+                              }
+                            },
+                            "P2": {
+                              "shadow": {
+                                "type": "ipv",
+                                "id": "MoWE3]@PTgj:^-{P`IH9",
+                                "fields": {
+                                  "V1": 88.495003,
+                                  "V2": 0,
+                                  "V3": 114.816017
+                                }
+                              }
+                            },
+                            "P3": {
+                              "shadow": {
+                                "type": "ipv",
+                                "id": "a~2NT01T$TcjpO?}^9Al",
+                                "fields": {
+                                  "V1": 0,
+                                  "V2": 0,
+                                  "V3": 0
+                                }
+                              }
+                            }
+                          }
+                        }
+                      }
+                    },
+                    "next": {
+                      "block": {
+                        "type": "ife1",
+                        "id": ":ScWLBEoXx9_0h-EZ?OC",
+                        "extraState": {
+                          "X": 1,
+                          "CIDS": []
+                        },
+                        "inputs": {
+                          "C": {
+                            "shadow": {
+                              "type": "tys",
+                              "id": "gh[#Pf]hjY[h9:k$N{sH",
+                              "extraState": "bool"
+                            },
+                            "block": {
+                              "type": "v",
+                              "id": "Nb(*hx2CI;]ktu;0WA?o",
+                              "extraState": {
+                                "X": 352,
+                                "L": [
+                                  1,
+                                  2
+                                ],
+                                "T": "HasTag",
+                                "OT": null
+                              },
+                              "inputs": {
+                                "P1": {
+                                  "shadow": {
+                                    "type": "tys",
+                                    "id": "@wRmf9#dEuW(4Y5ibxad",
+                                    "extraState": "entity"
+                                  },
+                                  "block": {
+                                    "type": "lcg",
+                                    "id": "{T!.IcM%]1/w;hq4+fz`",
+                                    "extraState": ";.h!?!`evtx6[}e)mV5NP1",
+                                    "fields": {
+                                      "VR": "Player"
+                                    }
+                                  }
+                                },
+                                "P2": {
+                                  "shadow": {
+                                    "type": "iptag",
+                                    "id": "X6s7:uF#HL~0`K#OG9c[",
+                                    "fields": {
+                                      "P2": "entityTag93650662"
+                                    }
+                                  }
+                                }
+                              }
+                            }
+                          },
+                          "D": {
+                            "block": {
+                              "type": "a",
+                              "id": "GuQ]P~a/xsJSG8XV=24_",
+                              "extraState": {
+                                "X": 579,
+                                "L": [
+                                  1,
+                                  2,
+                                  3
+                                ],
+                                "T": "TeleportPlayerPositionAndForward",
+                                "OT": null
+                              },
+                              "inputs": {
+                                "P1": {
+                                  "shadow": {
+                                    "type": "tys",
+                                    "id": "SVO|qmA;P,-;*w/qN9id",
+                                    "extraState": "PlayerOrVehicle"
+                                  },
+                                  "block": {
+                                    "type": "lcg",
+                                    "id": "v)$sz(rU[1^AUm!^:~AV",
+                                    "extraState": ";.h!?!`evtx6[}e)mV5NP1",
+                                    "fields": {
+                                      "VR": "Player"
+                                    }
+                                  }
+                                },
+                                "P2": {
+                                  "shadow": {
+                                    "type": "ipv",
+                                    "id": "]XI~upI~mx+_[?BEH4jV",
+                                    "fields": {
+                                      "V1": 91.171997,
+                                      "V2": 0,
+                                      "V3": 92.464653
+                                    }
+                                  }
+                                },
+                                "P3": {
+                                  "shadow": {
+                                    "type": "ipv",
+                                    "id": "%~Mu_$fVLU)4.L}eM(qT",
+                                    "fields": {
+                                      "V1": 0,
+                                      "V2": 0,
+                                      "V3": 0
+                                    }
+                                  }
+                                }
+                              }
+                            }
+                          }
+                        },
+                        "next": {
+                          "block": {
+                            "type": "ife1",
+                            "id": "C50=;6N{KQ)F;@xyQb)(",
+                            "extraState": {
+                              "X": 1,
+                              "CIDS": []
+                            },
+                            "inputs": {
+                              "C": {
+                                "shadow": {
+                                  "type": "tys",
+                                  "id": "gh[#Pf]hjY[h9:k$N{sH",
+                                  "extraState": "bool"
+                                },
+                                "block": {
+                                  "type": "v",
+                                  "id": "rfLDn)`RY?e2i)/7V:tQ",
+                                  "extraState": {
+                                    "X": 352,
+                                    "L": [
+                                      1,
+                                      2
+                                    ],
+                                    "T": "HasTag",
+                                    "OT": null
+                                  },
+                                  "inputs": {
+                                    "P1": {
+                                      "shadow": {
+                                        "type": "tys",
+                                        "id": "@wRmf9#dEuW(4Y5ibxad",
+                                        "extraState": "entity"
+                                      },
+                                      "block": {
+                                        "type": "lcg",
+                                        "id": "S_rbMDHpG);9Y@?g)QhD",
+                                        "extraState": ";.h!?!`evtx6[}e)mV5NP1",
+                                        "fields": {
+                                          "VR": "Player"
+                                        }
+                                      }
+                                    },
+                                    "P2": {
+                                      "shadow": {
+                                        "type": "iptag",
+                                        "id": "@H;aJBLGLIDjrzBX,?%/",
+                                        "fields": {
+                                          "P2": "entityTag48488764"
+                                        }
+                                      }
+                                    }
+                                  }
+                                }
+                              },
+                              "D": {
+                                "block": {
+                                  "type": "a",
+                                  "id": "%*1[[N)gBA+%$DA3u|25",
+                                  "extraState": {
+                                    "X": 579,
+                                    "L": [
+                                      1,
+                                      2,
+                                      3
+                                    ],
+                                    "T": "TeleportPlayerPositionAndForward",
+                                    "OT": null
+                                  },
+                                  "inputs": {
+                                    "P1": {
+                                      "shadow": {
+                                        "type": "tys",
+                                        "id": "SVO|qmA;P,-;*w/qN9id",
+                                        "extraState": "PlayerOrVehicle"
+                                      },
+                                      "block": {
+                                        "type": "lcg",
+                                        "id": "Bof^Maw:Vz-q.d45HS[b",
+                                        "extraState": ";.h!?!`evtx6[}e)mV5NP1",
+                                        "fields": {
+                                          "VR": "Player"
+                                        }
+                                      }
+                                    },
+                                    "P2": {
+                                      "shadow": {
+                                        "type": "ipv",
+                                        "id": "145LWtU?ODkou]PhR$0|",
+                                        "fields": {
+                                          "V1": 90.156197,
+                                          "V2": 13.475132,
+                                          "V3": 76.671135
+                                        }
+                                      }
+                                    },
+                                    "P3": {
+                                      "shadow": {
+                                        "type": "ipv",
+                                        "id": "X+B,|Vn+^Js5Hpy-iW!#",
+                                        "fields": {
+                                          "V1": 0,
+                                          "V2": 0,
+                                          "V3": 0
+                                        }
+                                      }
+                                    }
+                                  }
+                                }
+                              }
+                            },
+                            "next": {
+                              "block": {
+                                "type": "ife1",
+                                "id": "w34hW%v0AAuN10wQ#S4m",
+                                "extraState": {
+                                  "X": 1,
+                                  "CIDS": []
+                                },
+                                "inputs": {
+                                  "C": {
+                                    "shadow": {
+                                      "type": "tys",
+                                      "id": "gh[#Pf]hjY[h9:k$N{sH",
+                                      "extraState": "bool"
+                                    },
+                                    "block": {
+                                      "type": "v",
+                                      "id": "Y7?U*+8dfy6`!;nga9X5",
+                                      "extraState": {
+                                        "X": 352,
+                                        "L": [
+                                          1,
+                                          2
+                                        ],
+                                        "T": "HasTag",
+                                        "OT": null
+                                      },
+                                      "inputs": {
+                                        "P1": {
+                                          "shadow": {
+                                            "type": "tys",
+                                            "id": "@wRmf9#dEuW(4Y5ibxad",
+                                            "extraState": "entity"
+                                          },
+                                          "block": {
+                                            "type": "lcg",
+                                            "id": "+jEn7@I^h/;LetO8t*I?",
+                                            "extraState": ";.h!?!`evtx6[}e)mV5NP1",
+                                            "fields": {
+                                              "VR": "Player"
+                                            }
+                                          }
+                                        },
+                                        "P2": {
+                                          "shadow": {
+                                            "type": "iptag",
+                                            "id": "U;WEcF^6%BgkqkM8C;wE",
+                                            "fields": {
+                                              "P2": "entityTag99191792"
+                                            }
+                                          }
+                                        }
+                                      }
+                                    }
+                                  },
+                                  "D": {
+                                    "block": {
+                                      "type": "a",
+                                      "id": "ULp/M+=vcz,#Z)CIVazq",
+                                      "extraState": {
+                                        "X": 579,
+                                        "L": [
+                                          1,
+                                          2,
+                                          3
+                                        ],
+                                        "T": "TeleportPlayerPositionAndForward",
+                                        "OT": null
+                                      },
+                                      "inputs": {
+                                        "P1": {
+                                          "shadow": {
+                                            "type": "tys",
+                                            "id": "SVO|qmA;P,-;*w/qN9id",
+                                            "extraState": "PlayerOrVehicle"
+                                          },
+                                          "block": {
+                                            "type": "lcg",
+                                            "id": "jq00F:m4FMoVf1V;uPOj",
+                                            "extraState": ";.h!?!`evtx6[}e)mV5NP1",
+                                            "fields": {
+                                              "VR": "Player"
+                                            }
+                                          }
+                                        },
+                                        "P2": {
+                                          "shadow": {
+                                            "type": "ipv",
+                                            "id": "FRYY`y`bGDb.U3U49M(W",
+                                            "fields": {
+                                              "V1": 120.197861,
+                                              "V2": 0.904,
+                                              "V3": 31.925461
+                                            }
+                                          }
+                                        },
+                                        "P3": {
+                                          "shadow": {
+                                            "type": "ipv",
+                                            "id": "?48%+.TDaF6KvGWW999;",
+                                            "fields": {
+                                              "V1": 0,
+                                              "V2": 0,
+                                              "V3": 0
+                                            }
+                                          }
+                                        }
+                                      }
+                                    }
+                                  }
+                                }
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  "graphData": {
+    "ownerType": "Entity",
+    "componentTypes": "Entity",
+    "isStatic": false,
+    "platform": 2
+  }
+}
+//"{FE:{"v":"1.12.3559061","c":{"FF":4701},"s":100}

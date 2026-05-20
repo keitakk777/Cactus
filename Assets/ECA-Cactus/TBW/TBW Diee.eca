@@ -1,0 +1,309 @@
+{
+  "blocks": {
+    "languageVersion": 0,
+    "blocks": [
+      {
+        "type": "e",
+        "id": "s150_dup_block",
+        "x": 312,
+        "y": -103,
+        "extraState": {
+          "X": 150,
+          "L": [
+            1
+          ],
+          "T": "OnPlayerEnter",
+          "OT": "CustomizeTrigger"
+        },
+        "fields": {
+          "P1": {
+            "name": "Player",
+            "type": "Player"
+          }
+        }
+      },
+      {
+        "type": "e",
+        "id": "P?z.%obt}?]O)6v^4jye",
+        "x": 834,
+        "y": -102,
+        "extraState": {
+          "X": 713,
+          "L": [
+            1
+          ],
+          "T": "OnControllerColliderHit",
+          "OT": "PhysicalCCT"
+        },
+        "fields": {
+          "P1": {
+            "name": "CollidedEntity",
+            "type": "Entity"
+          }
+        }
+      },
+      {
+        "type": "e",
+        "id": ":gu3e1ZZRhj:gC!$m%(C",
+        "x": 580,
+        "y": 114,
+        "extraState": {
+          "X": 562,
+          "L": [
+            1
+          ],
+          "T": "OnCollisionEnter",
+          "OT": "Collider"
+        },
+        "fields": {
+          "P1": {
+            "name": "CollidedEntity",
+            "type": "Entity"
+          }
+        },
+        "next": {
+          "block": {
+            "type": "a",
+            "id": "x$Jtv|-.oGq+7Z1P%d`N",
+            "extraState": {
+              "X": 742,
+              "L": [
+                1,
+                2,
+                3,
+                -1,
+                4,
+                5
+              ],
+              "T": "CreateSoundEntityV3",
+              "OT": null
+            },
+            "fields": {
+              "P1": {
+                "name": "Created Entity",
+                "type": "SoundEntity"
+              }
+            },
+            "inputs": {
+              "P2": {
+                "shadow": {
+                  "type": "tys",
+                  "id": "#G7mS%M2?n2FX3mw.1Ut",
+                  "extraState": "Player"
+                },
+                "block": {
+                  "type": "grg",
+                  "id": "U{0Ko6/k$/0Q9cz+ang`",
+                  "fields": {
+                    "VR": "vS5Oti4qM"
+                  }
+                }
+              },
+              "P3": {
+                "shadow": {
+                  "type": "psd",
+                  "id": "RxrW#yes1)Y}{VtV6*/D",
+                  "fields": {
+                    "V": "aicqh161vif-maiqppgw-17j4zkt4rpt"
+                  }
+                }
+              },
+              "P4": {
+                "shadow": {
+                  "type": "ipe",
+                  "id": "@wWWVo4e`dxAd[$`,f!?",
+                  "extraState": "AnimationOverrideLoopType",
+                  "fields": {
+                    "I": "Once"
+                  }
+                }
+              },
+              "P5": {
+                "shadow": {
+                  "type": "ipb",
+                  "id": "`Cz)Ph!}^G.Jy0Vvwld;",
+                  "fields": {
+                    "V": "T"
+                  }
+                }
+              }
+            },
+            "next": {
+              "block": {
+                "type": "a",
+                "id": "+RXQkvneHEqUn{u[gjCw",
+                "extraState": {
+                  "X": 579,
+                  "L": [
+                    1,
+                    2,
+                    3
+                  ],
+                  "T": "TeleportPlayerPositionAndForward",
+                  "OT": null
+                },
+                "inputs": {
+                  "P1": {
+                    "shadow": {
+                      "type": "tys",
+                      "id": "SVO|qmA;P,-;*w/qN9id",
+                      "extraState": "PlayerOrVehicle"
+                    },
+                    "block": {
+                      "type": "grg",
+                      "id": "JZbsIP2_j5jA%IyZ+0(7",
+                      "fields": {
+                        "VR": "vS5Oti4qM"
+                      }
+                    }
+                  },
+                  "P2": {
+                    "shadow": {
+                      "type": "ipv",
+                      "id": "MoWE3]@PTgj:^-{P`IH9",
+                      "fields": {
+                        "V1": 88.495003,
+                        "V2": 0,
+                        "V3": 114.816017
+                      }
+                    }
+                  },
+                  "P3": {
+                    "shadow": {
+                      "type": "ipv",
+                      "id": "a~2NT01T$TcjpO?}^9Al",
+                      "fields": {
+                        "V1": 0,
+                        "V2": 0,
+                        "V3": 0
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "e",
+        "id": "8/I1`|2L1+dROEM=j~}|",
+        "x": 605,
+        "y": -28,
+        "extraState": {
+          "X": 14,
+          "L": [
+            1
+          ],
+          "T": "OnPlayerAdd",
+          "OT": null
+        },
+        "fields": {
+          "P1": {
+            "name": "Player",
+            "type": "Player"
+          }
+        },
+        "next": {
+          "block": {
+            "type": "lcd",
+            "id": "^Vix6[f8lKoJ:a2SK.)?",
+            "fields": {
+              "VD": {
+                "name": "var70",
+                "type": "Player"
+              },
+              "T": "$Auto"
+            },
+            "inputs": {
+              "V": {
+                "shadow": {
+                  "type": "tyd",
+                  "id": "pubsWd3}(kVgA1qo[nJS",
+                  "extraState": "$Auto"
+                },
+                "block": {
+                  "type": "lcg",
+                  "id": "(?dex[U{I[W![XqPXkCs",
+                  "extraState": "8/I1`|2L1+dROEM=j~}|P1",
+                  "fields": {
+                    "VR": "Player"
+                  }
+                }
+              }
+            },
+            "next": {
+              "block": {
+                "type": "lcs",
+                "id": "QjGe|6eK4l;nA`h*RJ_L",
+                "extraState": "^Vix6[f8lKoJ:a2SK.)?VD",
+                "fields": {
+                  "VR": "var70",
+                  "O": "UK"
+                },
+                "inputs": {
+                  "V": {
+                    "shadow": {
+                      "type": "tys",
+                      "id": "sp8Y?sK!Y4M/SHlU.wb!",
+                      "extraState": "Player"
+                    },
+                    "block": {
+                      "type": "grg",
+                      "id": "^nA](-?5JL~tac;ZHc;~",
+                      "fields": {
+                        "VR": "vS5Oti4qM"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "grg",
+        "id": "*l}MsN@grV1$|O/C[yj]",
+        "x": 958,
+        "y": -60,
+        "fields": {
+          "VR": "vS5Oti4qM"
+        }
+      },
+      {
+        "type": "lcg",
+        "id": "`M}!xr}.lkU/(,-$~/w8",
+        "x": 973,
+        "y": 111,
+        "fields": {
+          "VR": "Player"
+        }
+      },
+      {
+        "type": "lcg",
+        "id": "Ss$L|vwR7SS`6*4Y|RY@",
+        "x": 781,
+        "y": 271,
+        "fields": {
+          "VR": "Player"
+        }
+      }
+    ]
+  },
+  "variables": [
+    {
+      "id": "vS5Oti4qM",
+      "name": "pl",
+      "type": "Player",
+      "value": null
+    }
+  ],
+  "graphData": {
+    "ownerType": "Entity",
+    "componentTypes": "Entity",
+    "isStatic": false,
+    "platform": 2
+  }
+}
+//"{FE:{"v":"1.12.3559061","c":{"FF":4701},"s":100}

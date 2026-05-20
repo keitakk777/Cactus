@@ -1,0 +1,62 @@
+{
+  "fileId": "k2xw0fzwplg-mahi5kte-2stpq6fyjct",
+  "globalscale": 1,
+  "properties": {
+    "Common": ""
+  },
+  "subDynamicResources": {},
+  "version": "1.6.4",
+  "manifest": {
+    "Meshes": [
+      {
+        "Name": "Plane.007.~@FFFUB",
+        "MeshName": "Plane.007",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      }
+    ],
+    "BoneInfos": [],
+    "Anims": [],
+    "ManifestJSON": {
+      "FBXName": "Tumbleweed",
+      "ImportSucceeded": true,
+      "MaterialCount": 1,
+      "MaterialDetail": [
+        {
+          "Index": 0,
+          "MaterialName": "Material.001"
+        }
+      ],
+      "MeshCount": 1,
+      "MeshDetail": [
+        {
+          "MeshName": "Plane.007",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              161.77,
+              20.0158,
+              26.0695
+            ],
+            "Scale": [
+              80,
+              80,
+              80
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "subColliderLOD": {
+    "k2xw0fzwplg-mahi5kte-2stpq6fyjct-Plane.007.~@FFFUB": 0
+  },
+  "enabletangent": false
+}

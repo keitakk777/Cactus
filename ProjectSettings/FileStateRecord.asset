@@ -1,0 +1,351 @@
+{
+  "_tag": {
+    "type": "FileStateRecord"
+  },
+  "_entityId": "bs4VtGS4",
+  "fileState": {
+    "hffztsqqso7-lw7lmhnn-2mwx0ree7c5": {
+      "viewState": {
+        "x": 88.28807067871094,
+        "y": 8.240845680236816,
+        "z": 148.58648681640625
+      },
+      "rotationState": {
+        "x": 48.900390625,
+        "y": 181.79966735839844,
+        "z": -8.117321925737997e-8
+      }
+    },
+    "11btxxxu5sw-mahirueq-yxz9kvoj5dr": {
+      "viewState": {
+        "x": 204.89293670654297,
+        "y": 93.50003051757812
+      },
+      "scaleState": 1
+    },
+    "kdxc1n8rwj-mahistc4-j8wtbzek2kj": {
+      "viewState": {
+        "x": 0,
+        "y": 0
+      },
+      "scaleState": 1
+    },
+    "xv8rf0fcb97-mahjmh8w-2i893ehpb33": {
+      "viewState": {
+        "x": 106.67524719238281,
+        "y": -291.90003967285156
+      },
+      "scaleState": 0.75
+    },
+    "hg5h7hbg8pb-maiomqcx-v3vo374nt7k": {
+      "viewState": {
+        "x": -183.19997978210426,
+        "y": -24.93345451354986
+      },
+      "scaleState": 1
+    },
+    "18spma8pwt7-mais0vcv-4u7m4qmh35k": {
+      "viewState": {
+        "x": -68.80001831054688,
+        "y": -27.20001220703125
+      },
+      "scaleState": 1
+    },
+    "3v5i26e16l1-mais45dq-713ieqneue": {
+      "viewState": {
+        "x": 0,
+        "y": 0
+      },
+      "scaleState": 1
+    },
+    "8ozh7fujcu8-maistvid-za24twkuc7g": {
+      "viewState": {
+        "x": -32.79998779296875,
+        "y": -59.60002136230469
+      },
+      "scaleState": 1
+    },
+    "r8ckzy26rdg-maititru-szw8x7v8ikk": {
+      "viewState": {
+        "x": -42.5999755859375,
+        "y": -2.400024414062486
+      },
+      "scaleState": 1
+    },
+    "vzrm2wg1nbj-majcdd5r-unffb437ec": {
+      "viewState": {
+        "x": -785.7999420166016,
+        "y": 322
+      },
+      "scaleState": 1
+    },
+    "vw611rv61ne-majcsw2f-b4q5jaxur7h": {
+      "viewState": {
+        "x": -938.0000305175781,
+        "y": 5.3999481201171875
+      },
+      "scaleState": 1
+    },
+    "474qze2rrvy-maklogc5-i91heda0o5": {
+      "viewState": {
+        "x": -78.00000000000006,
+        "y": 0
+      },
+      "scaleState": 1
+    },
+    "g8yz4dh4uok-malvxemg-pief8sgnzrc": {
+      "viewState": {
+        "x": -107.19982910156227,
+        "y": -154.4177092655815
+      },
+      "scaleState": 1
+    },
+    "2ckp390d19g-mamqsi3j-f9gcmyeonwq": {
+      "viewState": {
+        "x": -147.59997558593747,
+        "y": -154.89999389648438
+      },
+      "scaleState": 1
+    },
+    "2k4p94znp0h-mamqwwzb-zh0rdbhyiz": {
+      "viewState": {
+        "x": -156.39996337890622,
+        "y": -107.30000305175781
+      },
+      "scaleState": 1
+    },
+    "k19zdwyyt7n-mamqwxc5-qojomcbsmqm": {
+      "viewState": {
+        "x": -77.99999999999997,
+        "y": -200.5
+      },
+      "scaleState": 1
+    },
+    "azy5gu9x117-mamqwxoq-srdmw3ske5": {
+      "viewState": {
+        "x": -137.20001220703122,
+        "y": -148.90000915527344
+      },
+      "scaleState": 1
+    },
+    "7h0hyvbtpya-mamqwykf-qs6ctj73r4q": {
+      "viewState": {
+        "x": -186,
+        "y": -140.10000610351562
+      },
+      "scaleState": 1
+    },
+    "wjzmtdbq4wf-mamqwyw0-a8c70vyrql7": {
+      "viewState": {
+        "x": -77.99999999999997,
+        "y": -150.5
+      },
+      "scaleState": 1
+    },
+    "wkdukc43woe-mamqwz58-6wmcc7zz74c": {
+      "viewState": {
+        "x": -77.99999999999997,
+        "y": -120.5
+      },
+      "scaleState": 1
+    },
+    "fqaepekg3em-mamqwzfr-flei9854zcn": {
+      "viewState": {
+        "x": -77.99999999999997,
+        "y": -90.5
+      },
+      "scaleState": 1
+    },
+    "4163lifqlhg-mamxgh7j-wkiz3zucm8r": {
+      "viewState": {
+        "x": -175.99989318847645,
+        "y": 302.4000778198247
+      },
+      "scaleState": 1
+    },
+    "e9nebv4ddjn-mamxrqgc-vrl252fv0bg": {
+      "viewState": {
+        "x": -566.8998641967771,
+        "y": -12.1002268791201
+      },
+      "scaleState": 1
+    },
+    "py3yw5vpfa-man0455s-rmdg38kstz": {
+      "viewState": {
+        "x": -79.60003662109375,
+        "y": 21.9000244140625
+      },
+      "scaleState": 1
+    },
+    "ajtpciinslq-man0exms-50sxdukyawb": {
+      "viewState": {
+        "x": -264.00015258789017,
+        "y": 5.499992370605412
+      },
+      "scaleState": 1
+    },
+    "d2njs0gx839-man0e5jo-8yr31ti8vv3": {
+      "viewState": {
+        "x": -502.5217742919922,
+        "y": 317.89994049072266
+      },
+      "scaleState": 0.75
+    },
+    "2wdjgd48gmk-man408xf-uesx0fek8d": {
+      "viewState": {
+        "x": -112.72492980957054,
+        "y": -11.299987792968693
+      },
+      "scaleState": 1
+    },
+    "8h3op49gqx-man408uw-9kjcp3cna6o": {
+      "viewState": {
+        "x": -332.5,
+        "y": -48.799957275390625
+      },
+      "scaleState": 1
+    },
+    "onhq90ua6y-man4ljc4-e3h3a32oagm": {
+      "viewState": {
+        "x": -91.19998168945301,
+        "y": 351.0750160217287
+      },
+      "scaleState": 1
+    },
+    "59xajcd543n-map4mewm-emjny5gel29": {
+      "viewState": {
+        "x": -369.10006713867165,
+        "y": 150.59969329833984
+      },
+      "scaleState": 1
+    },
+    "5k40vqf6dhq-map5a8aa-zmgagb1k08k": {
+      "viewState": {
+        "x": -106.90005493164062,
+        "y": 290.2750282287599
+      },
+      "scaleState": 1
+    },
+    "98flp0bvr3v-map5v6en-x3q7ebg8gsm": {
+      "viewState": {
+        "x": -371.2000122070312,
+        "y": 283.475009918213
+      },
+      "scaleState": 1
+    },
+    "pbugu9uu9cc-map61jma-c0m6aiqihd": {
+      "viewState": {
+        "x": 50.79998779296875,
+        "y": 41.9000244140625
+      },
+      "scaleState": 1
+    },
+    "ummmd3olfo-map62w8h-z6a7lrv0wf": {
+      "viewState": {
+        "x": 23.19996643066412,
+        "y": -18.100036621093835
+      },
+      "scaleState": 1
+    },
+    "457y4bixic-map8b918-2k2qiguiv3t": {
+      "viewState": {
+        "x": 0,
+        "y": 348.6001257896423
+      },
+      "scaleState": 1
+    },
+    "dxrdww7kmiw-maq3wpie-0l8w1ubhg7q": {
+      "viewState": {
+        "x": -78.00000000000006,
+        "y": -5.684341886080802e-14
+      },
+      "scaleState": 1
+    },
+    "opvcxf56t1-maq4txz6-lv2ishtvrhf": {
+      "viewState": {
+        "x": -184.399871826172,
+        "y": -53.600006103515625
+      },
+      "scaleState": 1
+    },
+    "xa9ajz4x68-maq80iih-3x07rmrkb5e": {
+      "viewState": {
+        "x": 49.2939453125,
+        "y": 210.5999755859375
+      },
+      "scaleState": 1
+    },
+    "brivlonds35-maqe75bp-y7gejlbssp": {
+      "viewState": {
+        "x": 388.6999206542968,
+        "y": 341.2000427246097
+      },
+      "scaleState": 1
+    },
+    "ezh5cpsvpg9-maqh9btn-dc8qk55iqn": {
+      "viewState": {
+        "x": -28.800048828125227,
+        "y": 363.199951171875
+      },
+      "scaleState": 1
+    },
+    "56h0dk97u1t-maq7eyo1-287akiawmxd": {
+      "viewState": {
+        "x": 459.9000244140625,
+        "y": 242.80003261566196
+      },
+      "scaleState": 1
+    },
+    "leljwlsxj0j-marixfuj-6qtdc6bnyxx": {
+      "viewState": {
+        "x": 339.7319030761719,
+        "y": 269.5
+      },
+      "scaleState": 1
+    },
+    "m17vm969chq-marscii6-wgpa97t9i5k": {
+      "viewState": {
+        "x": -75.65625,
+        "y": -77
+      },
+      "scaleState": 1
+    },
+    "9e1i8jft06f-m3d5b4mm-m5qyk6w6ob": {
+      "viewState": {
+        "x": -75.65625,
+        "y": 0
+      },
+      "scaleState": 1
+    },
+    "qppnv2mxu6l-m3nvwp5m-6mi1vm8yml7": {
+      "viewState": {
+        "x": 889.1386413574219,
+        "y": -1116.7999877929688
+      },
+      "scaleState": 1
+    },
+    "588frt4deyh-m3dxotbr-nbvgzz7kip9": {
+      "viewState": {
+        "x": 26.44439697265625,
+        "y": -113.49999237060547
+      },
+      "scaleState": 1
+    },
+    "kujyto3m47-mcilti5w-r666u3kpp9": {
+      "viewState": {
+        "x": -79.99996948242188,
+        "y": 95.20014190673879
+      },
+      "scaleState": 1
+    },
+    "vy5v0dj3l0j-mb1xxsje-a9cm0296bjr": {
+      "viewState": {
+        "x": -51.59989929199219,
+        "y": -9.699996948242244
+      },
+      "scaleState": 1
+    }
+  },
+  "children": []
+}
+//"{FE:{"v":"1.17.4368367","c":{"FF":5001},"s":100}

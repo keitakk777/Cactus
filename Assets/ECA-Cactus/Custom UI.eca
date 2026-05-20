@@ -1,0 +1,258 @@
+{
+  "blocks": {
+    "languageVersion": 0,
+    "blocks": [
+      {
+        "type": "hbe",
+        "id": "s135_dup_block",
+        "x": -185,
+        "y": -156,
+        "extraState": {
+          "X": 135,
+          "L": [
+            1
+          ],
+          "T": "OnClick",
+          "OT": "HudButtonWidget"
+        },
+        "fields": {
+          "N": "start btn",
+          "H": {
+            "name": "Button",
+            "type": "HudButtonWidget"
+          },
+          "P1": {
+            "name": "Player",
+            "type": "Player"
+          }
+        },
+        "next": {
+          "block": {
+            "type": "a",
+            "id": "agkPe%CZWR}XvKs1Ece8",
+            "extraState": {
+              "X": 354,
+              "L": [
+                1
+              ],
+              "T": "RemoveEntity",
+              "OT": null
+            },
+            "inputs": {
+              "P1": {
+                "shadow": {
+                  "type": "tys",
+                  "id": "]5N8Q(ZN++X@_C+0[|O]",
+                  "extraState": "entity"
+                },
+                "block": {
+                  "type": "ent",
+                  "id": "ID])I)XG`RO.|AfIi.RO"
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "hbe",
+        "id": "]G88eLTY#e;Zqe2%k!A6",
+        "x": -203,
+        "y": -38,
+        "extraState": {
+          "X": 135,
+          "L": [
+            1
+          ],
+          "T": "OnClick",
+          "OT": "HudButtonWidget"
+        },
+        "fields": {
+          "N": "cre btn",
+          "H": {
+            "name": "Button",
+            "type": "HudButtonWidget"
+          },
+          "P1": {
+            "name": "Player",
+            "type": "Player"
+          }
+        },
+        "next": {
+          "block": {
+            "type": "a",
+            "id": "vhnnMphCWD5v6q4ma%#S",
+            "extraState": {
+              "X": 34,
+              "L": [
+                1,
+                2,
+                3
+              ],
+              "T": "CreateCustomHud",
+              "OT": null
+            },
+            "fields": {
+              "P1": {
+                "name": "Created Entity",
+                "type": "CustomHud"
+              }
+            },
+            "inputs": {
+              "P2": {
+                "shadow": {
+                  "type": "tys",
+                  "id": "FDVDV*cfX]foINAgmnRK",
+                  "extraState": "Player"
+                },
+                "block": {
+                  "type": "lcg",
+                  "id": "F%s|]246d1j9%uqQ85JP",
+                  "extraState": "]G88eLTY#e;Zqe2%k!A6P1",
+                  "fields": {
+                    "VR": "Player"
+                  }
+                }
+              },
+              "P3": {
+                "shadow": {
+                  "type": "pkh",
+                  "id": "[_t]FA?Y6vu2l?cj;N0l",
+                  "fields": {
+                    "HD": "60absxoy4ck-maqc7jy2-he7kj6v2ut"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "hbe",
+        "id": "Ip;GNR8})CR,kgTKwmh,",
+        "x": -191,
+        "y": 75,
+        "extraState": {
+          "X": 135,
+          "L": [
+            1
+          ],
+          "T": "OnClick",
+          "OT": "HudButtonWidget"
+        },
+        "fields": {
+          "N": "load",
+          "H": {
+            "name": "Button",
+            "type": "HudButtonWidget"
+          },
+          "P1": {
+            "name": "Player",
+            "type": "Player"
+          }
+        },
+        "next": {
+          "block": {
+            "type": "a",
+            "id": "t;dAG?XFCJE/]OOOWh2i",
+            "extraState": {
+              "X": 354,
+              "L": [
+                1
+              ],
+              "T": "RemoveEntity",
+              "OT": null
+            },
+            "inputs": {
+              "P1": {
+                "shadow": {
+                  "type": "tys",
+                  "id": "]5N8Q(ZN++X@_C+0[|O]",
+                  "extraState": "entity"
+                },
+                "block": {
+                  "type": "ent",
+                  "id": "b!2W3.wj_@Cx44}9VZb2"
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "hbe",
+        "id": "y]7.jE4G#{,k6i/lWZd]",
+        "x": 377,
+        "y": -37,
+        "extraState": {
+          "X": 135,
+          "L": [
+            1
+          ],
+          "T": "OnClick",
+          "OT": "HudButtonWidget"
+        },
+        "fields": {
+          "N": "Callback4587",
+          "H": {
+            "name": "Button",
+            "type": "HudButtonWidget"
+          },
+          "P1": {
+            "name": "Player",
+            "type": "Player"
+          }
+        },
+        "next": {
+          "block": {
+            "type": "prs",
+            "id": "L}rN8b*aXWlB-)lR:d49",
+            "fields": {
+              "P": "SpriteName:HudButtonWidget",
+              "O": "UK"
+            },
+            "inputs": {
+              "H": {
+                "shadow": {
+                  "type": "tys",
+                  "id": "U^sNBJsv]@1|*-N@}~FV",
+                  "extraState": "Component"
+                },
+                "block": {
+                  "type": "lcg",
+                  "id": "ocA3lzP_^r/i(6sj}YED",
+                  "extraState": "y]7.jE4G#{,k6i/lWZd]H",
+                  "fields": {
+                    "VR": "Button"
+                  }
+                }
+              },
+              "V": {
+                "shadow": {
+                  "type": "tys",
+                  "id": "0?tsJRy*v1G*k_rJCBmE",
+                  "extraState": "SpriteID"
+                }
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  "variables": [
+    {
+      "id": "vWXomXclx",
+      "name": "ui",
+      "type": "any",
+      "value": null
+    }
+  ],
+  "graphData": {
+    "ownerType": "Entity",
+    "componentTypes": "Entity",
+    "isStatic": false,
+    "platform": 2
+  }
+}
+//"{FE:{"v":"1.12.3559061","c":{"FF":4701},"s":100}

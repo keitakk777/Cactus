@@ -1,0 +1,488 @@
+{
+  "blocks": {
+    "languageVersion": 0,
+    "blocks": [
+      {
+        "type": "hbe",
+        "id": "cLUjf+J2}jjwOg$,|!_/",
+        "x": 749,
+        "y": -261,
+        "extraState": {
+          "X": 135,
+          "L": [
+            1
+          ],
+          "O": [
+            "o"
+          ],
+          "T": "OnClick",
+          "OT": "HudButtonWidget"
+        },
+        "fields": {
+          "N": "R1 (rẽ phải)",
+          "H": {
+            "name": "Button",
+            "type": "HudButtonWidget"
+          },
+          "P1": {
+            "name": "Player",
+            "type": "Player"
+          }
+        },
+        "next": {
+          "block": {
+            "type": "a",
+            "id": "~fQyj{kY6?d3%wali~e]",
+            "extraState": {
+              "X": 350,
+              "L": [
+                1,
+                2
+              ],
+              "O": [
+                "",
+                ""
+              ],
+              "T": "AddTag",
+              "OT": null
+            },
+            "inputs": {
+              "P1": {
+                "shadow": {
+                  "type": "tys",
+                  "id": "V=[]WHYFFh5Chsq-iR$$",
+                  "extraState": "entity"
+                },
+                "block": {
+                  "type": "lcg",
+                  "id": "5u,Her22lx:Txp=s8gtI",
+                  "extraState": "cLUjf+J2}jjwOg$,|!_/P1",
+                  "fields": {
+                    "VR": "Player"
+                  }
+                }
+              },
+              "P2": {
+                "shadow": {
+                  "type": "iptag",
+                  "id": "Te}3EA;W7X#~S`+j}6oA",
+                  "fields": {
+                    "P2": "entityTag69946060"
+                  }
+                }
+              }
+            },
+            "next": {
+              "block": {
+                "type": "a",
+                "id": "|E]cF!xQKaED8FCg*Mrf",
+                "extraState": {
+                  "X": 579,
+                  "L": [
+                    1,
+                    2,
+                    3
+                  ],
+                  "O": [
+                    "",
+                    "",
+                    ""
+                  ],
+                  "T": "TeleportPlayerPositionAndForward",
+                  "OT": null
+                },
+                "inputs": {
+                  "P1": {
+                    "shadow": {
+                      "type": "tys",
+                      "id": "P{-LY]Kc$GH.WX89)pd,",
+                      "extraState": "PlayerOrVehicle"
+                    },
+                    "block": {
+                      "type": "lcg",
+                      "id": "NU_LJ,Qemtr]?$/c9,^W",
+                      "extraState": "cLUjf+J2}jjwOg$,|!_/P1",
+                      "fields": {
+                        "VR": "Player"
+                      }
+                    }
+                  },
+                  "P2": {
+                    "shadow": {
+                      "type": "ipv",
+                      "id": "Ao7TgQi;Pi4$$K0c3!#]",
+                      "fields": {
+                        "V1": 153.844864,
+                        "V2": 0.815,
+                        "V3": 32.160255
+                      }
+                    }
+                  },
+                  "P3": {
+                    "shadow": {
+                      "type": "ipv",
+                      "id": "/%[`^feZ{(n=5^ARIajE",
+                      "fields": {
+                        "V1": 0,
+                        "V2": 0,
+                        "V3": 0
+                      }
+                    }
+                  }
+                },
+                "next": {
+                  "block": {
+                    "type": "a",
+                    "id": "C=BTsUiEv^.no#6bwY|g",
+                    "extraState": {
+                      "X": 887,
+                      "L": [
+                        1,
+                        2,
+                        3,
+                        4,
+                        5,
+                        6,
+                        7
+                      ],
+                      "O": [
+                        "",
+                        "",
+                        "",
+                        "",
+                        "",
+                        "o",
+                        ""
+                      ],
+                      "T": "CreateAlongPathMotion",
+                      "OT": null
+                    },
+                    "fields": {
+                      "P6": {
+                        "name": "Created Entity",
+                        "type": "AlongPathMotion"
+                      }
+                    },
+                    "inputs": {
+                      "P1": {
+                        "shadow": {
+                          "type": "tys",
+                          "id": "SpL{_%dY|AnMOQF@w,e!",
+                          "extraState": "Entity"
+                        },
+                        "block": {
+                          "type": "pke",
+                          "id": "lT0~h%j*ouoig_`qKW]W",
+                          "fields": {
+                            "HD": "hffztsqqso7-lw7lmhnn-2mwx0ree7c5",
+                            "E": "AD6O6K2m"
+                          }
+                        }
+                      },
+                      "P2": {
+                        "shadow": {
+                          "type": "tys",
+                          "id": "9bC!8Att}N$wdkk!O_.i",
+                          "extraState": "CustomCurvePath"
+                        },
+                        "block": {
+                          "type": "pke",
+                          "id": "spke_dup_block",
+                          "fields": {
+                            "HD": "hffztsqqso7-lw7lmhnn-2mwx0ree7c5",
+                            "E": "1dgGtzss"
+                          }
+                        }
+                      },
+                      "P3": {
+                        "shadow": {
+                          "type": "ipe",
+                          "id": "R90W,Zl1`0ZfWi-p`|+O",
+                          "extraState": "TweenStyle",
+                          "fields": {
+                            "I": "Once"
+                          }
+                        }
+                      },
+                      "P4": {
+                        "shadow": {
+                          "type": "ipf",
+                          "id": "m]sWh.v,Wowd=/A|$Du7",
+                          "fields": {
+                            "V": 2
+                          }
+                        }
+                      },
+                      "P5": {
+                        "shadow": {
+                          "type": "ipb",
+                          "id": "XH02(,WUFoE0:,YKE6Ou",
+                          "fields": {
+                            "V": "F"
+                          }
+                        }
+                      },
+                      "P7": {
+                        "shadow": {
+                          "type": "ipb",
+                          "id": "JQS3#_$hLoKt^k?}HBo]",
+                          "fields": {
+                            "V": "T"
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "hbe",
+        "id": "#aoe_5pK]C4/aj6V{1qT",
+        "x": 743,
+        "y": -91,
+        "extraState": {
+          "X": 135,
+          "L": [
+            1
+          ],
+          "O": [
+            "o"
+          ],
+          "T": "OnClick",
+          "OT": "HudButtonWidget"
+        },
+        "fields": {
+          "N": "L1 (rẽ trái)",
+          "H": {
+            "name": "Button",
+            "type": "HudButtonWidget"
+          },
+          "P1": {
+            "name": "Player",
+            "type": "Player"
+          }
+        },
+        "next": {
+          "block": {
+            "type": "a",
+            "id": "4Q*Jly2p(scfKb9IEuI;",
+            "extraState": {
+              "X": 350,
+              "L": [
+                1,
+                2
+              ],
+              "O": [
+                "",
+                ""
+              ],
+              "T": "AddTag",
+              "OT": null
+            },
+            "inputs": {
+              "P1": {
+                "shadow": {
+                  "type": "tys",
+                  "id": "V=[]WHYFFh5Chsq-iR$$",
+                  "extraState": "entity"
+                },
+                "block": {
+                  "type": "lcg",
+                  "id": "9uRKEwMrC0=z|YC|#2Xv",
+                  "extraState": "#aoe_5pK]C4/aj6V{1qTP1",
+                  "fields": {
+                    "VR": "Player"
+                  }
+                }
+              },
+              "P2": {
+                "shadow": {
+                  "type": "iptag",
+                  "id": ";%CxnN:wsm6yIspe7_(;",
+                  "fields": {
+                    "P2": "entityTag69946060"
+                  }
+                }
+              }
+            },
+            "next": {
+              "block": {
+                "type": "a",
+                "id": "E+t6Pw3M}X)K~=Hhc1]o",
+                "extraState": {
+                  "X": 579,
+                  "L": [
+                    1,
+                    2,
+                    3
+                  ],
+                  "O": [
+                    "",
+                    "",
+                    ""
+                  ],
+                  "T": "TeleportPlayerPositionAndForward",
+                  "OT": null
+                },
+                "inputs": {
+                  "P1": {
+                    "shadow": {
+                      "type": "tys",
+                      "id": "*:p^gLzd;r|Xw?(}tARm",
+                      "extraState": "PlayerOrVehicle"
+                    },
+                    "block": {
+                      "type": "lcg",
+                      "id": "@.pibtrPK~nJr$P#S,.i",
+                      "extraState": "#aoe_5pK]C4/aj6V{1qTP1",
+                      "fields": {
+                        "VR": "Player"
+                      }
+                    }
+                  },
+                  "P2": {
+                    "shadow": {
+                      "type": "ipv",
+                      "id": "DC`]NQ^F$sC*.J[fM}r#",
+                      "fields": {
+                        "V1": 152.757782,
+                        "V2": 0.815,
+                        "V3": 35.528992
+                      }
+                    }
+                  },
+                  "P3": {
+                    "shadow": {
+                      "type": "ipv",
+                      "id": "}@U3l}hF@V)4HJ0qg{dk",
+                      "fields": {
+                        "V1": 0,
+                        "V2": 0,
+                        "V3": 0
+                      }
+                    }
+                  }
+                },
+                "next": {
+                  "block": {
+                    "type": "a",
+                    "id": "=Ndk;sIChC8eusKCsS4`",
+                    "extraState": {
+                      "X": 887,
+                      "L": [
+                        1,
+                        2,
+                        3,
+                        4,
+                        5,
+                        6,
+                        7
+                      ],
+                      "O": [
+                        "",
+                        "",
+                        "",
+                        "",
+                        "",
+                        "o",
+                        ""
+                      ],
+                      "T": "CreateAlongPathMotion",
+                      "OT": null
+                    },
+                    "fields": {
+                      "P6": {
+                        "name": "Created Entity",
+                        "type": "AlongPathMotion"
+                      }
+                    },
+                    "inputs": {
+                      "P1": {
+                        "shadow": {
+                          "type": "tys",
+                          "id": "SpL{_%dY|AnMOQF@w,e!",
+                          "extraState": "Entity"
+                        },
+                        "block": {
+                          "type": "pke",
+                          "id": "$Kp.DS6~]LJ@Q74`qNN8",
+                          "fields": {
+                            "HD": "hffztsqqso7-lw7lmhnn-2mwx0ree7c5",
+                            "E": "PAohrIH1"
+                          }
+                        }
+                      },
+                      "P2": {
+                        "shadow": {
+                          "type": "tys",
+                          "id": "9bC!8Att}N$wdkk!O_.i",
+                          "extraState": "CustomCurvePath"
+                        },
+                        "block": {
+                          "type": "pke",
+                          "id": "7k1`uvpEJ64?{)4CK;TD",
+                          "fields": {
+                            "HD": "hffztsqqso7-lw7lmhnn-2mwx0ree7c5",
+                            "E": "hURNK58x"
+                          }
+                        }
+                      },
+                      "P3": {
+                        "shadow": {
+                          "type": "ipe",
+                          "id": "!N~/}zv0T%B`}`B^pO:o",
+                          "extraState": "TweenStyle",
+                          "fields": {
+                            "I": "Once"
+                          }
+                        }
+                      },
+                      "P4": {
+                        "shadow": {
+                          "type": "ipf",
+                          "id": "m~1T/o|Kq0iHWk@k)I}D",
+                          "fields": {
+                            "V": 2
+                          }
+                        }
+                      },
+                      "P5": {
+                        "shadow": {
+                          "type": "ipb",
+                          "id": "HQt`qKiy#F!}:PQk=#(E",
+                          "fields": {
+                            "V": "T"
+                          }
+                        }
+                      },
+                      "P7": {
+                        "shadow": {
+                          "type": "ipb",
+                          "id": "keB3bP]taD)_sNlrHreQ",
+                          "fields": {
+                            "V": "T"
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  "graphData": {
+    "ownerType": "Entity",
+    "componentTypes": "CustomizeTrigger",
+    "isStatic": false,
+    "platform": 2
+  }
+}
+//"{FE:{"v":"1.14.3838421","c":{"FF":5001},"s":100}

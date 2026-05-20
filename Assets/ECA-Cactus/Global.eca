@@ -1,0 +1,1770 @@
+{
+  "blocks": {
+    "languageVersion": 0,
+    "blocks": [
+      {
+        "type": "e",
+        "id": "HrTOndUv5=zkMEIEJ/]{",
+        "x": -335,
+        "y": -218,
+        "extraState": {
+          "X": 14,
+          "L": [
+            1
+          ],
+          "O": [
+            "o"
+          ],
+          "T": "OnPlayerAdd",
+          "OT": null
+        },
+        "fields": {
+          "P1": {
+            "name": "Player",
+            "type": "Player"
+          }
+        },
+        "next": {
+          "block": {
+            "type": "a",
+            "id": "3*a{MiP!TSP{yU-^dO*9",
+            "extraState": {
+              "X": 34,
+              "L": [
+                1,
+                2,
+                3
+              ],
+              "O": [
+                "o",
+                "",
+                ""
+              ],
+              "T": "CreateCustomHud",
+              "OT": null
+            },
+            "fields": {
+              "P1": {
+                "name": "Loading UI",
+                "type": "CustomHud"
+              }
+            },
+            "inputs": {
+              "P2": {
+                "shadow": {
+                  "type": "tys",
+                  "id": ")]|RU:8V,Cnz8~SoOUGq",
+                  "extraState": "Player"
+                },
+                "block": {
+                  "type": "lcg",
+                  "id": "TU5{9s~xj/)=(q|s~3^@",
+                  "extraState": "HrTOndUv5=zkMEIEJ/]{P1",
+                  "fields": {
+                    "VR": "Player"
+                  }
+                }
+              },
+              "P3": {
+                "shadow": {
+                  "type": "pkh",
+                  "id": "dMew5@]b_XE4/I!h@^4,",
+                  "fields": {
+                    "HD": "hoaf9wkqe4q-mare1ut8-hxxurmy6p3g"
+                  }
+                }
+              }
+            },
+            "next": {
+              "block": {
+                "type": "a",
+                "id": "dyRtHW!]!/SYAVi}krLC",
+                "extraState": {
+                  "X": 30,
+                  "L": [
+                    1
+                  ],
+                  "O": [
+                    ""
+                  ],
+                  "T": "WaitForSeconds",
+                  "OT": null
+                },
+                "inputs": {
+                  "P1": {
+                    "shadow": {
+                      "type": "ipi",
+                      "id": "j~hafAa+_90hZo3,xx+,",
+                      "fields": {
+                        "V": 5000
+                      }
+                    }
+                  }
+                },
+                "next": {
+                  "block": {
+                    "type": "prs",
+                    "id": "smhI_u)Aj/Aqez%wWh*A",
+                    "fields": {
+                      "P": "ActiveSelf:HudWidget",
+                      "O": "UK"
+                    },
+                    "inputs": {
+                      "H": {
+                        "shadow": {
+                          "type": "tys",
+                          "id": ":X!?7$by6fSSumaQtD/;",
+                          "extraState": "Component"
+                        },
+                        "block": {
+                          "type": "v",
+                          "id": "okz9M%X$i^eY@{y/hSDQ",
+                          "extraState": {
+                            "X": 102,
+                            "L": [
+                              1,
+                              2,
+                              3
+                            ],
+                            "O": [
+                              "",
+                              "",
+                              ""
+                            ],
+                            "T": "GetWidgetFromCustomHud",
+                            "OT": null
+                          },
+                          "inputs": {
+                            "P1": {
+                              "shadow": {
+                                "type": "tys",
+                                "id": "#e3l+xSB~kG@RPpeUwI,",
+                                "extraState": "Player"
+                              },
+                              "block": {
+                                "type": "lcg",
+                                "id": "h0]2oSut:Y?#%-@,PShQ",
+                                "extraState": "HrTOndUv5=zkMEIEJ/]{P1",
+                                "fields": {
+                                  "VR": "Player"
+                                }
+                              }
+                            },
+                            "P2": {
+                              "shadow": {
+                                "type": "tys",
+                                "id": "+;66z?@9gmCtU(^R3#%Y",
+                                "extraState": "CustomHud"
+                              },
+                              "block": {
+                                "type": "lcg",
+                                "id": "Qb`AQv5V[bRS5.HG?%+{",
+                                "extraState": "3*a{MiP!TSP{yU-^dO*9P1",
+                                "fields": {
+                                  "VR": "Loading UI"
+                                }
+                              }
+                            },
+                            "P3": {
+                              "shadow": {
+                                "type": "pwi",
+                                "id": "DPb1C{(9bn)-z~}y:Qva",
+                                "fields": {
+                                  "HD": "hoaf9wkqe4q-mare1ut8-hxxurmy6p3g",
+                                  "E": "M8UiN3BK"
+                                }
+                              }
+                            }
+                          }
+                        }
+                      },
+                      "V": {
+                        "shadow": {
+                          "type": "tys",
+                          "id": "`oLGni^*_H4Eacna!0N@",
+                          "extraState": "Bool"
+                        },
+                        "block": {
+                          "type": "ipb",
+                          "id": "H(1fq:Bh=a|P/oB8m?V4",
+                          "fields": {
+                            "V": "T"
+                          }
+                        }
+                      }
+                    },
+                    "next": {
+                      "block": {
+                        "type": "prs",
+                        "id": ".@b8#QF%k-=mIWfUC(63",
+                        "fields": {
+                          "P": "ActiveSelf:HudWidget",
+                          "O": "UK"
+                        },
+                        "inputs": {
+                          "H": {
+                            "shadow": {
+                              "type": "tys",
+                              "id": ":X!?7$by6fSSumaQtD/;",
+                              "extraState": "Component"
+                            },
+                            "block": {
+                              "type": "v",
+                              "id": "zlaM?so!uG(7_c;nHll;",
+                              "extraState": {
+                                "X": 102,
+                                "L": [
+                                  1,
+                                  2,
+                                  3
+                                ],
+                                "O": [
+                                  "",
+                                  "",
+                                  ""
+                                ],
+                                "T": "GetWidgetFromCustomHud",
+                                "OT": null
+                              },
+                              "inputs": {
+                                "P1": {
+                                  "shadow": {
+                                    "type": "tys",
+                                    "id": "#e3l+xSB~kG@RPpeUwI,",
+                                    "extraState": "Player"
+                                  },
+                                  "block": {
+                                    "type": "lcg",
+                                    "id": "D`=-m~1oy(au^Po~A%d-",
+                                    "extraState": "HrTOndUv5=zkMEIEJ/]{P1",
+                                    "fields": {
+                                      "VR": "Player"
+                                    }
+                                  }
+                                },
+                                "P2": {
+                                  "shadow": {
+                                    "type": "tys",
+                                    "id": "+;66z?@9gmCtU(^R3#%Y",
+                                    "extraState": "CustomHud"
+                                  },
+                                  "block": {
+                                    "type": "lcg",
+                                    "id": "1lptw5=sK6QXD`7P6YjE",
+                                    "extraState": "3*a{MiP!TSP{yU-^dO*9P1",
+                                    "fields": {
+                                      "VR": "Loading UI"
+                                    }
+                                  }
+                                },
+                                "P3": {
+                                  "shadow": {
+                                    "type": "pwi",
+                                    "id": "72]I6wwBWB[6Ml;|}6Po",
+                                    "fields": {
+                                      "HD": "hoaf9wkqe4q-mare1ut8-hxxurmy6p3g",
+                                      "E": "bPRHtBuC"
+                                    }
+                                  }
+                                }
+                              }
+                            }
+                          },
+                          "V": {
+                            "shadow": {
+                              "type": "tys",
+                              "id": "w~CgP$7mnksS2a=/NP{?",
+                              "extraState": "Bool"
+                            },
+                            "block": {
+                              "type": "ipb",
+                              "id": "`za`MpS0DIPRkUaBxW?L",
+                              "fields": {
+                                "V": "T"
+                              }
+                            }
+                          }
+                        },
+                        "next": {
+                          "block": {
+                            "type": "prs",
+                            "id": "`;yGaK;rdnssKEa;!@++",
+                            "fields": {
+                              "P": "ActiveSelf:HudWidget",
+                              "O": "UK"
+                            },
+                            "inputs": {
+                              "H": {
+                                "shadow": {
+                                  "type": "tys",
+                                  "id": ":X!?7$by6fSSumaQtD/;",
+                                  "extraState": "Component"
+                                },
+                                "block": {
+                                  "type": "v",
+                                  "id": "ig|CD;TM!lz-@ILAfgh`",
+                                  "extraState": {
+                                    "X": 102,
+                                    "L": [
+                                      1,
+                                      2,
+                                      3
+                                    ],
+                                    "O": [
+                                      "",
+                                      "",
+                                      ""
+                                    ],
+                                    "T": "GetWidgetFromCustomHud",
+                                    "OT": null
+                                  },
+                                  "inputs": {
+                                    "P1": {
+                                      "shadow": {
+                                        "type": "tys",
+                                        "id": "#e3l+xSB~kG@RPpeUwI,",
+                                        "extraState": "Player"
+                                      },
+                                      "block": {
+                                        "type": "lcg",
+                                        "id": "-=)#xn.q~Cn~[P+`JT,Y",
+                                        "extraState": "HrTOndUv5=zkMEIEJ/]{P1",
+                                        "fields": {
+                                          "VR": "Player"
+                                        }
+                                      }
+                                    },
+                                    "P2": {
+                                      "shadow": {
+                                        "type": "tys",
+                                        "id": "+;66z?@9gmCtU(^R3#%Y",
+                                        "extraState": "CustomHud"
+                                      },
+                                      "block": {
+                                        "type": "lcg",
+                                        "id": "Qn}l]c0$/Dx2f##-Oeb9",
+                                        "extraState": "3*a{MiP!TSP{yU-^dO*9P1",
+                                        "fields": {
+                                          "VR": "Loading UI"
+                                        }
+                                      }
+                                    },
+                                    "P3": {
+                                      "shadow": {
+                                        "type": "pwi",
+                                        "id": "$3x}VhQl;i([[9AHVVru",
+                                        "fields": {
+                                          "HD": "hoaf9wkqe4q-mare1ut8-hxxurmy6p3g",
+                                          "E": "pKSy8AeY"
+                                        }
+                                      }
+                                    }
+                                  }
+                                }
+                              },
+                              "V": {
+                                "shadow": {
+                                  "type": "tys",
+                                  "id": "z6!SIY/Qy}1w7!4hZ#}[",
+                                  "extraState": "Bool"
+                                },
+                                "block": {
+                                  "type": "ipb",
+                                  "id": "xL_)HTG!BMycv=9}R6jZ",
+                                  "fields": {
+                                    "V": "F"
+                                  }
+                                }
+                              }
+                            },
+                            "next": {
+                              "block": {
+                                "type": "a",
+                                "id": "NO}~DHop/y16RcAJ$z64",
+                                "extraState": {
+                                  "X": 34,
+                                  "L": [
+                                    1,
+                                    2,
+                                    3
+                                  ],
+                                  "O": [
+                                    "o",
+                                    "",
+                                    ""
+                                  ],
+                                  "T": "CreateCustomHud",
+                                  "OT": null
+                                },
+                                "fields": {
+                                  "P1": {
+                                    "name": "Start UI",
+                                    "type": "CustomHud"
+                                  }
+                                },
+                                "inputs": {
+                                  "P2": {
+                                    "shadow": {
+                                      "type": "tys",
+                                      "id": ")]|RU:8V,Cnz8~SoOUGq",
+                                      "extraState": "Player"
+                                    },
+                                    "block": {
+                                      "type": "lcg",
+                                      "id": "U77r(@F-4qoDMg0hN)`B",
+                                      "extraState": "HrTOndUv5=zkMEIEJ/]{P1",
+                                      "fields": {
+                                        "VR": "Player"
+                                      }
+                                    }
+                                  },
+                                  "P3": {
+                                    "shadow": {
+                                      "type": "pkh",
+                                      "id": "^.%}n;.Knnpu(g$Joa1.",
+                                      "fields": {
+                                        "HD": "qt9dvagfie-maq6c8zc-pczpm2xzjh"
+                                      }
+                                    }
+                                  }
+                                },
+                                "next": {
+                                  "block": {
+                                    "type": "a",
+                                    "id": ";!U~P?x]]0]3n[yYR~HQ",
+                                    "extraState": {
+                                      "X": 528,
+                                      "L": [
+                                        1,
+                                        2,
+                                        3
+                                      ],
+                                      "O": [
+                                        "",
+                                        "",
+                                        ""
+                                      ],
+                                      "T": "SetPlayerHubSwitch",
+                                      "OT": null
+                                    },
+                                    "inputs": {
+                                      "P1": {
+                                        "shadow": {
+                                          "type": "tys",
+                                          "id": "+F8BaMDtk2?mk]yTLE_n",
+                                          "extraState": "Player"
+                                        },
+                                        "block": {
+                                          "type": "lcg",
+                                          "id": ":.-Jm[Oo{aKB6tnG5G_v",
+                                          "extraState": "HrTOndUv5=zkMEIEJ/]{P1",
+                                          "fields": {
+                                            "VR": "Player"
+                                          }
+                                        }
+                                      },
+                                      "P2": {
+                                        "shadow": {
+                                          "type": "ipe",
+                                          "id": "9bz+D-*PTDxDq6JM/4wU",
+                                          "extraState": "PlayerHudSwitchType",
+                                          "fields": {
+                                            "I": "MinMapHUD"
+                                          }
+                                        }
+                                      },
+                                      "P3": {
+                                        "shadow": {
+                                          "type": "ipe",
+                                          "id": "US}D(B?:zOK,}r{g/Inl",
+                                          "extraState": "CommonHudSwitchValue",
+                                          "fields": {
+                                            "I": "Close"
+                                          }
+                                        }
+                                      }
+                                    },
+                                    "next": {
+                                      "block": {
+                                        "type": "a",
+                                        "id": "4iRgp)mRdF~wkVzOI!ZG",
+                                        "extraState": {
+                                          "X": 528,
+                                          "L": [
+                                            1,
+                                            2,
+                                            3
+                                          ],
+                                          "O": [
+                                            "",
+                                            "",
+                                            ""
+                                          ],
+                                          "T": "SetPlayerHubSwitch",
+                                          "OT": null
+                                        },
+                                        "inputs": {
+                                          "P1": {
+                                            "shadow": {
+                                              "type": "tys",
+                                              "id": "+F8BaMDtk2?mk]yTLE_n",
+                                              "extraState": "Player"
+                                            },
+                                            "block": {
+                                              "type": "lcg",
+                                              "id": "5=~:laCcqbTXQKs`_]L}",
+                                              "extraState": "HrTOndUv5=zkMEIEJ/]{P1",
+                                              "fields": {
+                                                "VR": "Player"
+                                              }
+                                            }
+                                          },
+                                          "P2": {
+                                            "shadow": {
+                                              "type": "ipe",
+                                              "id": "RxSVwncuk=VHtLA:ohqX",
+                                              "extraState": "PlayerHudSwitchType",
+                                              "fields": {
+                                                "I": "KillingTipsHUD"
+                                              }
+                                            }
+                                          },
+                                          "P3": {
+                                            "shadow": {
+                                              "type": "ipe",
+                                              "id": "53$a;+)S,l3UX]8@!iW6",
+                                              "extraState": "CommonHudSwitchValue",
+                                              "fields": {
+                                                "I": "Close"
+                                              }
+                                            }
+                                          }
+                                        },
+                                        "next": {
+                                          "block": {
+                                            "type": "a",
+                                            "id": "+Eq#h]gRRMX8Rcjr4vHa",
+                                            "extraState": {
+                                              "X": 528,
+                                              "L": [
+                                                1,
+                                                2,
+                                                3
+                                              ],
+                                              "O": [
+                                                "",
+                                                "",
+                                                ""
+                                              ],
+                                              "T": "SetPlayerHubSwitch",
+                                              "OT": null
+                                            },
+                                            "inputs": {
+                                              "P1": {
+                                                "shadow": {
+                                                  "type": "tys",
+                                                  "id": "+F8BaMDtk2?mk]yTLE_n",
+                                                  "extraState": "Player"
+                                                },
+                                                "block": {
+                                                  "type": "lcg",
+                                                  "id": "|,;qY~d_;2R}t+6ZT+i}",
+                                                  "extraState": "HrTOndUv5=zkMEIEJ/]{P1",
+                                                  "fields": {
+                                                    "VR": "Player"
+                                                  }
+                                                }
+                                              },
+                                              "P2": {
+                                                "shadow": {
+                                                  "type": "ipe",
+                                                  "id": "gps#cAZ]+m$4$4Q:OL7Z",
+                                                  "extraState": "PlayerHudSwitchType",
+                                                  "fields": {
+                                                    "I": "WeaponHUD"
+                                                  }
+                                                }
+                                              },
+                                              "P3": {
+                                                "shadow": {
+                                                  "type": "ipe",
+                                                  "id": "~,y/2R]O[)X6jyIBbwIK",
+                                                  "extraState": "CommonHudSwitchValue",
+                                                  "fields": {
+                                                    "I": "Close"
+                                                  }
+                                                }
+                                              }
+                                            },
+                                            "next": {
+                                              "block": {
+                                                "type": "a",
+                                                "id": "EKO,SF3o?$,I.k`r=h25",
+                                                "extraState": {
+                                                  "X": 528,
+                                                  "L": [
+                                                    1,
+                                                    2,
+                                                    3
+                                                  ],
+                                                  "O": [
+                                                    "",
+                                                    "",
+                                                    ""
+                                                  ],
+                                                  "T": "SetPlayerHubSwitch",
+                                                  "OT": null
+                                                },
+                                                "inputs": {
+                                                  "P1": {
+                                                    "shadow": {
+                                                      "type": "tys",
+                                                      "id": "+F8BaMDtk2?mk]yTLE_n",
+                                                      "extraState": "Player"
+                                                    },
+                                                    "block": {
+                                                      "type": "lcg",
+                                                      "id": "8)hU02nFtL]!Qsm9!gLt",
+                                                      "extraState": "HrTOndUv5=zkMEIEJ/]{P1",
+                                                      "fields": {
+                                                        "VR": "Player"
+                                                      }
+                                                    }
+                                                  },
+                                                  "P2": {
+                                                    "shadow": {
+                                                      "type": "ipe",
+                                                      "id": "/29ngzkyTi}PL^o|igp*",
+                                                      "extraState": "PlayerHudSwitchType",
+                                                      "fields": {
+                                                        "I": "BagHUD"
+                                                      }
+                                                    }
+                                                  },
+                                                  "P3": {
+                                                    "shadow": {
+                                                      "type": "ipe",
+                                                      "id": "eHeW4K4d/(TAyYHy]$G?",
+                                                      "extraState": "CommonHudSwitchValue",
+                                                      "fields": {
+                                                        "I": "Close"
+                                                      }
+                                                    }
+                                                  }
+                                                },
+                                                "next": {
+                                                  "block": {
+                                                    "type": "a",
+                                                    "id": "(p)Nu-a8Ts:T7Z39eyY*",
+                                                    "extraState": {
+                                                      "X": 528,
+                                                      "L": [
+                                                        1,
+                                                        2,
+                                                        3
+                                                      ],
+                                                      "O": [
+                                                        "",
+                                                        "",
+                                                        ""
+                                                      ],
+                                                      "T": "SetPlayerHubSwitch",
+                                                      "OT": null
+                                                    },
+                                                    "inputs": {
+                                                      "P1": {
+                                                        "shadow": {
+                                                          "type": "tys",
+                                                          "id": "+F8BaMDtk2?mk]yTLE_n",
+                                                          "extraState": "Player"
+                                                        },
+                                                        "block": {
+                                                          "type": "lcg",
+                                                          "id": "+A$GbgCYTh9rt9XgeJaa",
+                                                          "extraState": "HrTOndUv5=zkMEIEJ/]{P1",
+                                                          "fields": {
+                                                            "VR": "Player"
+                                                          }
+                                                        }
+                                                      },
+                                                      "P2": {
+                                                        "shadow": {
+                                                          "type": "ipe",
+                                                          "id": "8lnmz2kZ!8o@k1^Bq+IB",
+                                                          "extraState": "PlayerHudSwitchType",
+                                                          "fields": {
+                                                            "I": "MedicalPropsHUD"
+                                                          }
+                                                        }
+                                                      },
+                                                      "P3": {
+                                                        "shadow": {
+                                                          "type": "ipe",
+                                                          "id": "]V~n0sbW%3{/rI)D{S;P",
+                                                          "extraState": "CommonHudSwitchValue",
+                                                          "fields": {
+                                                            "I": "Close"
+                                                          }
+                                                        }
+                                                      }
+                                                    },
+                                                    "next": {
+                                                      "block": {
+                                                        "type": "a",
+                                                        "id": ")0J^#_Mo9BgaS,fg0fdQ",
+                                                        "extraState": {
+                                                          "X": 528,
+                                                          "L": [
+                                                            1,
+                                                            2,
+                                                            3
+                                                          ],
+                                                          "O": [
+                                                            "",
+                                                            "",
+                                                            ""
+                                                          ],
+                                                          "T": "SetPlayerHubSwitch",
+                                                          "OT": null
+                                                        },
+                                                        "inputs": {
+                                                          "P1": {
+                                                            "shadow": {
+                                                              "type": "tys",
+                                                              "id": "+F8BaMDtk2?mk]yTLE_n",
+                                                              "extraState": "Player"
+                                                            },
+                                                            "block": {
+                                                              "type": "lcg",
+                                                              "id": "TfcfuP-[Rlz};kzf!7}W",
+                                                              "extraState": "HrTOndUv5=zkMEIEJ/]{P1",
+                                                              "fields": {
+                                                                "VR": "Player"
+                                                              }
+                                                            }
+                                                          },
+                                                          "P2": {
+                                                            "shadow": {
+                                                              "type": "ipe",
+                                                              "id": "@]=bQv4+E2MfpJ`~tv[c",
+                                                              "extraState": "PlayerHudSwitchType",
+                                                              "fields": {
+                                                                "I": "EmotionHUD"
+                                                              }
+                                                            }
+                                                          },
+                                                          "P3": {
+                                                            "shadow": {
+                                                              "type": "ipe",
+                                                              "id": "%GzY+,9utO5O}lCP2|bV",
+                                                              "extraState": "CommonHudSwitchValue",
+                                                              "fields": {
+                                                                "I": "Close"
+                                                              }
+                                                            }
+                                                          }
+                                                        },
+                                                        "next": {
+                                                          "block": {
+                                                            "type": "a",
+                                                            "id": "YeNpF488KZEyW!N5.NS.",
+                                                            "extraState": {
+                                                              "X": 528,
+                                                              "L": [
+                                                                1,
+                                                                2,
+                                                                3
+                                                              ],
+                                                              "O": [
+                                                                "",
+                                                                "",
+                                                                ""
+                                                              ],
+                                                              "T": "SetPlayerHubSwitch",
+                                                              "OT": null
+                                                            },
+                                                            "inputs": {
+                                                              "P1": {
+                                                                "shadow": {
+                                                                  "type": "tys",
+                                                                  "id": "+F8BaMDtk2?mk]yTLE_n",
+                                                                  "extraState": "Player"
+                                                                },
+                                                                "block": {
+                                                                  "type": "lcg",
+                                                                  "id": "Q{R6_36K?%lm0p0tlb{a",
+                                                                  "extraState": "HrTOndUv5=zkMEIEJ/]{P1",
+                                                                  "fields": {
+                                                                    "VR": "Player"
+                                                                  }
+                                                                }
+                                                              },
+                                                              "P2": {
+                                                                "shadow": {
+                                                                  "type": "ipe",
+                                                                  "id": "4u+L`?xV|!07C2/Fi?nG",
+                                                                  "extraState": "PlayerHudSwitchType",
+                                                                  "fields": {
+                                                                    "I": "CrosshairsHUD"
+                                                                  }
+                                                                }
+                                                              },
+                                                              "P3": {
+                                                                "shadow": {
+                                                                  "type": "ipe",
+                                                                  "id": "@m$#r-T}DTMaqj/Ko`YF",
+                                                                  "extraState": "CommonHudSwitchValue",
+                                                                  "fields": {
+                                                                    "I": "Close"
+                                                                  }
+                                                                }
+                                                              }
+                                                            },
+                                                            "next": {
+                                                              "block": {
+                                                                "type": "a",
+                                                                "id": "Ao=xgEdMr5,T[o,eP3AZ",
+                                                                "extraState": {
+                                                                  "X": 528,
+                                                                  "L": [
+                                                                    1,
+                                                                    2,
+                                                                    3
+                                                                  ],
+                                                                  "O": [
+                                                                    "",
+                                                                    "",
+                                                                    ""
+                                                                  ],
+                                                                  "T": "SetPlayerHubSwitch",
+                                                                  "OT": null
+                                                                },
+                                                                "inputs": {
+                                                                  "P1": {
+                                                                    "shadow": {
+                                                                      "type": "tys",
+                                                                      "id": "+F8BaMDtk2?mk]yTLE_n",
+                                                                      "extraState": "Player"
+                                                                    },
+                                                                    "block": {
+                                                                      "type": "lcg",
+                                                                      "id": "h(H,7SZM4j`v{}@QMLaK",
+                                                                      "extraState": "HrTOndUv5=zkMEIEJ/]{P1",
+                                                                      "fields": {
+                                                                        "VR": "Player"
+                                                                      }
+                                                                    }
+                                                                  },
+                                                                  "P2": {
+                                                                    "shadow": {
+                                                                      "type": "ipe",
+                                                                      "id": "?=)#P|G}4a7uXp;@Dt((",
+                                                                      "extraState": "PlayerHudSwitchType",
+                                                                      "fields": {
+                                                                        "I": "HPItemHUD"
+                                                                      }
+                                                                    }
+                                                                  },
+                                                                  "P3": {
+                                                                    "shadow": {
+                                                                      "type": "ipe",
+                                                                      "id": "*Lg]lqm}Xiw-/c,KqJ6{",
+                                                                      "extraState": "CommonHudSwitchValue",
+                                                                      "fields": {
+                                                                        "I": "Close"
+                                                                      }
+                                                                    }
+                                                                  }
+                                                                },
+                                                                "next": {
+                                                                  "block": {
+                                                                    "type": "a",
+                                                                    "id": "0D~H^%x.zYGfhhY!lU^i",
+                                                                    "extraState": {
+                                                                      "X": 335,
+                                                                      "L": [
+                                                                        1,
+                                                                        2,
+                                                                        3
+                                                                      ],
+                                                                      "O": [
+                                                                        "",
+                                                                        "",
+                                                                        "o"
+                                                                      ],
+                                                                      "T": "MorphTargetLevelObject",
+                                                                      "OT": null
+                                                                    },
+                                                                    "fields": {
+                                                                      "P3": {
+                                                                        "name": "Thực thể được tạo",
+                                                                        "type": "MorphObject"
+                                                                      }
+                                                                    },
+                                                                    "inputs": {
+                                                                      "P1": {
+                                                                        "shadow": {
+                                                                          "type": "tys",
+                                                                          "id": "CF54%TrRd2$QAYz~C@{e",
+                                                                          "extraState": "Player"
+                                                                        },
+                                                                        "block": {
+                                                                          "type": "lcg",
+                                                                          "id": "$B;p83T6O{m_tr__*DM%",
+                                                                          "extraState": "HrTOndUv5=zkMEIEJ/]{P1",
+                                                                          "fields": {
+                                                                            "VR": "Player"
+                                                                          }
+                                                                        }
+                                                                      },
+                                                                      "P2": {
+                                                                        "shadow": {
+                                                                          "type": "tys",
+                                                                          "id": "~eHEZPcH`Ih$jN,~?^6L",
+                                                                          "extraState": "LevelObject"
+                                                                        },
+                                                                        "block": {
+                                                                          "type": "pke",
+                                                                          "id": "t?A^oTl,/VX03#EXJj+K",
+                                                                          "fields": {
+                                                                            "HD": "hffztsqqso7-lw7lmhnn-2mwx0ree7c5",
+                                                                            "E": "00t9j9F1"
+                                                                          }
+                                                                        }
+                                                                      }
+                                                                    }
+                                                                  }
+                                                                }
+                                                              }
+                                                            }
+                                                          }
+                                                        }
+                                                      }
+                                                    }
+                                                  }
+                                                }
+                                              }
+                                            }
+                                          }
+                                        }
+                                      }
+                                    }
+                                  }
+                                }
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "hbe",
+        "id": "y]7.jE4G#{,k6i/lWZd]",
+        "x": 256,
+        "y": 106,
+        "extraState": {
+          "X": 135,
+          "L": [
+            1
+          ],
+          "O": [
+            "o"
+          ],
+          "T": "OnClick",
+          "OT": "HudButtonWidget"
+        },
+        "fields": {
+          "N": "P2",
+          "H": {
+            "name": "Button",
+            "type": "HudButtonWidget"
+          },
+          "P1": {
+            "name": "Player",
+            "type": "Player"
+          }
+        },
+        "next": {
+          "block": {
+            "type": "prs",
+            "id": "L}rN8b*aXWlB-)lR:d49",
+            "fields": {
+              "P": "ActiveSelf:HudWidget",
+              "O": "UK"
+            },
+            "inputs": {
+              "H": {
+                "shadow": {
+                  "type": "tys",
+                  "id": "U^sNBJsv]@1|*-N@}~FV",
+                  "extraState": "Component"
+                },
+                "block": {
+                  "type": "v",
+                  "id": "s:ftzuNw1#5D0=p{]0UY",
+                  "extraState": {
+                    "X": 102,
+                    "L": [
+                      1,
+                      2,
+                      3
+                    ],
+                    "O": [
+                      "",
+                      "",
+                      ""
+                    ],
+                    "T": "GetWidgetFromCustomHud",
+                    "OT": null
+                  },
+                  "inputs": {
+                    "P1": {
+                      "shadow": {
+                        "type": "tys",
+                        "id": "#e3l+xSB~kG@RPpeUwI,",
+                        "extraState": "Player"
+                      },
+                      "block": {
+                        "type": "lcg",
+                        "id": "wYjdAyb=oOVuHg1,5_(p",
+                        "extraState": "y]7.jE4G#{,k6i/lWZd]P1",
+                        "fields": {
+                          "VR": "Player"
+                        }
+                      }
+                    },
+                    "P2": {
+                      "shadow": {
+                        "type": "tys",
+                        "id": "+;66z?@9gmCtU(^R3#%Y",
+                        "extraState": "CustomHud"
+                      },
+                      "block": {
+                        "type": "grg",
+                        "id": "i5jro7YblP!yOE#Pleqk",
+                        "fields": {
+                          "VR": "vLdgPjxSM"
+                        }
+                      }
+                    },
+                    "P3": {
+                      "shadow": {
+                        "type": "pwi",
+                        "id": "Qr.^x(vov@rmmbDyQU|`",
+                        "fields": {
+                          "HD": "iu775vln659-mas29qcg-o2da2oc741h",
+                          "E": "uRb1Z8rV"
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              "V": {
+                "shadow": {
+                  "type": "tys",
+                  "id": "L7?(,Rhc)Tbq+W$+U;A8",
+                  "extraState": "Bool"
+                },
+                "block": {
+                  "type": "ipb",
+                  "id": "=gwy-A:KLQAN3T?dn~n0",
+                  "fields": {
+                    "V": "T"
+                  }
+                }
+              }
+            },
+            "next": {
+              "block": {
+                "type": "prs",
+                "id": "0Vmu2m)MgVDx`Q43Ha0R",
+                "fields": {
+                  "P": "ActiveSelf:HudWidget",
+                  "O": "UK"
+                },
+                "inputs": {
+                  "H": {
+                    "shadow": {
+                      "type": "tys",
+                      "id": "U^sNBJsv]@1|*-N@}~FV",
+                      "extraState": "Component"
+                    },
+                    "block": {
+                      "type": "v",
+                      "id": "Vj{pxs;n}EvME%ABPB5#",
+                      "extraState": {
+                        "X": 102,
+                        "L": [
+                          1,
+                          2,
+                          3
+                        ],
+                        "O": [
+                          "",
+                          "",
+                          ""
+                        ],
+                        "T": "GetWidgetFromCustomHud",
+                        "OT": null
+                      },
+                      "inputs": {
+                        "P1": {
+                          "shadow": {
+                            "type": "tys",
+                            "id": "#e3l+xSB~kG@RPpeUwI,",
+                            "extraState": "Player"
+                          },
+                          "block": {
+                            "type": "lcg",
+                            "id": "iqGtf:59zP}-;4vfDd[m",
+                            "extraState": "y]7.jE4G#{,k6i/lWZd]P1",
+                            "fields": {
+                              "VR": "Player"
+                            }
+                          }
+                        },
+                        "P2": {
+                          "shadow": {
+                            "type": "tys",
+                            "id": "owzh)p:|%%-dK,A0aU#q",
+                            "extraState": "CustomHud"
+                          },
+                          "block": {
+                            "type": "grg",
+                            "id": "N-D4z}c^9$8o@?Z,E4TC",
+                            "fields": {
+                              "VR": "vLdgPjxSM"
+                            }
+                          }
+                        },
+                        "P3": {
+                          "shadow": {
+                            "type": "pwi",
+                            "id": "tZy~)%/IjISLaOwFHRM;",
+                            "fields": {
+                              "HD": "iu775vln659-mas29qcg-o2da2oc741h",
+                              "E": "fkNjqioo"
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "V": {
+                    "shadow": {
+                      "type": "tys",
+                      "id": ")G7gpb(2}C64Z7cr^,[Y",
+                      "extraState": "Bool"
+                    },
+                    "block": {
+                      "type": "ipb",
+                      "id": "CJfT=7pF?H=$e0l|wd5z",
+                      "fields": {
+                        "V": "F"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "hbe",
+        "id": "s135_dup_block",
+        "x": 288,
+        "y": 277,
+        "extraState": {
+          "X": 135,
+          "L": [
+            1
+          ],
+          "O": [
+            "o"
+          ],
+          "T": "OnClick",
+          "OT": "HudButtonWidget"
+        },
+        "fields": {
+          "N": "P3",
+          "H": {
+            "name": "Button",
+            "type": "HudButtonWidget"
+          },
+          "P1": {
+            "name": "Player",
+            "type": "Player"
+          }
+        },
+        "next": {
+          "block": {
+            "type": "prs",
+            "id": "An(hgP_qZ(M0^DM:u5kL",
+            "fields": {
+              "P": "ActiveSelf:HudWidget",
+              "O": "UK"
+            },
+            "inputs": {
+              "H": {
+                "shadow": {
+                  "type": "tys",
+                  "id": "U^sNBJsv]@1|*-N@}~FV",
+                  "extraState": "Component"
+                },
+                "block": {
+                  "type": "v",
+                  "id": "^y3+XG[:|:56E=No7vM[",
+                  "extraState": {
+                    "X": 102,
+                    "L": [
+                      1,
+                      2,
+                      3
+                    ],
+                    "O": [
+                      "",
+                      "",
+                      ""
+                    ],
+                    "T": "GetWidgetFromCustomHud",
+                    "OT": null
+                  },
+                  "inputs": {
+                    "P1": {
+                      "shadow": {
+                        "type": "tys",
+                        "id": "#e3l+xSB~kG@RPpeUwI,",
+                        "extraState": "Player"
+                      },
+                      "block": {
+                        "type": "lcg",
+                        "id": "!A]/TUz%m0PjFqy+-9|b",
+                        "extraState": "s135_dup_blockP1",
+                        "fields": {
+                          "VR": "Player"
+                        }
+                      }
+                    },
+                    "P2": {
+                      "shadow": {
+                        "type": "tys",
+                        "id": "+;66z?@9gmCtU(^R3#%Y",
+                        "extraState": "CustomHud"
+                      },
+                      "block": {
+                        "type": "grg",
+                        "id": ";wW`fexRGtdAhrcdkiDi",
+                        "fields": {
+                          "VR": "vLdgPjxSM"
+                        }
+                      }
+                    },
+                    "P3": {
+                      "shadow": {
+                        "type": "pwi",
+                        "id": "VLfA8p+SwhyoTjls?!$^",
+                        "fields": {
+                          "HD": "iu775vln659-mas29qcg-o2da2oc741h",
+                          "E": "O1VIF1Qm"
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              "V": {
+                "shadow": {
+                  "type": "tys",
+                  "id": "aU?=S8Tz[!He~9bpHIIj",
+                  "extraState": "Bool"
+                },
+                "block": {
+                  "type": "ipb",
+                  "id": "!;70:Fl,79/*25MDsP~)",
+                  "fields": {
+                    "V": "T"
+                  }
+                }
+              }
+            },
+            "next": {
+              "block": {
+                "type": "prs",
+                "id": "AjoLCU$6G,,2awdLIAZg",
+                "fields": {
+                  "P": "ActiveSelf:HudWidget",
+                  "O": "UK"
+                },
+                "inputs": {
+                  "H": {
+                    "shadow": {
+                      "type": "tys",
+                      "id": "U^sNBJsv]@1|*-N@}~FV",
+                      "extraState": "Component"
+                    },
+                    "block": {
+                      "type": "v",
+                      "id": "bb}WixJkc]O+_p)#1a+Z",
+                      "extraState": {
+                        "X": 102,
+                        "L": [
+                          1,
+                          2,
+                          3
+                        ],
+                        "O": [
+                          "",
+                          "",
+                          ""
+                        ],
+                        "T": "GetWidgetFromCustomHud",
+                        "OT": null
+                      },
+                      "inputs": {
+                        "P1": {
+                          "shadow": {
+                            "type": "tys",
+                            "id": "#e3l+xSB~kG@RPpeUwI,",
+                            "extraState": "Player"
+                          },
+                          "block": {
+                            "type": "lcg",
+                            "id": "}XcL;Ja;bj{:0D);fK+:",
+                            "extraState": "s135_dup_blockP1",
+                            "fields": {
+                              "VR": "Player"
+                            }
+                          }
+                        },
+                        "P2": {
+                          "shadow": {
+                            "type": "tys",
+                            "id": "+;66z?@9gmCtU(^R3#%Y",
+                            "extraState": "CustomHud"
+                          },
+                          "block": {
+                            "type": "grg",
+                            "id": "V!fu[I}z-3zBI~jML;uC",
+                            "fields": {
+                              "VR": "vLdgPjxSM"
+                            }
+                          }
+                        },
+                        "P3": {
+                          "shadow": {
+                            "type": "pwi",
+                            "id": "cf`g/-g.$)*t|MV]RpF*",
+                            "fields": {
+                              "HD": "iu775vln659-mas29qcg-o2da2oc741h",
+                              "E": "h08h8ba6"
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "V": {
+                    "shadow": {
+                      "type": "tys",
+                      "id": ",huf{Jp{Ll|r%}Onozir",
+                      "extraState": "Bool"
+                    },
+                    "block": {
+                      "type": "ipb",
+                      "id": ";1DAe-=|1rx+{:B$eBuD",
+                      "fields": {
+                        "V": "F"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "hbe",
+        "id": "{!xVH^40bcw#:MJ`^`qW",
+        "x": 494,
+        "y": 437,
+        "extraState": {
+          "X": 135,
+          "L": [
+            1
+          ],
+          "O": [
+            "o"
+          ],
+          "T": "OnClick",
+          "OT": "HudButtonWidget"
+        },
+        "fields": {
+          "N": "P4",
+          "H": {
+            "name": "Button",
+            "type": "HudButtonWidget"
+          },
+          "P1": {
+            "name": "Player",
+            "type": "Player"
+          }
+        },
+        "next": {
+          "block": {
+            "type": "prs",
+            "id": "LA.oSL9,AY3-th6poG+_",
+            "fields": {
+              "P": "ActiveSelf:HudWidget",
+              "O": "UK"
+            },
+            "inputs": {
+              "H": {
+                "shadow": {
+                  "type": "tys",
+                  "id": "U^sNBJsv]@1|*-N@}~FV",
+                  "extraState": "Component"
+                },
+                "block": {
+                  "type": "v",
+                  "id": "QDEvW6BmDq2SuGU%FRuJ",
+                  "extraState": {
+                    "X": 102,
+                    "L": [
+                      1,
+                      2,
+                      3
+                    ],
+                    "O": [
+                      "",
+                      "",
+                      ""
+                    ],
+                    "T": "GetWidgetFromCustomHud",
+                    "OT": null
+                  },
+                  "inputs": {
+                    "P1": {
+                      "shadow": {
+                        "type": "tys",
+                        "id": "#e3l+xSB~kG@RPpeUwI,",
+                        "extraState": "Player"
+                      },
+                      "block": {
+                        "type": "lcg",
+                        "id": "|%Mi0mb0Z(W,D0_aT#^z",
+                        "extraState": "{!xVH^40bcw#:MJ`^`qWP1",
+                        "fields": {
+                          "VR": "Player"
+                        }
+                      }
+                    },
+                    "P2": {
+                      "shadow": {
+                        "type": "tys",
+                        "id": "+;66z?@9gmCtU(^R3#%Y",
+                        "extraState": "CustomHud"
+                      },
+                      "block": {
+                        "type": "grg",
+                        "id": ";^)NuSHudl.qN:T||bM{",
+                        "fields": {
+                          "VR": "vLdgPjxSM"
+                        }
+                      }
+                    },
+                    "P3": {
+                      "shadow": {
+                        "type": "pwi",
+                        "id": "w?~zI%1$Mjlc]^:#axN7",
+                        "fields": {
+                          "HD": "iu775vln659-mas29qcg-o2da2oc741h",
+                          "E": "wTLv9qkK"
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              "V": {
+                "shadow": {
+                  "type": "tys",
+                  "id": "+0bpn10Yb(rZl7Qn0dFw",
+                  "extraState": "Bool"
+                },
+                "block": {
+                  "type": "ipb",
+                  "id": "0MYD_ge}y(YCy.L(S@_/",
+                  "fields": {
+                    "V": "T"
+                  }
+                }
+              }
+            },
+            "next": {
+              "block": {
+                "type": "prs",
+                "id": "o#mhL{l4lZ0D5O6zWBtC",
+                "fields": {
+                  "P": "ActiveSelf:HudWidget",
+                  "O": "UK"
+                },
+                "inputs": {
+                  "H": {
+                    "shadow": {
+                      "type": "tys",
+                      "id": "U^sNBJsv]@1|*-N@}~FV",
+                      "extraState": "Component"
+                    },
+                    "block": {
+                      "type": "v",
+                      "id": "azA_M^ar1g_?%v{nJFkt",
+                      "extraState": {
+                        "X": 102,
+                        "L": [
+                          1,
+                          2,
+                          3
+                        ],
+                        "O": [
+                          "",
+                          "",
+                          ""
+                        ],
+                        "T": "GetWidgetFromCustomHud",
+                        "OT": null
+                      },
+                      "inputs": {
+                        "P1": {
+                          "shadow": {
+                            "type": "tys",
+                            "id": "#e3l+xSB~kG@RPpeUwI,",
+                            "extraState": "Player"
+                          },
+                          "block": {
+                            "type": "lcg",
+                            "id": "sPq6S[(rG7-mk!2N_A$A",
+                            "extraState": "{!xVH^40bcw#:MJ`^`qWP1",
+                            "fields": {
+                              "VR": "Player"
+                            }
+                          }
+                        },
+                        "P2": {
+                          "shadow": {
+                            "type": "tys",
+                            "id": "+;66z?@9gmCtU(^R3#%Y",
+                            "extraState": "CustomHud"
+                          },
+                          "block": {
+                            "type": "grg",
+                            "id": "ScMUtqlowLq$y`I{wV3/",
+                            "fields": {
+                              "VR": "vLdgPjxSM"
+                            }
+                          }
+                        },
+                        "P3": {
+                          "shadow": {
+                            "type": "pwi",
+                            "id": "kZx7T_xY~K$qU%alV;6b",
+                            "fields": {
+                              "HD": "iu775vln659-mas29qcg-o2da2oc741h",
+                              "E": "A3i2EWNv"
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "V": {
+                    "shadow": {
+                      "type": "tys",
+                      "id": "Nn6je/@`I}kiR)4Mlg)h",
+                      "extraState": "Bool"
+                    },
+                    "block": {
+                      "type": "ipb",
+                      "id": "HtL3n:}3d/E(i@_PQa*h",
+                      "fields": {
+                        "V": "F"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "hbe",
+        "id": "ePE7T1Y~38nPo0/wD/b5",
+        "x": 490,
+        "y": 605,
+        "extraState": {
+          "X": 135,
+          "L": [
+            1
+          ],
+          "O": [
+            "o"
+          ],
+          "T": "OnClick",
+          "OT": "HudButtonWidget"
+        },
+        "fields": {
+          "N": "NEXT",
+          "H": {
+            "name": "Button",
+            "type": "HudButtonWidget"
+          },
+          "P1": {
+            "name": "Player",
+            "type": "Player"
+          }
+        },
+        "next": {
+          "block": {
+            "type": "a",
+            "id": "agkPe%CZWR}XvKs1Ece8",
+            "extraState": {
+              "X": 354,
+              "L": [
+                1
+              ],
+              "O": [
+                ""
+              ],
+              "T": "RemoveEntity",
+              "OT": null
+            },
+            "inputs": {
+              "P1": {
+                "shadow": {
+                  "type": "tys",
+                  "id": "]5N8Q(ZN++X@_C+0[|O]",
+                  "extraState": "entity"
+                },
+                "block": {
+                  "type": "ent",
+                  "id": "ID])I)XG`RO.|AfIi.RO"
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "a",
+        "id": "(SR2y%2ug{:Dph!Jl.IP",
+        "x": 184,
+        "y": 59,
+        "extraState": {
+          "X": 34,
+          "L": [
+            1,
+            2,
+            3
+          ],
+          "O": [
+            "o",
+            "",
+            ""
+          ],
+          "T": "CreateCustomHud",
+          "OT": null
+        },
+        "fields": {
+          "P1": {
+            "name": "Start UI",
+            "type": "CustomHud"
+          }
+        },
+        "inputs": {
+          "P2": {
+            "shadow": {
+              "type": "tys",
+              "id": ")]|RU:8V,Cnz8~SoOUGq",
+              "extraState": "Player"
+            },
+            "block": {
+              "type": "lcg",
+              "id": "*Q5}%Z/!3`8T,;Q?B{nZ",
+              "extraState": "HrTOndUv5=zkMEIEJ/]{P1",
+              "fields": {
+                "VR": "Player"
+              }
+            }
+          },
+          "P3": {
+            "shadow": {
+              "type": "pkh",
+              "id": "O]qF;){V1}I3bH!d_80+",
+              "fields": {
+                "HD": "iu775vln659-mas29qcg-o2da2oc741h"
+              }
+            }
+          }
+        },
+        "next": {
+          "block": {
+            "type": "grs",
+            "id": ":E;9xs)IPF-2p:Drv${*",
+            "fields": {
+              "VR": "vLdgPjxSM",
+              "O": "UK"
+            },
+            "inputs": {
+              "V": {
+                "shadow": {
+                  "type": "tys",
+                  "id": ",FUh~}^L_MnS+DDA]8KA",
+                  "extraState": "CustomHud"
+                },
+                "block": {
+                  "type": "lcg",
+                  "id": "jsLxxKCp~G2duWe#ZSju",
+                  "extraState": "(SR2y%2ug{:Dph!Jl.IPP1",
+                  "fields": {
+                    "VR": "Start UI"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  "variables": [
+    {
+      "id": "vLdgPjxSM",
+      "name": "ui",
+      "type": "CustomHud",
+      "value": null
+    },
+    {
+      "id": "vZ3Igqfm4",
+      "name": "u",
+      "type": "Int",
+      "value": 263334476
+    }
+  ],
+  "graphData": {
+    "ownerType": "Entity",
+    "componentTypes": "Global",
+    "isStatic": false,
+    "platform": 2
+  }
+}
+//"{FE:{"v":"1.13.3737256","c":{"FF":4901},"s":100}
